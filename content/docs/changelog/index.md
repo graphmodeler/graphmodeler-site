@@ -7,9 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!-- RELEASE DAY: uncomment this entry and set its date.
-
-## Version 1.7.0 (November XX, 2026)
+## Version 1.7.0 (November 28, 2026)
 
 **New**
 
@@ -29,7 +27,6 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 - **The line that names the Graphviz** is in a strip along the bottom of the Diagram tab, and the picture lies on the canvas as Graphviz drew it.
 - **Include External Label is ticked for nodes** in a new project, so an External Label typed on the Data tab is drawn. Saved projects keep their setting.
 - **Rows of wrapped text are measured,** so their text is no longer cut off.
-- **The new texts are translated** into the ten languages that come with the program; the new texts are drafts until a person has reviewed them.
 
 **Fixed**
 
@@ -38,8 +35,6 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 - **After New, Open or a dropped file, the Mappings editor kept the old project's mapping,** and Save could write it into the new one.
 - **The red mark of a problem row could not be seen** in the light theme.
 - **The languages in Settings were not in alphabetical order.**
-
--->
 
 ## Version 1.6.0 (November 24, 2026)
 
