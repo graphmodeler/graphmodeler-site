@@ -5,10 +5,13 @@ description: "Publish your rows and styles as a Knowledge Graph: a JSON file of 
 # The Knowledge Graph tab
 
 The same rows and styles that make a diagram can also be published as a **Knowledge Graph**: a JSON file that lists the nodes, the
-edges and the styles, along with the properties you attached to them. It is meant to be read by programs, and by AI tools that you
-want to ask questions about your graph, since it states in words and values what a picture only shows.
+edges and the styles, along with the properties you attached to them.
 
-It is made by the app itself and needs no Graphviz.
+It is meant to be read by programs, and by AI tools that you want to ask questions about your graph, since it states in words and values what a picture only shows.
+
+::: info No Graphviz needed
+The Knowledge Graph is made by the app itself.
+:::
 
 <img class="shot shot-light" src="/shots/knowledge-graph-light.png" alt="The Knowledge Graph tab, with its viewer showing the JSON">
 <img class="shot shot-dark" src="/shots/knowledge-graph-dark.png" alt="The Knowledge Graph tab in the dark theme">
@@ -17,13 +20,30 @@ It is made by the app itself and needs no Graphviz.
 
 The tab shows the Knowledge Graph for the view chosen in the left pane, in the same look as the rest of the app, light or dark.
 
-- **Ctrl+F** opens the search bar, the same one as on the other tabs. It finds text in the raw view by line, and in the tree by its keys and values, opening the branches
-  to show the match. **Enter** and **F3** go to the next match, and **Esc** closes the bar. See [Find and replace](/docs/find-and-replace/). The tab is for reading, so it has no Replace.
-- The two buttons with pictures choose the view. **Raw (line numbers)** shows the JSON as text, and **Tree (collapsible)** shows it as a tree you can open and close.
-- The **Copy** menu has **Copy Raw** and **Copy Pretty**, which put the text on the clipboard, compact or indented. The **Save as a file** menu has **Save Raw As File** and
-  **Save Pretty As File**, which write it to a file.
-- A line of counts at the bottom shows the characters, an estimate of how many tokens an AI tool will count, the lines, and the numbers of nodes and edges. Each has its name
-  beside its icon where the viewer is 760 pixels wide or more; otherwise point at one to see its name. The numbers are grouped as your language groups them, such as 36,861. The estimate is about four characters to a token, with eight percent on top. It is a guide to whether the file will fit in a request.
+| Control | Action |
+| --- | --- |
+| **Raw (line numbers)** | Shows the JSON as text. |
+| **Tree (collapsible)** | Shows it as a tree you can open and close. |
+| **Copy** menu | **Copy Raw** and **Copy Pretty** put the text on the clipboard, compact or indented. |
+| **Save as a file** menu | **Save Raw As File** and **Save Pretty As File** write it to a file. |
+| **Ctrl+F** | Opens the search bar, the same one as on the other tabs. |
+
+### Searching
+
+- The search finds text in the raw view by line, and in the tree by its keys and values, opening the branches to show the match.
+- **Enter** and **F3** go to the next match, and **Esc** closes the bar. See [Find and replace](/docs/find-and-replace/).
+- The tab is for reading, so it has no Replace.
+
+### The line of counts
+
+A line at the bottom shows the characters, an estimate of how many tokens an AI tool will count, the lines, and the numbers of nodes and edges.
+
+- Each has its name beside its icon where the viewer is 760 pixels wide or more; otherwise point at one to see its name.
+- The numbers are grouped as your language groups them, such as 36,861.
+
+::: tip Will it fit in a request?
+The token estimate is about four characters to a token, with eight percent on top. It is a guide to whether the file will fit in a request.
+:::
 
 Anything that was left out, such as a row whose style is not used in the chosen view, is listed in the left pane under **Knowledge Graph
 messages**, with its row number.
@@ -52,13 +72,16 @@ messages**, with its row number.
 }
 ```
 
-- **`styles`** lists each style in use, with its description, its type, and the properties set on the style.
-- **`nodes`** has one entry for each node, and one for each cluster, which says which cluster it is inside.
-- **`edges`** has one entry for each edge, with its labels.
-- **Properties** from the **Properties** column of a row or a style are in a `properties` object, and keep their types. A bare number is a
-  number, `true` and `false` are booleans, and a quoted value is text. The properties of a style are listed with the style, and the
-  properties of a node or an edge are its own.
-- The file says where it came from in `source_workbook`, a name kept from the [Excel tool](/docs/from-excel/) that this app grew out of. It is the name of the project file, or the project name when the project is not saved yet. The time it was made is there too.
+| Key | What it holds |
+| --- | --- |
+| `styles` | Each style in use, with its description, its type, and the properties set on the style. |
+| `nodes` | One entry for each node, and one for each cluster, which says which cluster it is inside. |
+| `edges` | One entry for each edge, with its labels. |
+| `properties` | The **Properties** of a row or a style, with their types kept. A style's are listed with the style, and a node's or an edge's are its own. |
+| `source_workbook` | Where the file came from: the name of the project file, or the project name when the project is not saved yet. |
+
+- In `properties`, a bare number is a number, `true` and `false` are booleans, and a quoted value is text.
+- The name `source_workbook` is kept from the [Excel tool](/docs/from-excel/) that this app grew out of. The time the file was made is there too.
 
 ## Where each part comes from
 
@@ -74,31 +97,43 @@ messages**, with its row number.
 ## The format
 
 The file follows the **Relationship Visualizer Knowledge Graph Format (RV-KGF)**. Its schema and examples are published at
-[github.com/jjlong150/rv-kgf](https://github.com/jjlong150/rv-kgf), so a program that reads the file, or a prompt that describes it to an AI tool, can rely on a
-written definition and not on a guess. The `format` and `version` fields at the top of every file name it.
+[github.com/jjlong150/rv-kgf](https://github.com/jjlong150/rv-kgf), and the `format` and `version` fields at the top of every file name it.
 
-The Excel tool, [Relationship Visualizer](/docs/from-excel/) (also called Excel to Graphviz), writes the same format, so the two tools produce
+So a program that reads the file, or a prompt that describes it to an AI tool, can rely on a written definition and not on a guess.
+
+The Excel tool, [Relationship Visualizer](/docs/from-excel/) (also called Excel to Graphviz), writes the same format. The two tools produce
 files that can be compared, and a file from either can be read by the same program.
 
 ## Writing the file
 
-Turn on the second **Write** button in the left pane, the one with the three joined dots, and press **Publish**. The file is a `.json` file
-beside the others. The **Knowledge Graph layout** setting chooses between a compact file and one indented by two or four spaces. The compact one
-is smallest, which matters for what an AI tool is given.
+Turn on the second **Write** button in the left pane, the one with the three joined dots, and press **Publish**. The file is a `.json` file beside the others.
 
+- The **Knowledge Graph layout** setting chooses between a compact file and one indented by two or four spaces.
+- The compact one is smallest, which matters for what an AI tool is given.
+
+::: info Publish refuses a clashing name
 Publish will not write over the open project file, or over a `.json` file that is not a Knowledge Graph, so a name that clashes is refused
 and not replaced.
+:::
 
 ## Properties are what make it useful
 
 A diagram needs only names and links. A Knowledge Graph is worth more when each node and edge says what it is, who owns it, how critical it
-is, and so on. Add those as properties, on the style when everything of that kind shares them and on the row when it is particular, and
-the file carries them.
+is, and so on.
 
-- **A description on every style** tells a reader what the kind of thing is. A person reading the file, or an AI tool you ask about it, has the words and not only the shape.
-- **Properties on the style** hold what every thing of that kind shares: `owner="Finance"`, `layer="database"`, `criticality=3`.
-- **Properties on a row** hold what is particular to one node or edge: `rpo_hours=4`, `last_reviewed="2026-09-30"`.
-- **Type the value the way you want it read.** A bare number is a number and `true` is a true/false value, so a program can add up and compare. Put a value in quotes to keep it as text.
+Add those as properties, on the style when everything of that kind shares them and on the row when it is particular, and the file carries them.
 
-The [Designer](/docs/designer/#description-and-properties) has a small grid for a style's properties, and the **Properties** column of the [Data](/docs/data/) and
-[Styles](/docs/styles/) tabs has the same pencil. Use the same names on every style and row, for the same kind of fact, so that the file can be searched and compared.
+| Where | What it holds | Example |
+| --- | --- | --- |
+| A description on every style | What the kind of thing is, so a reader, or an AI tool you ask, has the words and not only the shape. | "A step in the process" |
+| Properties on the style | What every thing of that kind shares. | `owner="Finance"`, `layer="database"`, `criticality=3` |
+| Properties on a row | What is particular to one node or edge. | `rpo_hours=4`, `last_reviewed="2026-09-30"` |
+
+::: tip Type the value the way you want it read
+A bare number is a number and `true` is a true/false value, so a program can add up and compare. Put a value in quotes to keep it as text.
+:::
+
+The [Designer](/docs/designer/#description-and-properties) has a small grid for a style's properties, and the **Properties** column of the
+[Data](/docs/data/) and [Styles](/docs/styles/) tabs has the same pencil.
+
+Use the same names on every style and row, for the same kind of fact, so that the file can be searched and compared.

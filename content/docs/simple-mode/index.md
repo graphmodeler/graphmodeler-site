@@ -5,25 +5,37 @@ description: "Simple mode is a smaller window for running a finished model: choo
 # Simple mode
 
 Someone builds a model. Someone else only needs to use it: choose this month's file, type the department they care about, and look at the graph.
+
 **Simple mode** is a window for that second person. It shows what is needed to run a model and nothing that could change it, so there is little to get wrong.
 
-The switch is in the [title bar](/docs/title-bar/). The window is in Full mode every time the program starts, and a project can ask to open in Simple mode (see [Save a copy for sharing](/docs/sharing/)).
+::: info Where the switch is
+The switch is in the [title bar](/docs/title-bar/). The window is in Full mode every time the program starts, and a project can ask to open in
+Simple mode (see [Save a copy for sharing](/docs/sharing/)).
+:::
 
 <img class="shot shot-light" src="/shots/simple-mode-light.png" alt="The Simple mode window: the left pane with a data file, a parameter and a Run button, and a diagram of three people">
 <img class="shot shot-dark" src="/shots/simple-mode-dark.png" alt="The Simple mode window in the dark theme">
 
 ## What the window has
 
-- **The three Output tabs**, [Diagram](/docs/diagram/), [Knowledge Graph](/docs/knowledge-graph/) and [DOT](/docs/dot/), under the name **Output**. The tabs that make a model, such as Data, Styles and SQL, are not there.
-- **A left pane** with **New** and **Open**, the name of the project (which cannot be changed here), the **Data file** or **Data folder**, the **Parameters**, the **Run** button, and the
-  **Publish** section, which works as it does in Full mode: see [the left pane](/docs/left-pane/#publish).
-- **The About button** in the [title bar](/docs/title-bar/), as in Full mode, so a license key can be entered here too.
-- **No Save, no Save as, no Undo and no Redo.** A session in Simple mode never changes the project, so it has nothing to save. The keys do nothing either.
+| Part | What it holds |
+| --- | --- |
+| **The three Output tabs** | [Diagram](/docs/diagram/), [Knowledge Graph](/docs/knowledge-graph/) and [DOT](/docs/dot/), under the name **Output**. The tabs that make a model, such as Data, Styles and SQL, are not there. |
+| **A left pane** | **New** and **Open**, the name of the project (which cannot be changed here), the **Data file** or **Data folder**, the **Parameters**, the **Run** button, and the **Publish** section, which works as it does in Full mode: see [the left pane](/docs/left-pane/#publish). |
+| **The About button** | In the [title bar](/docs/title-bar/), as in Full mode, so a license key can be entered here too. |
 
 Under the buttons the pane keeps the choice of **Style view** when the project has several, and the messages about the graph.
 
-**On a small screen,** narrow the pane once the model has been run, so that the diagram has the room: the button at the top of the pane, or **Ctrl+B**. The narrow strip keeps **New**, **Open**, **Run** and **Publish**,
-so a model can be run again, for example when its workbook was revised, without opening the pane. See [Narrowing the pane](/docs/left-pane/#narrowing-the-pane).
+::: info No Save, no Save as, no Undo and no Redo
+A session in Simple mode never changes the project, so it has nothing to save. The keys do nothing either.
+:::
+
+### On a small screen
+
+Narrow the pane once the model has been run, so that the diagram has the room: the button at the top of the pane, or **Ctrl+B**.
+
+The narrow strip keeps **New**, **Open**, **Run** and **Publish**, so a model can be run again, for example when its workbook was revised,
+without opening the pane. See [Narrowing the pane](/docs/left-pane/#narrowing-the-pane).
 
 ## Running a model
 
@@ -31,15 +43,21 @@ so a model can be run again, for example when its workbook was revised, without 
 2. Under **Parameters**, each value the model asks for has a box, with the question it asks. Type a value, or leave the one the model gives.
 3. Press the **Run** button, the same one the SQL tab has. The pane says how many rows were made, and the graph appears on the **Diagram** tab.
 
-A model whose script ends with `PREVIEW AS KNOWLEDGE GRAPH` shows the **Knowledge Graph** tab instead. Press **Enter** in a parameter box to run it from the keyboard.
+- A model whose script ends with `PREVIEW AS KNOWLEDGE GRAPH` shows the **Knowledge Graph** tab instead.
+- Press **Enter** in a parameter box to run it from the keyboard.
 
-A run replaces the rows of the graph, and the project does not count as changed: nothing is saved or marked as unsaved, so closing the program asks nothing. The rows stay in memory, and **Publish** writes them. The next run replaces them. If you
-open the file again, you see what the author saved.
+::: info A run does not change the project
+A run replaces the rows of the graph, and the project does not count as changed: nothing is saved or marked as unsaved, so closing the program asks nothing.
+:::
+
+The rows stay in memory, and **Publish** writes them. The next run replaces them, and if you open the file again, you see what the author saved.
 
 ## Parameters
 
-Each parameter is a [placeholder](/docs/placeholders/#your-own-placeholders) of the model's script. The author gives it a value, which is what the box shows until you type another, and a question, which is the box's label. Without a question, the box is labelled with the placeholder's name, with
-spaces in place of underscores.
+Each parameter is a [placeholder](/docs/placeholders/#your-own-placeholders) of the model's script. The author gives it a value, which is what
+the box shows until you type another, and a question, which is the box's label.
+
+Without a question, the box is labelled with the placeholder's name, with spaces in place of underscores.
 
 - A value you type is used in place of the author's, for every line of the script that sets that placeholder.
 - A value can hold an apostrophe or an ampersand, such as `O'Connell` or `Asia & Europe`, and the model still runs. Where the script puts the value inside quotes, the program makes it safe.
@@ -56,13 +74,18 @@ What the pane asks for depends on how the author wrote the script.
 | **Data folder**, and a list of file names | The script names its files, such as `sales.csv` and `orders.csv`, with no folder. | Choose the folder that holds them. Each name is listed, and a name that is not in the folder is red. |
 | **Fixed files** | A line names a file with a folder or a full path, such as `C:\data\sales.csv`. | Nothing: they are read where they say. A name that is not found is red, and its hover text shows the path. |
 
-**Run waits until every file is found.** A name in red says which one is missing. The program does not say more, because the person who can fix it is the one who made the model.
+::: warning Run waits until every file is found
+A name in red says which one is missing. The program does not say more, because the person who can fix it is the one who made the model.
+:::
 
-If a line of the script fails for another reason, the pane says how many lines had a problem, and that the author of the model can look at them in Full mode. The rows that the other lines made are still drawn.
+If a line of the script fails for another reason, the pane says how many lines had a problem, and that the author of the model can look at them
+in Full mode. The rows that the other lines made are still drawn.
 
 ## Back to Full mode
 
-Press the switch in the title bar again. Nothing was changed, so nothing is lost. If you ran the model, the rows it made are on the Data tab, and the project is not marked as changed.
+Press the switch in the title bar again. Nothing was changed, so nothing is lost.
+
+If you ran the model, the rows it made are on the Data tab, and the project is not marked as changed.
 
 ## Making a model that runs well in Simple mode
 

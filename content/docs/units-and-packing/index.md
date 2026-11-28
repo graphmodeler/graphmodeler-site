@@ -4,13 +4,19 @@ description: "Choose inches or millimeters for lengths, and control how Graphviz
 
 # Units and packing
 
-Two things that were settled in the Excel tool by one box and one corner of the Designer are now settings of the whole project: whether lengths are in
-inches or millimeters, and how the separate parts of a graph are packed.
+Two things are settings of the whole project: whether lengths are in inches or millimeters, and how the separate parts of a graph are packed.
+
+In the Excel tool they were settled by one box and one corner of the Designer.
+
+<img class="shot shot-light" src="/shots/settings-light.png" alt="The Settings tab, with the packing options of the dot layout and the Units group" style="max-width: 240px;">
+<img class="shot shot-dark" src="/shots/settings-dark.png" alt="The Settings tab, with the packing options of the dot layout and the Units group, in the dark theme" style="max-width: 240px;">
 
 ## Units
 
-Graph Modeler shows and takes a length in **inches** or **millimeters** (spelled millimetres in most countries other than the United States, and the app
-follows your region). It is used wherever you choose or type a length:
+Graph Modeler shows and takes a length in **inches** or **millimeters**. It is spelled millimetres in most countries other than the United
+States, and the app follows your region.
+
+A unit is used wherever you choose or type a length:
 
 - the **Height** and **Width** of a node in the [Designer](/docs/designer/);
 - the **space between separate parts** of a graph, under [Settings](/docs/settings/), in the options of the layout; and
@@ -23,14 +29,18 @@ There are two settings, in the **Units** group of the Settings tab:
 | **Units for this project** | In the project file. | The unit the lists and boxes use for this project. A file says which unit its author worked in, so a colleague who opens it sees what you saw. |
 | **Units for new projects** | On this computer, not in the project. | The unit a new project starts in. You set it once and it is remembered. The first time the app runs it is chosen from your region: inches in the United States, Liberia and Myanmar, millimeters elsewhere. |
 
-If you open a file whose unit is not the one you prefer, the file's unit is used, and a notice under the project name offers to **switch** the project to yours or
-to **keep** it. Switching can be undone. Opening a file never marks it as changed. A file with no unit in it, such as one saved before there were units or one exported from
-the Excel tool, takes your preference, and keeps it from then on.
+### Opening a file in another unit
+
+- **The file's unit is used.** A notice under the project name offers to **switch** the project to yours or to **keep** it. Switching can be undone.
+- **Opening a file never marks it as changed.**
+- **A file with no unit in it takes your preference**, and keeps it from then on. That is a file saved before there were units, or one exported from the Excel tool.
 
 ### What changes, and what does not
 
-A unit decides only how a number is shown and typed. Graphviz works in inches for the size of a node, and in whole points (72 to the inch) for the space between
-packed parts, and that is what the project file and the DOT hold, whichever unit you work in. So:
+::: info A unit changes only how a number is shown and typed
+Graphviz works in inches for the size of a node, and in whole points (72 to the inch) for the space between packed parts. That is what the
+project file and the DOT hold, whichever unit you work in.
+:::
 
 - Changing the unit of a project does not change a graph. A node 0.5 inches high is 12.7 millimeters high, and the Designer converts the number it shows.
 - A length typed in millimeters is written to the format in inches, to four decimal places.
@@ -39,9 +49,14 @@ packed parts, and that is what the project file and the DOT hold, whichever unit
 
 ## Packing
 
-A graph often falls into **parts**, groups of nodes joined to each other and to nothing else. Graphviz lays out each part by itself and then **packs** them together.
-Every layout except **patchwork**, which draws a treemap, can do this. In the **dot** layout the parts sit side by side in a row until you ask for packing, and the other layouts pack
-the parts unless told otherwise.
+A graph often falls into **parts**, groups of nodes joined to each other and to nothing else. Graphviz lays out each part by itself and then
+**packs** them together.
+
+| Layout | Packing |
+| --- | --- |
+| **dot** | The parts sit side by side in a row until you ask for packing. |
+| **patchwork** | Cannot pack: it draws a treemap. |
+| Every other layout | Packs the parts unless told otherwise. |
 
 Under **Settings**, in **Options for the** *layout* **layout**, three settings control it:
 
@@ -51,15 +66,23 @@ Under **Settings**, in **Options for the** *layout* **layout**, three settings c
 | **Pack mode** | How the parts are fitted together, below. Choosing one turns packing on, whether or not a gap is chosen. |
 | **Array packing options** | Used when the pack mode is **array**, below. |
 
-The gap and the mode do not depend on each other. Either alone is enough.
+::: tip Either setting alone is enough
+The gap and the mode do not depend on each other.
+:::
 
 ### Pack modes
 
-- **node** (the default): the parts are packed by the shapes of their nodes and edges, as close as they can be without overlapping.
-- **clust**: the clusters at the top level are kept whole.
-- **graph**: each part is treated as a box, the smallest rectangle that holds it.
-- **array**: the parts are placed in a grid, a row at a time. By default the number of columns is about the square root of the number of parts, the biggest part comes first,
-  and a part that is smaller than its cell is centered.
+| Mode | How the parts are fitted together |
+| --- | --- |
+| **node** (the default) | By the shapes of their nodes and edges, as close as they can be without overlapping. |
+| **clust** | The clusters at the top level are kept whole. |
+| **graph** | Each part is treated as a box, the smallest rectangle that holds it. |
+| **array** | In a grid, a row at a time. |
+
+With **array**, by default the number of columns is about the square root of the number of parts, and the biggest part comes first. A part that
+is smaller than its cell is centered.
+
+### Array packing options
 
 The **array packing options** are letters and a number, written one after another:
 
@@ -76,6 +99,11 @@ For example `c3tl` fills columns first, three to a column, with the parts aligne
 
 ### The osage layout and clusters
 
-The osage layout packs the inside of each cluster as well as the whole graph, so it is the one layout that reads these settings in a cluster. In the Designer, a cluster style
-made for osage has a **Packing (osage layout)** group with the **Margin** between the packed parts and the **Pack mode**, in the same units. Every other layout ignores them in a cluster,
-and uses the settings of the whole graph.
+The osage layout packs the inside of each cluster as well as the whole graph, so it is the one layout that reads these settings in a cluster.
+
+In the Designer, a cluster style made for osage has a **Packing (osage layout)** group with the **Margin** between the packed parts and the
+**Pack mode**, in the same units.
+
+::: info Only osage reads packing in a cluster
+Every other layout ignores the cluster's packing settings, and uses the settings of the whole graph.
+:::

@@ -6,11 +6,16 @@ description: "Placeholders are words in braces, such as {label}, that Graph Mode
 # Placeholders
 
 A **placeholder** is a word in braces, such as `{label}`, that Graph Modeler replaces with a value when it builds the graph. They let one
-piece of text serve many rows: a style can wrap every label in the same markup, and a query can number its rows and clusters. This page
-lists the placeholders that are built in, says where each one works, and shows how to make your own.
+piece of text serve many rows: a style can wrap every label in the same markup, and a query can number its rows and clusters.
 
-All placeholders are written the same way, `{name}`, and capital letters do not matter: `{Label}` is the same as `{label}`. A placeholder
-that nothing replaces is left as it was typed, so a mistake is easy to see.
+This page lists the placeholders that are built in, says where each one works, and shows how to make your own.
+
+- All placeholders are written the same way, `{name}`.
+- Capital letters do not matter: `{Label}` is the same as `{label}`.
+
+::: tip A mistake is easy to see
+A placeholder that nothing replaces is left as it was typed.
+:::
 
 ## Where placeholders work
 
@@ -28,8 +33,8 @@ The rest of this page goes through the first five. The file name placeholders ha
 
 ## In labels
 
-A style's **Format** may set a label for the things that use it. If the format has `{label}` in it, the label of the row goes there. This
-is how a style puts the same frame around every label, such as a bold word, a bracket or a picture:
+A style's **Format** may set a label for the things that use it. If the format has `{label}` in it, the label of the row goes there, which is
+how a style puts the same frame around every label, such as a bold word, a bracket or a picture:
 
 ```text
 shape=box label="Team: {label}"
@@ -53,27 +58,30 @@ label=<<table border="0" cellborder="0"><tr><td><img src="server.png"/></td><td>
 
 ### The view and the project
 
-Two more placeholders work in every label and tooltip, and in the values of the **Attributes** column and of a style's Format (so `URL="{view}.html"` works), wherever the text comes from: a row's own **Label**, **External Label** and **Tooltip**, a
-style's Format, a cluster's label, and the label of the graph itself, which a row with the keyword `graph` gives. They also work in the DOT that
-a native row (`>` in the **Item** column) writes as it is, so a row with `label="{view}"` in the **Label** column titles the graph.
-
 | Placeholder | Is replaced by |
 | --- | --- |
 | `{view}` | The name of the view being drawn |
 | `{project}` | The name of the project, as shown in the Project name box |
 
-They let a graph say what it is showing. A `graph` row with the label `Network map: {view}` titles each diagram with its view, and **Publish all views**
-writes every file with its own title. The same words are used for the [Knowledge Graph](/docs/knowledge-graph/), and they are worked out when the graph is
-drawn, so switching the view changes them at once.
+They work wherever the text comes from:
 
-The style [preview](/docs/styles/) on the Styles tab has no row to take a label from, so it shows a placeholder as it was typed. The
-same placeholders are used when the [Knowledge Graph](/docs/knowledge-graph/) is made, so the labels there match the diagram.
+- every label and tooltip: a row's own **Label**, **External Label** and **Tooltip**, a style's Format, a cluster's label, and the label of the graph itself, which a row with the keyword `graph` gives;
+- the values of the **Attributes** column and of a style's Format, so `URL="{view}.html"` works;
+- the DOT that a native row (`>` in the **Item** column) writes as it is, so a row with `label="{view}"` in the **Label** column titles the graph.
+
+::: tip Title each diagram with its view
+A `graph` row with the label `Network map: {view}` titles each diagram with its view, and **Publish all views** writes every file with its own title.
+:::
+
+They are worked out when the graph is drawn, so switching the view changes them at once. The same words are used when the
+[Knowledge Graph](/docs/knowledge-graph/) is made, so the labels there match the diagram.
+
+The style [preview](/docs/styles/) on the Styles tab has no row to take a label from, so it shows a placeholder as it was typed.
 
 ## In the values of a SQL query
 
 A query on the SQL tab can number the rows it produces, and the clusters it makes. Write the placeholder in any text value of the result,
-and the number is put there as the rows are made. A `{view}` or `{project}` in a value is not replaced by the query; it goes into the row as typed
-and is replaced when the graph is drawn, so each view shows its own name.
+and the number is put there as the rows are made.
 
 | Placeholder | Is replaced by |
 | --- | --- |
@@ -84,9 +92,16 @@ and is replaced when the graph is drawn, so each view shows its own name.
 | `{step}` | The number in an `ENUMERATE` loop, as it goes from `START AT` to `STOP AT`. |
 | `{id}` | In the `SQL FOR DATA` query of an `ITERATE`, the ID being worked on. |
 
-`{rsc}` and `{step}` may be used in any value. `{clc}` and `{scc}` are for the cluster columns: **Cluster Style Name** and
-**Cluster Attributes**, and the same two for subclusters. When the clusters are written as `Cluster1`, `Cluster2` and deeper, they work in
-every cluster column and in the values of the rows as well. Some examples:
+| Placeholder | Where it can be used |
+| --- | --- |
+| `{rsc}`, `{step}` | Any value. |
+| `{clc}`, `{scc}` | The cluster columns: **Cluster Style Name** and **Cluster Attributes**, and the same two for subclusters. When the clusters are written as `Cluster1`, `Cluster2` and deeper, every cluster column and the values of the rows as well. |
+
+::: info {view} and {project} wait for the drawing
+A `{view}` or `{project}` in a value is not replaced by the query. It goes into the row as typed and is replaced when the graph is drawn, so each view shows its own name.
+:::
+
+### Examples
 
 ```sql
 SELECT [Task] AS [Item], 'sortv={rsc}' AS [Attributes] FROM [plan$]
@@ -106,15 +121,21 @@ SELECT TRUE AS [ENUMERATE], MIN(CLng([Year])) AS [START AT], MAX(CLng([Year])) A
 FROM [shells$]
 ```
 
-One node for each year, from the earliest in the sheet to the latest. [Enumerate values](/docs/sql-extensions/enumerate/) says more about it, and [Iterate query results](/docs/sql-extensions/iterate/) about `ITERATE`.
+One node for each year, from the earliest in the sheet to the latest.
 
-[Number rows and clusters](/docs/sql-extensions/counters/) shows them at work, keeping an order and giving each cluster a style.
+- [Enumerate values](/docs/sql-extensions/enumerate/) says more about `ENUMERATE`, and [Iterate query results](/docs/sql-extensions/iterate/) about `ITERATE`.
+- [Number rows and clusters](/docs/sql-extensions/counters/) shows the counters at work, keeping an order and giving each cluster a style.
 
 ### The Excel tool's spelling
 
-The Excel tool wrote the three counters between percent signs: `%clc%`, `%scc%` and `%rsc%`. Graph Modeler writes them in braces like all
-the others, and the old spelling still works wherever the new one does. A script from the Excel tool needs no change, and a project or an exchange
-file that has the old spelling in its settings is given the new one when it is opened. Use either, but the braces are the form to learn.
+::: info The old spelling still works
+The Excel tool wrote the three counters between percent signs: `%clc%`, `%scc%` and `%rsc%`. Graph Modeler writes them in braces like all the
+others, and the old spelling still works wherever the new one does.
+:::
+
+- A script from the Excel tool needs no change.
+- A project or an exchange file that has the old spelling in its settings is given the new one when it is opened.
+- Use either, but the braces are the form to learn.
 
 ## Your own placeholders
 
@@ -130,11 +151,19 @@ From then on, every `{year}` in the **queries** after that line is replaced by `
 SELECT [Name] AS [Item] FROM [sales$] WHERE [Year] = {year}
 ```
 
-This keeps a value that changes, such as the year or the month to look at, in one place at the top of the script. The replacement is
-plain text, so write the value as the query needs it: `'West'` with its quotes for a text value, and without quotes for a number. A later
-`SET PLACEHOLDER` with the same name replaces the value for the lines that follow it. Placeholders you define work in queries, not in the
-values the queries return.
+This keeps a value that changes, such as the year or the month to look at, in one place at the top of the script.
 
-The [Mappings](/docs/mappings/#placeholders) tab can write a `SET PLACEHOLDER` line from a form, with a prompt in a comment above it, and a filter there can use a placeholder as its value.
+::: warning The replacement is plain text
+Write the value as the query needs it: `'West'` with its quotes for a text value, and without quotes for a number.
+:::
 
-The [left pane](/docs/left-pane/#parameters) shows a box for each of your own placeholders, so you can try a value and run the script without leaving the tab you are on. In [Simple mode](/docs/simple-mode/) the same boxes are how a person who only runs the model gives its values.
+- A later `SET PLACEHOLDER` with the same name replaces the value for the lines that follow it.
+- Placeholders you define work in queries, not in the values the queries return.
+
+### Other places that use them
+
+| Where | What it does |
+| --- | --- |
+| The [Mappings](/docs/mappings/#placeholders) tab | Writes a `SET PLACEHOLDER` line from a form, with a prompt in a comment above it. A filter there can use a placeholder as its value. |
+| The [left pane](/docs/left-pane/#parameters) | Shows a box for each of your own placeholders, so you can try a value and run the script without leaving the tab you are on. |
+| [Simple mode](/docs/simple-mode/) | The same boxes are how a person who only runs the model gives its values. |

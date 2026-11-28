@@ -5,7 +5,11 @@ description: "The Settings tab holds choices that apply to the whole project, su
 # The Settings tab
 
 Settings are the choices that apply to the whole project, such as how it is laid out and what is written into the graph. They are saved
-with the project. The ones you flip between often, such as the layout engine, are also buttons on the [Diagram](/docs/diagram/) tab.
+with the project, except the few marked as kept on this computer.
+
+::: tip The ones you change often are buttons too
+The settings you flip between often, such as the layout engine, are also buttons on the [Diagram](/docs/diagram/) tab.
+:::
 
 <img class="shot shot-light" src="/shots/settings-light.png" alt="The Settings tab, in groups">
 <img class="shot shot-dark" src="/shots/settings-dark.png" alt="The Settings tab in the dark theme">
@@ -14,8 +18,13 @@ Where a setting has a picture, such as the layout engine, the picture of the one
 
 ## Language
 
-The first group is the language of the program itself: a list of the languages it has (English first, then the languages that come with the program in alphabetical order, and any file you add last), and two buttons, one that opens the folder for your own language files and one that
-reads the files again. The choice is saved on this computer and not with the project. See [Languages](/docs/languages/).
+The first group is the language of the program itself. The choice is saved on this computer and not with the project. See [Languages](/docs/languages/).
+
+| Control | What it does |
+| --- | --- |
+| The list | The languages the program has: English first, then the languages that come with the program in alphabetical order, and any file you add last. |
+| The folder button | Opens the folder for your own language files. |
+| The circular arrow | Reads the files again. |
 
 ## Layout
 
@@ -31,10 +40,11 @@ reads the files again. The choice is saved on this computer and not with the pro
 
 This group is named after the layout in use, such as "Options for the dot layout", and shows only the options that layout has.
 
-- **dot:** edges between clusters, the newer ranking, how clusters are ranked, and the order of the edges out of or into a node.
-- **neato, fdp and sfdp:** how overlapping nodes are moved apart, the dimensions, and for some of them the mode, the model and the smoothing.
-- **Every layout except patchwork:** the **space between separate parts**, the **pack mode** and the **array packing options**, which say how the parts of a graph that are not joined are fitted
-  together. See [Units and packing](/docs/units-and-packing/#packing).
+| Layout | Options |
+| --- | --- |
+| **dot** | Edges between clusters, the newer ranking, how clusters are ranked, and the order of the edges out of or into a node. |
+| **neato**, **fdp**, **sfdp** | How overlapping nodes are moved apart, the dimensions, and for some of them the mode, the model and the smoothing. |
+| Every layout except **patchwork** | The **space between separate parts**, the **pack mode** and the **array packing options**, which say how the parts of a graph that are not joined are fitted together. See [Units and packing](/docs/units-and-packing/#packing). |
 
 ## Units
 
@@ -47,10 +57,13 @@ See [Units and packing](/docs/units-and-packing/#units) for what changes when a 
 
 ## On this computer
 
-**Show the invitation on an empty project** is ticked until you close the card that says "Starting from a spreadsheet?" on the Data tab of an empty project, or save a first mapping. Tick it again to bring the card back.
-It is kept on this computer and not with the project. See [The Mappings tab](/docs/mappings/#a-first-project).
+These settings are kept on this computer and not with the project.
 
-**Graphviz** chooses which Graphviz draws the pictures: the one included with the program, or the one installed on your computer, each shown with its version number. With no Graphviz installed, the other choice is to draw no pictures. **Show which Graphviz drew the diagram** puts a small line in a strip under the diagram, and takes it away. Both are kept on this computer and not with the project. See [The included Graphviz](/docs/builtin-graphviz/).
+| Setting | What it does |
+| --- | --- |
+| **Show the invitation on an empty project** | Shows the card that says "Starting from a spreadsheet?" on the Data tab of an empty project. It is ticked until you close the card or save a first mapping; tick it again to bring the card back. See [The Mappings tab](/docs/mappings/#a-first-project). |
+| **Graphviz** | Which Graphviz draws the pictures: the one included with the program, or the one installed on your computer, each shown with its version number. With no Graphviz installed, the other choice is to draw no pictures. See [The included Graphviz](/docs/builtin-graphviz/). |
+| **Show which Graphviz drew the diagram** | Puts a small line in a strip under the diagram, or takes it away. |
 
 ## Cluster style names
 
@@ -72,14 +85,21 @@ joins them, `{name} {affix}`. See [Styles](/docs/styles/#naming-clusters).
 
 Three groups, with the same shape. Each says which of the parts of a node, an edge or a cluster are written, and what to do when one is blank.
 
-- **Include** choices for the label, the external label and the tooltip. Edges also have the head label, the tail label and ports, and can leave
-  out edges that name an item with no row of its own. A tooltip is written to the DOT and to every published SVG, and a browser shows it when
-  the pointer rests on the node. The picture on the Diagram tab cannot show tooltips; see [Tooltips](/docs/diagram/#tooltips). A new project
-  includes the external label of nodes; a saved project keeps its own choice.
-- **When Label is blank** and **When Tooltip is blank** choose between using the default (the item's name or the edge's name) and leaving it empty.
-- **Include stand-alone nodes** keeps nodes that no edge touches.
-- **Apply "strict" rules** removes duplicate edges, **Concentrate edges** merges edges that share a path, and **Force xlabel placement** makes sure
-  external labels are drawn.
+| Setting | What it does |
+| --- | --- |
+| **Include** choices | Write the label, the external label and the tooltip. Edges also have the head label, the tail label and ports, and can leave out edges that name an item with no row of its own. |
+| **When Label is blank**, **When Tooltip is blank** | Use the default (the item's name or the edge's name), or leave it empty. |
+| **Include stand-alone nodes** | Keeps nodes that no edge touches. |
+| **Apply "strict" rules** | Removes duplicate edges. |
+| **Concentrate edges** | Merges edges that share a path. |
+| **Force xlabel placement** | Makes sure external labels are drawn. |
+
+- A new project includes the external label of nodes; a saved project keeps its own choice.
+- A tooltip is written to the DOT and to every published SVG, and a browser shows it when the pointer rests on the node.
+
+::: info The Diagram tab cannot show tooltips
+The picture on the Diagram tab is shown as an image, which never shows tooltips. See [Tooltips](/docs/diagram/#tooltips).
+:::
 
 ## Publishing
 
@@ -94,9 +114,11 @@ Three groups, with the same shape. Each says which of the parts of a node, an ed
 
 [Publishing](/docs/publishing/) explains how the template, the style and the counter make a file name.
 
-**Publishing, advanced** holds the Graphviz renderer. The default is Graphviz's own choice, which is best unless you know you need another.
+::: tip Publishing, advanced
+This group holds the Graphviz renderer. The default is Graphviz's own choice, which is best unless you know you need another.
+:::
 
 ## Troubleshooting
 
-**Graphviz verbose messages** asks Graphviz to describe what it is doing, and its messages show in the left pane. It is for finding out why a layout
-did something, and it is not saved with the project.
+**Graphviz verbose messages** asks Graphviz to describe what it is doing, and its messages show in the left pane. It is for finding out why a
+layout did something, and it is not saved with the project.

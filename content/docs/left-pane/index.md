@@ -5,36 +5,58 @@ description: "The left pane holds what belongs to the whole project: opening and
 # The left pane
 
 The pane on the left stays where it is as you move from tab to tab. It holds what belongs to the whole project: opening and saving it,
-the values a script asks for, undo, the choice of view, publishing, and the messages about what the app found. This page goes through it from the top.
-[Simple mode](/docs/simple-mode/) shows a smaller version of it.
+the values a script asks for, undo, the choice of view, publishing, and the messages about what the app found.
+
+This page goes through it from the top. [Simple mode](/docs/simple-mode/) shows a smaller version of it.
 
 <img class="shot shot-light" src="/shots/left-pane-light.png" alt="The left pane: project name, buttons, Edit, Style view, and Publish with a list of the files written">
 <img class="shot shot-dark" src="/shots/left-pane-dark.png" alt="The left pane in the dark theme">
 
 ## Narrowing the pane
 
-On a small screen, or in a window that shares the screen with another, the pane takes room that the tabs need. The button at the top right of
-the pane, with a picture of a panel closing, narrows it to a thin strip. **Ctrl+B** does the same, and brings the pane back (Command+B on a Mac).
-The same button, now showing a panel opening, is at the top of the strip.
+On a small screen, or in a window that shares the screen with another, the pane takes room that the tabs need. It can be narrowed to a thin strip.
 
-The strip keeps the buttons: New, Open, Save, Save as, Save a copy for sharing, Undo, Redo, Publish and Publish all views. A red dot on **Save** means that the project has
-changes that are not saved. When the data has problems, or a file could not be opened, a red number under the buttons says how many, and pressing it opens the whole pane
-to list them. Another number, in a gray badge with the reset icon above it, says how many [parameter values](#parameters) differ from the ones in the script, so that a run never depends on a value you cannot see; pressing it opens the pane. Everything else the pane shows, such as the folder, the file name and the messages, waits for you to open it again.
-The app remembers which way you left the pane, for the next time you start it.
+| Control | Action |
+| --- | --- |
+| The button at the top right of the pane, with a picture of a panel closing | Narrows the pane to a strip. |
+| The same button at the top of the strip, now showing a panel opening | Brings the pane back. |
+| **Ctrl+B** (Command+B on a Mac) | Does either. |
 
-**The strip has the Run button too,** wherever the pane has one, which is whenever the project has SQL: the **Run SQL** button, after Undo and Redo, and in [Simple mode](/docs/simple-mode/) the **Run**
-button, after Open. It does what the button in the pane does, so a workbook that was revised can be run again with the pane narrow, and the diagram keeps the room. Rest the pointer on it and it lists the
-values it will use, such as `year = 2026`. If the run cannot be made, because a data file is not chosen or is not found, pressing it opens the pane, which shows what is missing, and the same happens if the script cannot run
-at all. In Simple mode the red number also counts the lines of a run that failed.
+The app remembers which way you left the pane, for the next time you start it. The strip is there in Simple mode too, and so is the button.
 
-The strip is there in Simple mode too, and so is the button that narrows the pane and brings it back.
+### What the strip shows
+
+| On the strip | What it means |
+| --- | --- |
+| New, Open, Save, Save as, Save a copy for sharing, Undo, Redo, Publish and Publish all views | The same buttons as in the pane. |
+| A red dot on **Save** | The project has changes that are not saved. |
+| A red number under the buttons | How many problems the data has, or files that could not be opened. Press it to open the whole pane and list them. |
+| A number in a gray badge, with the reset icon above it | How many [parameter values](#parameters) differ from the ones in the script, so that a run never depends on a value you cannot see. Press it to open the pane. |
+
+Everything else the pane shows, such as the folder, the file name and the messages, waits for you to open it again.
+
+### The Run button on the strip
+
+The strip has the Run button wherever the pane has one, which is whenever the project has SQL: **Run SQL**, after Undo and Redo, or in
+[Simple mode](/docs/simple-mode/) **Run**, after Open.
+
+- It does what the button in the pane does, so a workbook that was revised can be run again with the pane narrow, and the diagram keeps the room.
+- Rest the pointer on it and it lists the values it will use, such as `year = 2026`.
+- If the run cannot be made, because a data file is not chosen or is not found, or the script cannot run at all, pressing it opens the pane, which shows what is missing.
+- In Simple mode the red number also counts the lines of a run that failed.
 
 ## The project
 
-The top of the pane has the **Project name**, in a box you can type in. A new project is called Untitled. The name is kept in the project
-file, and it is the name of the graph on the first line of the [DOT](/docs/dot/), such as `digraph "Order fulfillment"`. It is not the name of
-the file: you can rename one without the other. Press Enter or click away to keep a new name, or press Esc to put the old one back. A blank
-name is not accepted. A change of name can be undone like any other change.
+The top of the pane has the **Project name**, in a box you can type in. A new project is called Untitled.
+
+::: info The project name is not the file name
+The name is kept in the project file, and it is the name of the graph on the first line of the [DOT](/docs/dot/), such as
+`digraph "Order fulfillment"`. You can rename the project or the file without the other.
+:::
+
+- Press Enter or click away to keep a new name, or press Esc to put the old one back.
+- A blank name is not accepted.
+- A change of name can be undone like any other change.
 
 A dot beside the words **Project name**, and the red dot on **Save**, mean there are changes that are not saved. Under the box are the file the project was saved in, or
 **Not saved yet**, the number of rows that have something in them, and the number of styles.
@@ -49,27 +71,48 @@ A dot beside the words **Project name**, and the red dot on **Save**, mean there
 
 On a Mac the keys use Command in place of Ctrl.
 
-**Dropping a file.** Instead of using **Open**, you can drag a project file from your file manager and drop it anywhere on the window. The
-mouse pointer shows that the file can be dropped. It opens just as it would with **Open**, including the question about unsaved changes first.
-One file at a time, and only a file that ends in `.json`; the exchange files of the Excel tool also end in `.json` and open the same way.
+::: tip Drop a file to open it
+Drag a project file from your file manager and drop it anywhere on the window; the mouse pointer shows that it can be dropped. It opens just as it
+would with **Open**, including the question about unsaved changes first.
+:::
 
-If a file cannot be opened or saved, the reason is shown under the buttons. A project is a plain JSON file, and **SVG post-processing**
-starts off each time one is opened. If a file cannot be opened, the project you were working on stays as it is, and **Save** asks for a
-file name and does not write over the file that could not be read.
+Only one file at a time can be dropped, and only a file that ends in `.json`. The exchange files of the Excel tool also end in `.json` and open the same way.
+
+### When a file cannot be opened or saved
+
+- The reason is shown under the buttons.
+- The project you were working on stays as it is.
+- **Save** then asks for a file name, and does not write over the file that could not be read.
+
+A project is a plain JSON file, and **SVG post-processing** starts off each time one is opened.
 
 ## Run SQL
 
-Whenever the project has SQL, the pane has the **Run SQL** button, under the project buttons or under the parameters, and says how many rows the run made. It is the button the [SQL tab](/docs/sql/) has, so a mapping that was just
-saved can be run from here, without going to another tab.
+Whenever the project has SQL, the pane has the **Run SQL** button, under the project buttons or under the parameters, and says how many rows the run made.
+It is the button the [SQL tab](/docs/sql/) has, so a mapping that was just saved can be run from here, without going to another tab.
 
-**When the rows are out of date,** a small dot appears on the button, here, on the strip and on the SQL tab, and a line above the tab says why, with a **Run SQL** button (it is on every tab but Settings and SVG, and not on the About page, so it is there when a mapping is saved): the SQL or a value typed
-for it has changed since the rows were made (adding a style name to a mapping is one), or a data file was changed after the run began (it is looked for when you come back to the window, for example from the program that saved the workbook).
-Running the script clears it. Changing how things look, such as the format of a style, does not call for a run, so it does not show. The program only knows about runs made since the project was opened.
+### When the rows are out of date
+
+A small dot appears on the button, here, on the strip and on the SQL tab. A line above the tab says why, with a **Run SQL** button. That line
+is on every tab but Settings and SVG, and not on the About page, so it is there when a mapping is saved.
+
+The rows are out of date when:
+
+- the SQL, or a value typed for it, has changed since the rows were made (adding a style name to a mapping is one); or
+- a data file was changed after the run began. It is looked for when you come back to the window, for example from the program that saved the workbook.
+
+Running the script clears it. Changing how things look, such as the format of a style, does not call for a run, so it does not show.
+
+::: info Only runs since the project was opened count
+The program only knows about runs made since the project was opened.
+:::
 
 ## Parameters
 
-When the script of the project has [placeholders](/docs/placeholders/#your-own-placeholders), lines such as `SET PLACEHOLDER year = 2026`, a **Parameters** section appears with a box for each one. It lets
-you try a value without leaving the tab you are on. A project with no placeholders has no such section.
+When the script of the project has [placeholders](/docs/placeholders/#your-own-placeholders), lines such as `SET PLACEHOLDER year = 2026`, a
+**Parameters** section appears with a box for each one. It lets you try a value without leaving the tab you are on.
+
+A project with no placeholders has no such section.
 
 - **The label** of a box is the placeholder's name in braces, such as `{tube line}`, which is what to write in the statements that use it. Hover over it to read the question the placeholder asks, which is its comment in the script.
 - **The box** starts with the value the script gives. Type another and press **Enter**, or press the **Run SQL** button under the boxes. It is the button the [SQL tab](/docs/sql/) has, and it does the same thing: it runs the script and replaces the rows as
@@ -83,38 +126,45 @@ In [Simple mode](/docs/simple-mode/) the same boxes are labelled with their ques
 
 ## Edit
 
-**Undo** and **Redo** step through your changes, one change at a time. A paste, a fill or a run of a SQL script is one change. Under the
-buttons the pane says what the next undo would take back, such as **Undo: Change setting**. The keys are Ctrl+Z and Ctrl+Y.
+**Undo** and **Redo** step through your changes, one change at a time. A paste, a fill or a run of a SQL script is one change.
+
+| Control | Action | Keys |
+| --- | --- | --- |
+| **Undo** | Takes back the last change. The pane says what it would take back, such as **Undo: Change setting**. | Ctrl+Z |
+| **Redo** | Puts it back. | Ctrl+Y |
 
 ## Style view
 
 The list appears when the project has more than one [view](/docs/styles/#views). The view you choose decides which styles are in use, so it
-changes the diagram, the DOT, the Knowledge Graph and what **Publish** writes. The file name can carry the view's name, which is how a set
-of files from different views is told apart.
+changes the diagram, the DOT, the Knowledge Graph and what **Publish** writes.
+
+The file name can carry the view's name, which is how a set of files from different views is told apart.
 
 ## Publish
 
 **Publish** writes the graph to files. It never opens them, and it never changes the project. A first publish is described in
 [Getting started](/docs/getting-started/#publish).
 
-In the pane, the two buttons come after **Folder**, **File name**, **Write** and **Add to the name**, which are described below. In a window less than 800 pixels high, they and the list of the files written stay in view at the bottom of the pane.
+| Button | Action |
+| --- | --- |
+| **Publish** | Writes the files for the view that is chosen. |
+| **Publish all views** | Writes a set of files for every view. |
 
-- **Publish** writes the files for the view that is chosen.
-- **Publish all views** writes a set of files for every view.
-
-Both are dimmed when nothing is chosen to be written, and the tip on the button says so. They are also dimmed if the only thing chosen is the
-diagram and Graphviz is not found.
+- In the pane, the two buttons come after **Folder**, **File name**, **Write** and **Add to the name**, which are described below.
+- In a window less than 800 pixels high, the buttons and the list of the files written stay in view at the bottom of the pane.
+- Both buttons are dimmed when nothing is chosen to be written, and the tip on the button says so. They are also dimmed if the only thing chosen is the diagram and Graphviz is not found.
 
 ### Where the files go
 
-- **Folder** is where the files are written. Until you choose one, it is the folder of the project file you have open, and when there is
-  none yet, your Documents folder. The folder is shown on one line, shortened in the middle; point at it to read the whole path. The folder button chooses another. The choice is kept until you close the app, and it is not saved in the
-  project.
-- **File name** is the start of each file name. A line under the box shows the name the **next** publish will use and the kinds of file it
-  will write, such as `Graph All Styles 002.svg .json .gv`. The rest of the name, such as where the view and the number go, comes from the
-  **File name template** under [Settings](/docs/settings/). [Publishing](/docs/publishing/) explains the template, the placeholders and the styles.
-- **Add to the name** keeps a publish from overwriting the last one. **Nothing** replaces the files, **Date and time** adds the time of
-  the publish, and **Counter** adds 001, 002 and so on, carrying on from the highest number that is in the folder.
+| Choice | What it does |
+| --- | --- |
+| **Folder** | Where the files are written. Until you choose one, it is the folder of the project file you have open, and when there is none yet, your Documents folder. |
+| **File name** | The start of each file name. A line under the box shows the name the **next** publish will use and the kinds of file it will write, such as `Graph All Styles 002.svg .json .gv`. |
+| **Add to the name** | Keeps a publish from overwriting the last one. **Nothing** replaces the files, **Date and time** adds the time of the publish, and **Counter** adds 001, 002 and so on, carrying on from the highest number that is in the folder. |
+
+- The folder is shown on one line, shortened in the middle; point at it to read the whole path. The folder button chooses another.
+- The folder you choose is kept until you close the app, and it is not saved in the project.
+- The rest of the name, such as where the view and the number go, comes from the **File name template** under [Settings](/docs/settings/). [Publishing](/docs/publishing/) explains the template, the placeholders and the styles.
 
 ### What is written
 
@@ -128,16 +178,18 @@ The three **Write** buttons choose the kinds of file. They are lit when on, and 
 
 The files of one publish share a name and differ in the extension.
 
-The app will not write over **the project file you have open**, so a file name that would land on it is refused. It will not write
-over a `.json` file that is not a Knowledge Graph either. In both cases nothing is written, and the pane says which name to change.
+::: info What Publish will not write over
+The app will not write over **the project file you have open**, or over a `.json` file that is not a Knowledge Graph. A name that would land on
+one is refused: nothing is written, and the pane says which name to change.
+:::
 
 ### The files written
 
-After a publish the pane lists the files it wrote. Click a name to open it in the program your computer uses for that kind of file. The
-arrow beside **Wrote 3 files** shows the first of them in the folder. An SVG that has script in it, which
-[post-processing](/docs/svg/) can add, asks first.
+After a publish the pane lists the files it wrote. The list is replaced by the next publish, and it is not kept when you close the app.
 
-The list is replaced by the next publish, and it is not kept when you close the app.
+- Click a name to open it in the program your computer uses for that kind of file.
+- The arrow beside **Wrote 3 files** shows the first of them in the folder.
+- An SVG that has script in it, which [post-processing](/docs/svg/) can add, asks first.
 
 ### SVG post-processing
 
@@ -146,7 +198,9 @@ and it is off each time a project is opened. It only changes SVG files.
 
 ## Messages
 
-Under **Publish**, the pane lists what the app found. A heading is there only when it has something to say, and some belong to one tab. A heading with a count has a mark: a green check when there is nothing, red for **Problems**, and amber for **Knowledge Graph messages** and **Graphviz messages**.
+Under **Publish**, the pane lists what the app found. A heading is there only when it has something to say, and some belong to one tab.
+
+A heading with a count has a mark: a green check when there is nothing, red for **Problems**, and amber for **Knowledge Graph messages** and **Graphviz messages**.
 
 | Heading | Shown | What it holds |
 | --- | --- | --- |
