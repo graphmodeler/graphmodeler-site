@@ -18,7 +18,7 @@ facts:
 
 This graph depicts a [system context diagram](https://en.wikipedia.org/wiki/System_context_diagram) of a hypothetical Consumer Notifications application: the people, applications, queue and systems around it, grouped into trust zones. **Actors**, **Applications**, and **Data Stores** each have an icon and a color, and each connection says how the two sides talk. 
 
-It is adapted from the [Context Diagram Toolkit](https://github.com/jjlong150/rv-kgf-context-diagram), a free, MIT-licensed set of workbooks. Its data was purposely seeded with small errors and incomplete information to make AI review interesting for the toolkit's case study.
+It is adapted from the [Context Diagram Toolkit](https://github.com/jjlong150/rv-kgf-context-diagram), a free, MIT-licensed toolkit. Since [version 1.1.0](https://github.com/jjlong150/rv-kgf-context-diagram/releases/tag/v1.1.0), the toolkit comes with Graph Modeler project files as well as its Excel workbooks. Its data was purposely seeded with small errors and incomplete information to make AI review interesting for the toolkit's case study.
 
 <ExampleDiagram image="/examples/context-diagram-review/context-diagram.svg" interactive="/examples/context-diagram-review/context-diagram-interactive.svg" alt="A system context diagram of a hypothetical Consumer Notifications application: icons for the people, applications, queue and systems, grouped in boxes for the corporate applications and the internet, with a legend at the top right" caption="It opens in a new tab, where it can be zoomed and hovered." />
 
@@ -46,5 +46,7 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 <ExampleDownload file="/examples/context-diagram-review/context-diagram-example.zip" size="42 KB">
 The project, its icons and the Knowledge Graph. The toolkit's data workbook is in its repository.
 </ExampleDownload>
+
+To draw context diagrams from your own data, download [version 1.1.0 of the toolkit](https://github.com/jjlong150/rv-kgf-context-diagram/releases/tag/v1.1.0). It has the data workbook to fill in, a Graph Modeler project that runs against it, and steps for running it in Graph Modeler.
 
 The icons are from [Tabler Icons](https://tabler.io/icons), MIT licensed. If you use Graph Modeler for client work, a [commercial license](/pricing/) is needed; for learning and your own projects it is free.
