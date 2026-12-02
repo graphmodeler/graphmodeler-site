@@ -64,6 +64,11 @@ Markers work anywhere on a page, in text, links and code blocks. The build stops
 not in this list, when a value is missing or has the wrong form, or when a file name does not contain the version. With
 `npm run dev`, saving `release.json` restarts the server so the pages show the new values.
 
+## Another language
+
+The Polish pages are in `content/pl/`. To add another language the app ships, start from the prompt in
+`templates/translate-site.md`, which records what was decided for Polish.
+
 ## The examples
 
 The **Examples** page (`content/examples/`, the menu item "Examples") is a gallery: a card for each example, with a picture, a title and one line. Each example is a short page: what was drawn, the diagram, the key aspects with links to the documentation, the Knowledge Graph in a viewer, and a zip to download. It is meant to show, not to teach: the downloaded project is the how-to.
