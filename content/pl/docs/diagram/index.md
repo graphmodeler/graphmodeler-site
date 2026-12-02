@@ -1,0 +1,139 @@
+---
+description: "Karta Diagram rysuje graf za pomocą Graphviz. Zmieniaj silnik układu, sposób prowadzenia krawędzi, kierunek i powiększenie, a obraz zostanie narysowany ponownie."
+---
+
+# Karta Diagram
+
+Karta Diagram rysuje graf za pomocą Graphviz. Obraz jest rysowany ponownie, gdy zmieniasz dane lub style.
+
+Przyciski nad nim zmieniają sposób, w jaki Graphviz rozmieszcza graf, więc możesz przełączać opcje, aż obraz będzie taki, jak chcesz.
+
+::: info Wymagania
+Ta karta potrzebuje Graphviz: dołączonego do programu albo [zainstalowanego](https://graphviz.org/download/). Zob.
+[Dołączony Graphviz](/pl/docs/builtin-graphviz/) i [Bez Graphviz](#bez-graphviz).
+:::
+
+<img class="shot shot-light" src="/shots/diagram-light.png" alt="Karta Diagram z przyciskami układu, prowadzenia krawędzi, typu grafu, kierunku i kolejności rysowania">
+<img class="shot shot-dark" src="/shots/diagram-dark.png" alt="Karta Diagram w ciemnym motywie">
+
+Diagram może też być wyświetlany obok danych: przycisk z podzielonym oknem na karcie Dane pokazuje go tam lub ukrywa. W obu przypadkach nad obrazem
+są te same przyciski; zob. [Karta Dane](/pl/docs/data/#podglad-grafu).
+
+## Przyciski
+
+Najedź wskaźnikiem na przycisk, aby przeczytać, co robi. Najczęściej używane są pierwsze, a te, które ustawia się raz i zostawia, są za nimi. Od lewej do prawej:
+
+| Grupa | Opcje |
+| --- | --- |
+| **Powiększenie** | Powiększenie i przyciski dopasowania obrazu. Zob. [Powiększenie](#powiekszenie). |
+| **Typ grafu** | Skierowany, ze strzałkami, albo nieskierowany, bez strzałek. |
+| **Silnik układu** | Sposób, w jaki Graphviz rozmieszcza węzły: osiem silników, od **dot** do **patchwork**. Zob. [Silniki układu](#silniki-układu). |
+| **Kierunek** | W którą stronę biegną poziomy: z góry na dół, od lewej do prawej, z dołu do góry lub od prawej do lewej. Używa go tylko silnik **dot**. |
+| **Sposób prowadzenia krawędzi** | Jak biegną krawędzie: krzywe (`spline`), linie proste, łamane, łuki, kąty proste (`ortho`) albo brak krawędzi. |
+| **Kolejność rysowania** | **Najpierw węzły** rysuje krawędzie nad węzłami, a **Najpierw krawędzie** rysuje je pod węzłami. |
+
+W przypadku prowadzenia krawędzi, kierunku i kolejności rysowania ponowne naciśnięcie włączonego przycisku przywraca wybór samego Graphviz. Te same opcje
+są na karcie **Ustawienia**, z obrazkiem używanej opcji obok każdej z nich.
+
+::: warning ortho może zgubić krawędź
+Prowadzenie krawędzi `ortho` może zgubić krawędź; Graphviz zgłasza wtedy błąd, ale mimo to rysuje graf. Obraz jest pokazywany z czerwonym
+komunikatem nad nim, ponieważ może być niekompletny. Wybór innego prowadzenia krawędzi lub kierunku zwykle rozwiązuje problem.
+:::
+
+### Powiększenie
+
+Pole pokazuje powiększenie w procentach.
+
+| Element | Działanie |
+| --- | --- |
+| Pole | Wpisz dowolną liczbę całkowitą od 5 do 800 albo wybierz ją z listy. |
+| Minus i plus | Przechodzą do następnej wartości: co 5% do 150%, co 25% do 400% i co 100% powyżej. |
+| Trzy przyciski dopasowania | Dopasowują cały obraz do okna, do szerokości okna lub do jego wysokości. |
+
+Gdy dopasowanie jest włączone, pole pokazuje wynikające z niego powiększenie, a przyciski minus i plus zaczynają od tej wartości.
+
+### Silniki układu
+
+<img class="shot shot-light" src="/shots/diagram-light.png" alt="Przyciski karty Diagram, wśród nich silniki układu" style="max-width: 240px;">
+<img class="shot shot-dark" src="/shots/diagram-dark.png" alt="Przyciski karty Diagram, wśród nich silniki układu, w ciemnym motywie" style="max-width: 240px;">
+
+| Silnik | Jak rozmieszcza węzły |
+| --- | --- |
+| **dot** | W poziomach, co pasuje do przepływów i hierarchii. |
+| **neato**, **fdp** | Modele sprężynowe, które przyciągają połączone węzły do siebie. |
+| **sfdp** | Model sprężynowy dla dużych grafów. |
+| **circo** | Na okręgu. |
+| **twopi** | W pierścieniach wokół środka. |
+| **osage** | Rozmieszcza klastry. |
+| **patchwork** | Rysuje mapę prostokątną (treemap). |
+
+### Kolejność rysowania
+
+Wybierz **Najpierw krawędzie**, gdy w dużym grafie krawędzie przecinają się za węzłem. Pozostałe dwie kolejności Graphviz, wszerz i w głąb,
+rzadko są potrzebne i znajdują się na karcie Ustawienia.
+
+### W wąskim oknie
+
+Rząd przycisków nie zmieściłby się w jednej linii, więc niektóre grupy zamieniają się w jeden przycisk każda: najpierw prowadzenie krawędzi, potem kierunek, a potem silniki układu.
+
+- Przycisk pokazuje wybraną opcję z małą strzałką.
+- Naciśnij go, aby zobaczyć wszystkie opcje z nazwami, i naciśnij jedną, aby ją wybrać. Działa tak samo jak przycisk.
+- Gdy okno znów jest szerokie, rząd przycisków wraca.
+- Powiększenie, typ grafu i kolejność rysowania pozostają bez zmian.
+
+## Rysowanie
+
+Dwa przyciski obok przycisku z podzielonym oknem na karcie Dane decydują, kiedy obraz jest rysowany.
+
+| Przycisk | Działanie |
+| --- | --- |
+| Okrężne strzałki | Rysuje po każdej zmianie. Wyłącz go dla dużego grafu, który rysuje się powoli. |
+| Drugi przycisk | Rysuje raz, gdy jesteś gotowy. |
+
+Nieaktualny obraz informuje o tym. Obraz leży na szarym tle tak, jak narysował go Graphviz, bez niczego dodanego wokół.
+
+Pasek u dołu karty podaje, który Graphviz narysował obraz, chyba że wyłączono to na karcie [Ustawienia](/pl/docs/settings/#na-tym-komputerze).
+
+### Komunikaty Graphviz
+
+- **Ostrzeżenia.** Jeśli Graphviz ma coś do powiedzenia o grafie, pojawia się to w lewym panelu w sekcji **Komunikaty Graphviz**.
+- **Błędy z obrazem.** Gdy Graphviz zgłasza błąd, ale mimo to rysuje graf, obraz jest pokazywany z czerwonym komunikatem nad nim.
+- **Błędy bez obrazu.** Jeśli Graphviz w ogóle nie może narysować grafu, komunikat o tym informuje i przytacza błąd.
+
+W każdym przypadku pełne komunikaty są w lewym panelu. Gdy w grupie **Rozwiązywanie problemów** na karcie Ustawienia włączone są **Szczegółowe komunikaty Graphviz**, Graphviz
+opisuje wszystko, co robi, co może oznaczać setki wierszy, więc lista się przewija.
+
+## Podpowiedzi
+
+Podpowiedź nadana węzłowi, krawędzi lub klastrowi jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Otwórz opublikowany plik w przeglądarce, a
+podpowiedź pojawi się, gdy wskaźnik zatrzyma się na elemencie.
+
+Obraz na tej karcie ich nie pokazuje. Jest wyświetlany jako obraz, co jest sposobem na pokazanie SVG z gwarancją, że żaden skrypt
+w nim nie zostanie uruchomiony, a przeglądarka nigdy nie pokazuje podpowiedzi dla zawartości obrazu.
+
+::: tip Aby widzieć podpowiedzi podczas pracy
+Włącz [przetwarzanie końcowe SVG](/pl/docs/svg/). Diagram jest wtedy pokazywany jako aktywna strona, więc jego podpowiedzi się pojawiają.
+:::
+
+::: warning Tylko dla reguł, którym ufasz
+Włączaj przetwarzanie końcowe SVG tylko dla reguł, którym ufasz; [strona SVG](/pl/docs/svg/) wyjaśnia dlaczego.
+:::
+
+Pola **Uwzględniaj podpowiedź** na karcie [Ustawienia](/pl/docs/settings/) decydują, czy podpowiedzi są w ogóle zapisywane.
+
+## Bez Graphviz
+
+Ta karta potrzebuje Graphviz: dołączonego do programu albo [zainstalowanego](https://graphviz.org/download/). Gdy go nie ma, karta o tym informuje:
+
+| W komunikacie | Działanie |
+| --- | --- |
+| Łącze | Pobiera Graphviz. |
+| Przycisk | Używa dołączonego Graphviz. Zob. [Dołączony Graphviz](/pl/docs/builtin-graphviz/). |
+| Drugi przycisk | Sprawdza ponownie. |
+
+Zamknij komunikat, jeśli nie chcesz go widzieć. Wszystko inne w aplikacji działa bez Graphviz, w tym karty Dane i
+Style, graf wiedzy i kod źródłowy DOT.
+
+## Zapisywanie obrazu
+
+Diagram na ekranie nie jest plikiem. Aby go zapisać, użyj **Publikuj** w lewym panelu. Zob. [Pierwsze kroki](/pl/docs/getting-started/).

@@ -21,13 +21,48 @@ Node 24 is used. The pages are in `content/`.
   pages with the closing slash too.
 - **The addresses the app uses** are the help buttons of its tabs and its About page: `/docs/data/`, `/docs/mappings/`, `/docs/sql/`,
   `/docs/designer/`, `/docs/styles/`, `/docs/diagram/`, `/docs/knowledge-graph/`, `/docs/dot/`, `/docs/settings/`, `/docs/svg/`
-  and `/docs/about/`, and also the home page, `/download/`, `/license/`, `/pricing/` and `/docs/builtin-graphviz/`. Do not
-  rename these without changing the app.
+  and `/docs/about/`, and also the home page, `/download/`, `/license/`, `/pricing/` and `/docs/builtin-graphviz/`. When the
+  app shows Polish, it opens all of these under `/pl/` (`/pl/docs/data/`, `/pl/pricing/`). Do not rename these without
+  changing the app.
 - **Every page has its own `description`** in its front matter, for search engines and shared links.
 - **Screenshots** are in `content/public/shots/`, each in a light and a dark version, shown with the classes `shot shot-light`
   and `shot shot-dark` (see `content/.vitepress/theme/custom.css`).
 - **Wording is original.** Nothing is copied from Graphviz's documentation; link to Graphviz's own page where an attribute
   needs explaining.
+
+## A new release
+
+The version, date, file names and sizes on the Download pages are kept once, in `content/.vitepress/release.json`. The English
+page (`content/download/`) and the Polish one (`content/pl/download/`) ask for them with markers, which are filled in when the
+site is built, so the two always name the same release.
+
+```json
+{
+  "version": "1.7.0",
+  "date": "2026-11-28",
+  "repository": "https://github.com/graphmodeler/graphmodeler-releases",
+  "files": {
+    "windows": { "name": "Graph-Modeler-Setup-1.7.0.exe", "size": "122 MB" },
+    ...
+  }
+}
+```
+
+On release day, change `version`, `date` (written year-month-day) and the `name` and `size` of each of the four files
+(`windows`, `mac`, `deb`, `appimage`), then add the What's new entry in both languages.
+
+| Marker | Becomes |
+| --- | --- |
+| `%%release.version%%` | `1.7.0` |
+| `%%release.date%%` | `November 28, 2026` on an English page, `28 listopada 2026 r.` on a Polish one |
+| `%%release.page%%` | The address of the release on GitHub (`…/releases/tag/v1.7.0`) |
+| `%%release.windows.name%%` | The file name. Also `mac`, `deb` and `appimage`. |
+| `%%release.windows.url%%` | The address to download the file. Also `mac`, `deb` and `appimage`. |
+| `%%release.windows.size%%` | The size as written in the file, such as `122 MB`. Also `mac`, `deb` and `appimage`. |
+
+Markers work anywhere on a page, in text, links and code blocks. The build stops with a message when a page has a marker that is
+not in this list, when a value is missing or has the wrong form, or when a file name does not contain the version. With
+`npm run dev`, saving `release.json` restarts the server so the pages show the new values.
 
 ## The examples
 

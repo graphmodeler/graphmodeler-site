@@ -1,0 +1,11 @@
+{
+  "version": "1.7.0",
+  "date": "2026-11-28",
+  "repository": "https://github.com/graphmodeler/graphmodeler-releases",
+  "files": {
+    "windows": { "name": "Graph-Modeler-Setup-1.7.0.exe", "size": "122 MB" },
+    "mac": { "name": "Graph-Modeler-1.7.0-universal.dmg", "size": "236 MB" },
+    "deb": { "name": "graph-modeler_1.7.0_amd64.deb", "size": "102 MB" },
+    "appimage": { "name": "Graph-Modeler-1.7.0.AppImage", "size": "130 MB" }
+  }
+}

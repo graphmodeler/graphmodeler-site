@@ -88,7 +88,7 @@ Portuguese and Korean, and with a British-spelling English.
 
 - Polish was translated and reviewed by a person; the others are machine translations, marked as such, until a person has reviewed them.
 - You can also add a language file of your own.
-- This website and the license stay in English.
+- The text of the license stays in English, in the app and on this website. The explanations around it are translated.
 
 ## If something does not match
 

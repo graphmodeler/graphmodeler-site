@@ -1,5 +1,5 @@
 ---
-description: "Choose the language of Graph Modeler's tabs, buttons and messages on the Settings tab, and use a language file of your own. The website and the license stay in English."
+description: "Choose the language of Graph Modeler's tabs, buttons and messages on the Settings tab, and use a language file of your own. The text of the license stays in English."
 ---
 
 # Languages
@@ -42,8 +42,8 @@ A language that came with Graph Modeler and that no person has reviewed is marke
 
 | What | Why |
 | --- | --- |
-| **This website and its documentation** | A browser can translate a page as you read it. |
-| **The text of the license itself** | So that nothing is lost in a translation. The questions and buttons around it are translated. |
+| **This website, in languages other than [Polish](/pl/)** | A browser can translate a page as you read it. |
+| **The text of the license itself** | So that nothing is lost in a translation. The questions and buttons around it are translated, in the app and on this website. |
 | **Graphviz's own words**, such as the names of attributes and shapes, and the words of SQL | The names of the columns that a query returns (`Item`, `Related Item`, `Style Name`) are typed into scripts. |
 | **The status words of a SQL run:** `SUCCESS`, `FAILURE`, `SKIPPED` and `FILTERED OUT` | The program reads them. |
 | **The support information** on the [About](/docs/about/) page | It is copied for whoever helps you. |

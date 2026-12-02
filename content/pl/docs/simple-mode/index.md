@@ -1,0 +1,98 @@
+---
+description: "Tryb prosty to mniejsze okno do uruchamiania gotowego modelu: wybierz plik z danymi, wpisz wartości, o które prosi, naciśnij Uruchom i obejrzyj graf."
+---
+
+# Tryb prosty
+
+Ktoś buduje model. Ktoś inny musi go tylko używać: wybrać plik z tego miesiąca, wpisać interesujący go dział i obejrzeć graf.
+
+**Tryb prosty** to okno dla tej drugiej osoby. Pokazuje to, co jest potrzebne do uruchomienia modelu, i nic, co mogłoby go zmienić, więc niewiele może pójść źle.
+
+::: info Gdzie jest przełącznik
+Przełącznik jest na [pasku tytułu](/pl/docs/title-bar/). Okno jest w trybie pełnym przy każdym uruchomieniu programu, a projekt może prosić o otwarcie
+w trybie prostym (zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/)).
+:::
+
+<img class="shot shot-light" src="/shots/simple-mode-light.png" alt="Okno w trybie prostym: lewy panel z plikiem z danymi, parametrem i przyciskiem Uruchom oraz diagram trzech osób">
+<img class="shot shot-dark" src="/shots/simple-mode-dark.png" alt="Okno w trybie prostym w ciemnym motywie">
+
+## Co jest w oknie
+
+| Część | Co zawiera |
+| --- | --- |
+| **Trzy karty z grupy Wyniki** | [Diagram](/pl/docs/diagram/), [Graf wiedzy](/pl/docs/knowledge-graph/) i [DOT](/pl/docs/dot/), pod nazwą **Wyniki**. Kart, na których powstaje model, takich jak Dane, Style i SQL, tu nie ma. |
+| **Lewy panel** | **Nowy** i **Otwórz**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
+| **Przycisk O programie** | Na [pasku tytułu](/pl/docs/title-bar/), tak jak w trybie pełnym, więc tutaj także można wpisać klucz licencyjny. |
+
+Pod przyciskami panel pokazuje wybór **Widoku stylów**, gdy projekt ma ich kilka, oraz komunikaty o grafie.
+
+::: info Bez Zapisz, Zapisz jako, Cofnij i Ponów
+Sesja w trybie prostym nigdy nie zmienia projektu, więc nie ma czego zapisywać. Skróty klawiszowe też nic nie robią.
+:::
+
+### Na małym ekranie
+
+Gdy model zostanie uruchomiony, zwęź panel, aby zrobić miejsce dla diagramu: przyciskiem u góry panelu lub skrótem **Ctrl+B**.
+
+Wąski pasek zachowuje przyciski **Nowy**, **Otwórz**, **Uruchom** i **Publikuj**, więc model można uruchomić ponownie, na przykład po zmianie
+skoroszytu, bez rozwijania panelu. Zob. [Zwężanie panelu](/pl/docs/left-pane/#zwezanie-panelu).
+
+## Uruchamianie modelu
+
+1. Jeśli model czyta wybrany przez Ciebie plik, panel ma pole **Plik z danymi** z przyciskiem katalogu obok. Wybierz własną kopię pliku. Wybór jest zapamiętywany na tym komputerze.
+2. W sekcji **Parametry** każda wartość, o którą prosi model, ma pole z pytaniem. Wpisz wartość albo zostaw tę, którą podaje model.
+3. Naciśnij przycisk **Uruchom**, ten sam, który jest na karcie SQL. Panel poda, ile wierszy powstało, a graf pojawi się na karcie **Diagram**.
+
+- Model, którego skrypt kończy się wierszem `PREVIEW AS KNOWLEDGE GRAPH`, pokazuje zamiast tego kartę **Graf wiedzy**.
+- Naciśnij **Enter** w polu parametru, aby uruchomić model z klawiatury.
+
+::: info Uruchomienie nie zmienia projektu
+Uruchomienie zastępuje wiersze grafu, ale projekt nie jest uznawany za zmieniony: nic nie jest zapisywane ani oznaczane jako niezapisane, więc zamknięcie programu o nic nie pyta.
+:::
+
+Wiersze zostają w pamięci, a **Publikuj** je zapisuje. Kolejne uruchomienie je zastępuje, a jeśli otworzysz plik ponownie, zobaczysz to, co zapisał autor.
+
+## Parametry
+
+Każdy parametr to [symbol zastępczy](/pl/docs/placeholders/#własne-symbole-zastepcze) ze skryptu modelu. Autor nadaje mu wartość, którą pole
+pokazuje, dopóki nie wpiszesz innej, oraz pytanie, które jest etykietą pola.
+
+Bez pytania etykietą pola jest nazwa symbolu zastępczego, ze spacjami w miejscu podkreśleń.
+
+- Wpisana przez Ciebie wartość zastępuje wartość autora we wszystkich wierszach skryptu, które ustawiają ten symbol zastępczy.
+- Wartość może zawierać apostrof lub znak &, na przykład `O'Connell` lub `Asia & Europe`, a model nadal się uruchomi. Gdy skrypt umieszcza wartość w cudzysłowie, program zabezpiecza ją.
+- Pole z wartością inną niż wartość modelu ma obok mały przycisk, który przywraca wartość modelu.
+- Wartości są przechowywane na tym komputerze, dla tego pliku, i nie są częścią projektu. Plik, który nigdy nie był zapisany, nie może ich przechować, więc obowiązują do jego zamknięcia.
+
+## Pliki, które czyta model
+
+To, o co prosi panel, zależy od tego, jak autor napisał skrypt.
+
+| Panel pokazuje | Kiedy | Co zrobić |
+| --- | --- | --- |
+| **Plik z danymi** | Wiersz skryptu czyta plik wybrany na [karcie SQL](/pl/docs/sql/#jak-wybierany-jest-plik-dla-wiersza). | Wybierz własną kopię przyciskiem katalogu. |
+| **Katalog z danymi** i lista nazw plików | Skrypt podaje nazwy swoich plików, na przykład `sales.csv` i `orders.csv`, bez katalogu. | Wybierz katalog, w którym się znajdują. Każda nazwa jest na liście, a nazwa, której nie ma w katalogu, jest czerwona. |
+| **Pliki stałe** | Wiersz podaje plik z katalogiem lub pełną ścieżką, na przykład `C:\data\sales.csv`. | Nic: są czytane tam, gdzie wskazują. Nazwa, której nie znaleziono, jest czerwona, a jej podpowiedź pokazuje ścieżkę. |
+
+::: warning Uruchom czeka, aż wszystkie pliki zostaną znalezione
+Czerwona nazwa wskazuje brakujący plik. Program nie mówi nic więcej, ponieważ osobą, która może to naprawić, jest autor modelu.
+:::
+
+Jeśli wiersz skryptu zawiedzie z innego powodu, panel podaje, ile wierszy miało problem, oraz że autor modelu może je obejrzeć
+w trybie pełnym. Wiersze utworzone przez pozostałe wiersze skryptu są nadal rysowane.
+
+## Powrót do trybu pełnego
+
+Naciśnij ponownie przełącznik na pasku tytułu. Nic nie zostało zmienione, więc nic nie ginie.
+
+Jeśli model został uruchomiony, utworzone przez niego wiersze są na karcie Dane, a projekt nie jest oznaczony jako zmieniony.
+
+## Jak przygotować model, który dobrze działa w trybie prostym
+
+Jeśli jesteś autorem:
+
+- Umieść zmieniające się wartości w [symbolach zastępczych](/pl/docs/placeholders/#własne-symbole-zastepcze), z komentarzem nad każdym jako pytaniem. [Karta Mapowania](/pl/docs/mappings/#symbole-zastepcze) może je napisać za Ciebie, a lewy panel ma pole dla każdego z nich podczas pracy, więc możesz wypróbować wartość i nacisnąć przycisk **Uruchom SQL**.
+- Podawaj nazwy plików z danymi bez katalogu i trzymaj je razem. Wtedy osoba uruchamiająca model wybiera katalog, a to łatwo zmienić co miesiąc.
+- Zakończ skrypt wierszem `PREVIEW`, jeśli chcesz, aby graf był pokazywany po każdym uruchomieniu.
+- Wypróbuj go: naciśnij przełącznik trybu prostego i uruchom model tak, jak zrobi to odbiorca.
+- Gdy działa, [zapisz kopię do udostępnienia](/pl/docs/sharing/) i zdecyduj, czy kopia ma zawierać wyniki.

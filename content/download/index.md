@@ -12,7 +12,7 @@ The Windows installer is signed with a certificate, and the Mac app is signed an
 
 ## Get Graph Modeler
 
-This is version 1.7.0, released November 28, 2026. See [what is new](/docs/changelog/).
+This is version %%release.version%%, released %%release.date%%. See [what is new](/docs/changelog/).
 
 ::: info Before you download
 Graph Modeler needs a 64-bit computer: check the [system requirements](#system-requirements) first.
@@ -20,10 +20,10 @@ Graph Modeler needs a 64-bit computer: check the [system requirements](#system-r
 
 | Your computer | Download | Size |
 | --- | --- | --- |
-| **Windows** 10 or 11, 64-bit | [Graph-Modeler-Setup-1.7.0.exe](https://github.com/graphmodeler/graphmodeler-releases/releases/download/v1.7.0/Graph-Modeler-Setup-1.7.0.exe) | 122 MB |
-| **macOS** 13 or later, Intel or Apple silicon | [Graph-Modeler-1.7.0-universal.dmg](https://github.com/graphmodeler/graphmodeler-releases/releases/download/v1.7.0/Graph-Modeler-1.7.0-universal.dmg) | 236 MB |
-| **Linux**, 64-bit, Debian, Ubuntu and relatives | [graph-modeler_1.7.0_amd64.deb](https://github.com/graphmodeler/graphmodeler-releases/releases/download/v1.7.0/graph-modeler_1.7.0_amd64.deb) | 102 MB |
-| **Linux**, 64-bit, anything else | [Graph-Modeler-1.7.0.AppImage](https://github.com/graphmodeler/graphmodeler-releases/releases/download/v1.7.0/Graph-Modeler-1.7.0.AppImage) | 130 MB |
+| **Windows** 10 or 11, 64-bit | [%%release.windows.name%%](%%release.windows.url%%) | %%release.windows.size%% |
+| **macOS** 13 or later, Intel or Apple silicon | [%%release.mac.name%%](%%release.mac.url%%) | %%release.mac.size%% |
+| **Linux**, 64-bit, Debian, Ubuntu and relatives | [%%release.deb.name%%](%%release.deb.url%%) | %%release.deb.size%% |
+| **Linux**, 64-bit, anything else | [%%release.appimage.name%%](%%release.appimage.url%%) | %%release.appimage.size%% |
 
 Then:
 
@@ -31,7 +31,7 @@ Then:
 2. Install [Graphviz](#install-graphviz) too, to see pictures.
 3. Once it is installed, **Check for updates** on its [About page](/docs/about/#updates) tells you when a newer version is out.
 
-The [release page](https://github.com/graphmodeler/graphmodeler-releases/releases/tag/v1.7.0) holds the same files and a list of
+The [release page](%%release.page%%) holds the same files and a list of
 checksums, so that you can [check what you downloaded](#check-your-download).
 
 ## System requirements
@@ -119,7 +119,7 @@ Graph Modeler, then [write to me](mailto:support@graphmodeler.com) so that I kno
 On Debian, Ubuntu and relatives, run this in a terminal, in the folder that holds the download:
 
 ```bash
-sudo apt install ./graph-modeler_1.7.0_amd64.deb
+sudo apt install ./%%release.deb.name%%
 ```
 
 The program appears in the **Programming** or **Development** group of the applications menu.
@@ -138,7 +138,7 @@ It reads only the basic details of the package. Once Graph Modeler is installed,
 Make it executable, then run it:
 
 ```bash
-chmod +x Graph-Modeler-1.7.0.AppImage
+chmod +x %%release.appimage.name%%
 ```
 
 A recent Ubuntu also needs this:
@@ -203,11 +203,11 @@ sha256sum -c --ignore-missing SHA256SUMS.txt
 ```
 
 ```bash [macOS]
-shasum -a 256 Graph-Modeler-1.7.0-universal.dmg
+shasum -a 256 %%release.mac.name%%
 ```
 
 ```powershell [Windows]
-Get-FileHash -Algorithm SHA256 Graph-Modeler-Setup-1.7.0.exe
+Get-FileHash -Algorithm SHA256 %%release.windows.name%%
 ```
 
 :::
