@@ -13,7 +13,7 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 
 **Nowe**
 
-- **Poziomy, łańcuchy i zakresy na karcie Mapowania.** W **Więcej opcji** mapowanie węzłów można umieścić na jednym poziomie (**Put on one rank**), mapowanie krawędzi może łączyć każdy wiersz z poprzednim (**Link each row to the one before**), a każde z nich może tworzyć pozycję dla każdej liczby zakresu (**Make one for each number**), na przykład dla każdego roku osi czasu, w górę lub w dół. Zob. [Mapowania](/pl/docs/mappings/#put-on-one-rank).
+- **Poziomy, łańcuchy i zakresy na karcie Mapowania.** W **Więcej opcji** mapowanie węzłów można umieścić na jednym poziomie (**Umieść na jednym poziomie**), mapowanie krawędzi może łączyć każdy wiersz z poprzednim (**Połącz każdy wiersz z poprzednim**), a każde z nich może tworzyć pozycję dla każdej liczby zakresu (**Utwórz po jednym dla każdej liczby**), na przykład dla każdego roku osi czasu, w górę lub w dół. Zob. [Mapowania](/pl/docs/mappings/#umiesc-na-jednym-poziomie).
 - **Jeden poziom albo jeden łańcuch dla każdej grupy.** Kolumna `FOR EACH` tworzy poziom albo łańcuch dla każdej wartości kolumny, na przykład dla każdego roku lub każdej linii kolei, bez `ITERATE`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/#poziom-dla-kazdej-grupy) i [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/#łancuch-dla-kazdej-grupy).
 - **Przeciąganie wiersza w inne miejsce.** Wiersze karty SQL, reguły karty SVG i mapowania na liście Mapowań mają uchwyt z sześcioma kropkami. **Esc** cofa wiersz na miejsce.
 

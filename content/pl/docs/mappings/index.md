@@ -205,40 +205,38 @@ To samo dla faktów [grafu wiedzy](/pl/docs/knowledge-graph/), na przykład `kin
 
 Właściwości stylu należą do każdej pozycji w tym stylu: zob. [Projektant stylów](/pl/docs/designer/#opis-i-własciwosci).
 
-Trzy kolejne sekcje mają w programie na razie angielskie nazwy, więc tak są tu zapisane.
-
-### Put on one rank
+### Umieść na jednym poziomie
 
 Dla mapowania węzłów. Gdy jest zaznaczone, mapowanie nie tworzy węzłów: tworzy jeden wiersz, który każe Graphviz ustawić węzły z jego
 wierszy na jednym poziomie. Etykietka ma postać `rank=same`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/).
 
 - Wybierz poziom tak, jak zapisuje go Graphviz: `same`, `min`, `max`, `source` lub `sink`.
-- **One for each value of** z kolumną tworzy poziom dla każdej jej wartości, na przykład dla każdego roku. Pozostawione na **(wybierz kolumnę)** umieszcza wszystkie wiersze na jednym poziomie.
+- Kolumna wybrana w **Po jednym dla każdej wartości kolumny** tworzy poziom dla każdej jej wartości, na przykład dla każdego roku. Gdy lista zostaje na **(wybierz kolumnę)**, wszystkie wiersze są na jednym poziomie.
 - Używane są tylko **Pozycja** i filtr, więc pozostałe pola i sekcje są ukryte, dopóki jest zaznaczone. Ich wartości zostają i wracają po odznaczeniu.
 - Umieść ten wiersz po mapowaniach, które tworzą jego węzły. Graphviz nie wyrównuje węzłów leżących w różnych klastrach.
 
-### Link each row to the one before
+### Połącz każdy wiersz z poprzednim
 
 Dla mapowania krawędzi. Gdy jest zaznaczone, każdy wiersz staje się krawędzią od wiersza przed nim, więc lista staje się łańcuchem.
 Etykietka ma postać `CREATE EDGES`. Zob. [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/).
 
 - **Pozycja powiązana** i klastry są ukryte, bo drugim końcem jest wiersz poprzedni. **Etykieta**, **Nazwa stylu** i reszta opisują krawędź kończącą się na danym wierszu.
 - Kolejność wierszy jest kolejnością łańcucha, więc wybierz ją w **Sortuj wiersze**.
-- **One for each value of** z kolumną tworzy łańcuch dla każdej jej wartości, na przykład dla każdej linii kolei.
+- Kolumna wybrana w **Po jednym dla każdej wartości kolumny** tworzy łańcuch dla każdej jej wartości, na przykład dla każdej linii kolei.
 
-### Make one for each number
+### Utwórz po jednym dla każdej liczby
 
 Dla mapowania węzłów oraz dla mapowania krawędzi, które łączy każdy wiersz z poprzednim. Tworzy węzeł albo krawędź dla każdej liczby
 z zakresu, na przykład dla każdego roku od 1965 do 1995, aby oś czasu nie miała luk. Etykietka pokazuje oba końce zakresu. Zob.
 [Generowanie sekwencji liczb](/pl/docs/sql-extensions/enumerate/).
 
-Sekcja to jeden wiersz: **From** liczba **to** liczba **by** krok.
+Sekcja to jeden wiersz: **Od** liczba **do** liczba **co** krok.
 
-- Każdy koniec to wpisana liczba (**liczba**) albo kolumna. Obok kolumny wybierz **lowest** lub **highest**: jej najmniejszą albo największą liczbę.
+- Każdy koniec to wpisana liczba (**liczba**) albo kolumna. Obok kolumny wybierz **najmniejsza** lub **największa**: jej najmniejszą albo największą liczbę.
 - Pusty krok oznacza 1. Krok ujemny liczy w dół: od największej do najmniejszej z krokiem `-1`.
 - Pola przyjmują tekst z `{step}`, na przykład `{step}` jako **Pozycję** i `Rok {step}` jako **Etykietę**. Pole, które używa kolumny, blokuje **Zapisz**, a komunikat je wymienia. Wiersze **Przykład** pokazują pierwszą liczbę.
 - Przy dwóch wpisanych liczbach żaden plik nie jest czytany, a filtr jest ukryty. Przy kolumnie filtr decyduje, które wiersze wyznaczają zakres, a wiersz, którego wartość nie jest liczbą, jest pomijany.
-- **Użyj każdej pozycji tylko raz**, **Sortuj wiersze**, **Grupuj w klastry** i **One for each value of** łańcucha są ukryte, dopóki jest zaznaczone.
+- **Użyj każdej pozycji tylko raz**, **Sortuj wiersze**, **Grupuj w klastry** i **Po jednym dla każdej wartości kolumny** łańcucha są ukryte, dopóki jest zaznaczone.
 
 Dwa mapowania tworzą szkielet osi czasu: mapowanie węzłów, które tworzy węzeł dla każdego roku, i mapowanie krawędzi, które łączy każdy
 wiersz z poprzednim i tworzy krawędź dla każdego roku, więc lata następują po kolei.

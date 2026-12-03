@@ -9,7 +9,7 @@ Wiele list to kolejność: kroki procesu, wersje programu, lata osi czasu. Zapyt
 wiersz jest łączony z wierszem po nim, więc kolumna wartości staje się łańcuchem, `A` do `B`, `B` do `C`, `C` do `D`.
 
 ::: tip Bez pisania SQL
-Na karcie [Mapowania](/pl/docs/mappings/#link-each-row-to-the-one-before) mapowanie krawędzi pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Link each row to the one before**.
+Na karcie [Mapowania](/pl/docs/mappings/#połacz-kazdy-wiersz-z-poprzednim) mapowanie krawędzi pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Połącz każdy wiersz z poprzednim**.
 :::
 
 ## Kolumny
