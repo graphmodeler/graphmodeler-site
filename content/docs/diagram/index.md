@@ -83,14 +83,13 @@ The row would not fit on one line, so some of the groups turn into one button ea
 
 ## Drawing
 
-The two buttons beside the split-window button on the Data tab decide when the picture is drawn.
+The picture is drawn again after every change to the data, the styles or the settings, while it is shown. Changes made while a picture is
+being drawn wait for it, and then only the latest is drawn, so a large graph that is slow to draw does not fall behind.
 
-| Button | Action |
-| --- | --- |
-| Arrows going round | Draws after every change. Turn it off for a large graph that is slow to draw. |
-| The other one | Draws once, when you are ready. |
+**Refresh the diagram**, beside the split-window button on the Data tab, draws it again after a change made outside the project, such as an image file
+edited in another program.
 
-A picture that is out of date says so. The picture lies on a gray canvas as Graphviz drew it, with nothing added around it.
+The picture lies on a gray canvas as Graphviz drew it, with nothing added around it.
 
 A strip along the bottom of the tab says which Graphviz drew it, unless that is turned off in [Settings](/docs/settings/#on-this-computer).
 

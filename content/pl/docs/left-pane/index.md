@@ -65,7 +65,7 @@ Kropka obok słów **Nazwa projektu** i czerwona kropka na **Zapisz** oznaczają
 | --- | --- | --- |
 | **Nowy** | Zaczyna pusty projekt ze stylami, które ma każdy projekt. Jeśli są niezapisane zmiany, aplikacja pyta, zanim je odrzuci. | |
 | **Otwórz** | Otwiera plik projektu. Otwiera też pliki wymiany [narzędzia Excel](/pl/docs/from-excel/). | Ctrl+O |
-| **Zapisz** | Zapisuje projekt do jego pliku. Za pierwszym razem pyta o nazwę. | Ctrl+S |
+| **Zapisz** | Zapisuje projekt do jego pliku. Za pierwszym razem, a także dla pliku wymiany narzędzia Excel, pyta o nazwę. | Ctrl+S |
 | **Zapisz jako** | Zapisuje projekt do nowego pliku. | Ctrl+Shift+S |
 | **Zapisz kopię do udostępnienia** | Zapisuje kopię dla kogoś innego i pyta, co przekazać. Projekt i jego plik się nie zmieniają. Zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/). | |
 
@@ -185,7 +185,7 @@ jeden z nich, jest odrzucana: nic nie jest zapisywane, a panel podaje, którą n
 
 ### Zapisane pliki
 
-Po publikowaniu panel wymienia zapisane pliki. Lista jest zastępowana przez następne publikowanie i nie jest zachowywana po zamknięciu aplikacji.
+Po publikowaniu panel wymienia zapisane pliki. Lista jest zastępowana przez następne publikowanie i znika, gdy zaczniesz lub otworzysz inny projekt albo zamkniesz aplikację.
 
 - Kliknij nazwę, aby otworzyć plik w programie, którego komputer używa dla tego rodzaju plików.
 - Strzałka obok **Zapisano 3 pliki** pokazuje pierwszy z nich w katalogu.

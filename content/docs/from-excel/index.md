@@ -29,7 +29,7 @@ The SQL can also use `WITH RECURSIVE`, which the Excel tool's SQL could not, to 
 ## What opens
 
 The Excel tool's **exchange files**, the `.json` files its Exchange tab writes, open directly in Graph Modeler. They are converted as they are
-opened, and saving writes Graph Modeler's own project file.
+opened, and saving writes Graph Modeler's own project file. The first **Save** asks for a name, so the exchange file is not written over.
 
 ::: warning This goes one way
 Graph Modeler reads exchange files and does not write them, so a project cannot be sent back to the Excel tool, and there are no plans to add

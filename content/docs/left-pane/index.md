@@ -65,7 +65,7 @@ A dot beside the words **Project name**, and the red dot on **Save**, mean there
 | --- | --- | --- |
 | **New** | Starts an empty project with the styles every project has. If there are unsaved changes, the app asks before it discards them. | |
 | **Open** | Opens a project file. It also opens the exchange files of the [Excel tool](/docs/from-excel/). | Ctrl+O |
-| **Save** | Writes the project to its file. The first time, it asks for a name. | Ctrl+S |
+| **Save** | Writes the project to its file. The first time, and for an exchange file of the Excel tool, it asks for a name. | Ctrl+S |
 | **Save as** | Writes the project to a new file. | Ctrl+Shift+S |
 | **Save a copy for sharing** | Writes a copy for someone else, and asks what to give away. The project and its file are not changed. See [Save a copy for sharing](/docs/sharing/). | |
 
@@ -185,7 +185,7 @@ one is refused: nothing is written, and the pane says which name to change.
 
 ### The files written
 
-After a publish the pane lists the files it wrote. The list is replaced by the next publish, and it is not kept when you close the app.
+After a publish the pane lists the files it wrote. The list is replaced by the next publish, and it goes when you start or open another project or close the app.
 
 - Click a name to open it in the program your computer uses for that kind of file.
 - The arrow beside **Wrote 3 files** shows the first of them in the folder.

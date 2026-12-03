@@ -14,16 +14,17 @@ To open it, press **About** in the [title bar](/docs/title-bar/), in Full or Sim
 ## Your license
 
 Graph Modeler is free for personal, educational, research and other non-commercial use, and a commercial license is for use at work, for a business or for clients.
-The first time the program starts it asks which applies to you, and this section shows the answer.
+From the 14th day after the program first starts, it asks once which applies to you, and this section shows the answer.
+**Enter license key** and **Buy a license** are on this page from the first day.
 
 ::: info
 **Nothing is switched off, whichever you choose.**
 :::
 
-### The first time it starts
+### The license question
 
-<img class="shot shot-light" src="/shots/license-welcome-light.png" alt="The question asked when the program starts for the first time, with three choices">
-<img class="shot shot-dark" src="/shots/license-welcome-dark.png" alt="The question asked when the program starts for the first time, with three choices in the dark theme">
+<img class="shot shot-light" src="/shots/license-welcome-light.png" alt="The license question, with three choices">
+<img class="shot shot-dark" src="/shots/license-welcome-dark.png" alt="The license question, with three choices, in the dark theme">
 
 There are three choices:
 

@@ -12,6 +12,9 @@ a database file. **Run SQL** runs the lines in order and replaces the rows of th
 
 Each line of the script is a command or a query: a `SELECT`, or a `WITH` that leads to one.
 
+The buttons at the end of a line move it up or down, add a line below it, or delete it. Drag the six dots in front of them to move a line
+further in one go; a line shows where it will go, and **Esc** puts it back.
+
 ::: tip You do not have to write the lines
 The [Mappings](/docs/mappings/) tab makes a line from the columns you choose, and the pencil on such a line opens it there. This tab is where the script is run.
 :::
@@ -106,17 +109,17 @@ Queries written for the [Excel tool](/docs/from-excel/) this app grew out of mos
 A `SELECT` can do more than fill the columns of the Data tab. Columns with special names, the **extensions**, make a query cluster its
 rows, wrap its labels, count through a range, run a second query for each value of a first, or walk down a hierarchy.
 
-They come from the [Excel tool](/docs/from-excel/), and a script that uses them runs here. [SQL extensions](/docs/sql-extensions/) has a page for each.
+They come from the [Excel tool](/docs/from-excel/), and a script that uses them runs here. `FOR EACH` is Graph Modeler's own. [SQL extensions](/docs/sql-extensions/) has a page for each.
 
 | To do this | Use | Key columns |
 | --- | --- | --- |
 | Put rows in boxes inside boxes | [Group rows into clusters](/docs/sql-extensions/clusters/) | `CLUSTER`, `CLUSTER LABEL`, `SUBCLUSTER` |
 | Wrap a long label | [Split long labels](/docs/sql-extensions/split-labels/) | `SPLIT LENGTH`, `LINE ENDING` |
 | Keep an order, or give each cluster a style | [Number rows and clusters](/docs/sql-extensions/counters/) | `{rsc}`, `{clc}`, `{scc}` |
-| Chain an ordered list | [Chain nodes with edges](/docs/sql-extensions/chaining/) | `CREATE EDGES` |
+| Chain an ordered list | [Chain nodes with edges](/docs/sql-extensions/chaining/) | `CREATE EDGES`, `FOR EACH` |
 | Draw an org chart or a route map | [Walk a tree](/docs/sql-extensions/tree-query/) | `TREE QUERY`, `WHERE VALUE`, `WHERE COLUMN` |
 | Make a node for every year of a timeline | [Enumerate values](/docs/sql-extensions/enumerate/) | `ENUMERATE`, `START AT`, `STOP AT` |
-| Put nodes level with each other | [Align nodes on a rank](/docs/sql-extensions/ranks/) | `CREATE RANK`, `RANK` |
+| Put nodes level with each other | [Align nodes on a rank](/docs/sql-extensions/ranks/) | `CREATE RANK`, `RANK`, `FOR EACH` |
 | Draw a group of rows for each year, team or customer | [Iterate query results](/docs/sql-extensions/iterate/) | `ITERATE`, `SQL FOR ID`, `SQL FOR DATA` |
 | Join many rows into one label | [Concatenate values](/docs/sql-extensions/concatenate/) | `CONCATENATE`, `FIELD`, `ASSIGN TO` |
 
@@ -248,7 +251,8 @@ A mark beside the **#** shows how a line ran, and fills in as the script goes.
 | No mark | The line is commented out, or left out by the filter. |
 
 ::: tip The usual amber mark
-A `{name}` that no `SET PLACEHOLDER` line replaced. The query ran with the braces as written, and found nothing.
+A `{name}` that no `SET PLACEHOLDER` line replaced. The query ran with the braces as written, and found nothing. `{view}` and `{project}` are not
+marked, because they are filled in when the graph is drawn.
 :::
 
 <img class="shot shot-light" src="/shots/sql-warning-light.png" alt="The SQL tab with an amber mark beside the third line, which still has a {kind} in it that nothing replaced">

@@ -109,7 +109,8 @@ Przycisk z podzielonym oknem na pasku narzędzi pokazuje diagram obok danych, wi
 
 - Ma wysokość wierszy, a duży diagram przewija się we własnym panelu.
 - Diagram jest zawsze także na karcie [Diagram](/pl/docs/diagram/).
-- Przycisk obok podzielonego okna, z okrężnymi strzałkami, rysuje po każdej zmianie, a następny przycisk rysuje raz.
+- Jest rysowany ponownie po każdej zmianie, dopóki jest widoczny. Ukrycie go zatrzymuje rysowanie, a ponowne pokazanie rysuje najnowszy stan.
+- **Odśwież diagram**, okrągła strzałka obok podzielonego okna, rysuje go ponownie po zmianie spoza projektu, na przykład po edycji pliku obrazu w innym programie.
 
 ### Linia podziału
 
@@ -129,8 +130,7 @@ Przyciski są w grupach pod podpisami, od lewej do prawej:
 | --- | --- | --- |
 | **Wiersze** | Przyciski wierszy | Dodają wiersz powyżej lub poniżej, usuwają, zamieniają w komentarz lub przywracają i ujmują w klaster. |
 | **Diagram** | Podzielone okno | Pokazuje diagram obok danych lub go ukrywa. |
-| | Okrężne strzałki | Rysuje po każdej zmianie. |
-| | Rysuj teraz | Rysuje raz. |
+| | **Odśwież diagram** | Rysuje go ponownie po zmianie spoza projektu. |
 | **Kolumny** | Przycisk kolumn | Pokazuje lub ukrywa kolumny i resetuje ich szerokości. |
 | | Przycisk zawijania | Zawija tekst tam, gdzie kolumna może go zawijać. |
 | **Narzędzia** | **Wyczyść dane** | Usuwa wszystkie wiersze i zachowuje style. |

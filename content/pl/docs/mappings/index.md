@@ -20,7 +20,7 @@ więc graf pojawia się na karcie [Dane](/pl/docs/data/) dopiero po uruchomieniu
 ## W skrócie
 
 1. Otwórz kartę **Mapowania** i naciśnij **+**. Wybierz plik oraz arkusz lub tabelę, jeśli jest ich kilka.
-2. Wybierz u góry **Węzeł** lub **Krawędź**. Wskaż kolumnę, która nazywa każdą pozycję, a jeśli chcesz, także kolumny etykiety i stylu.
+2. Wybierz u góry karty, obok **+**, **Węzeł** lub **Krawędź**. Wskaż kolumnę, która nazywa każdą pozycję, a jeśli chcesz, także kolumny etykiety i stylu.
 3. Naciśnij **Zapisz**. Mapowanie zostanie zapisane w skrypcie.
 4. Przejdź na kartę **SQL** i naciśnij **Uruchom SQL**. Wiersze pojawią się na karcie Dane i można z nich narysować diagram.
 
@@ -38,10 +38,11 @@ w projekcie, a dwukrotne kliknięcie linii przywraca ją do położenia początk
 Lista zawiera wszystkie mapowania projektu w kolejności skryptu, węzły i krawędzie razem, każde z etykietką **Węzeł**, **Krawędź** lub
 **Symbol zastępczy**. Umieszczenie mapowania krawędzi obok dwóch potrzebnych mu mapowań węzłów ułatwia przeglądanie projektu.
 
-Każdy wiersz ma cztery przyciski, takie same jak na karcie SQL:
+Każdy wiersz ma uchwyt i cztery przyciski, takie same jak na karcie SQL:
 
 | Przycisk | Działanie |
 | --- | --- |
+| Uchwyt z sześcioma kropkami | Przeciągnij go, aby przenieść mapowanie w inne miejsce skryptu. Linia pokazuje, gdzie trafi, a **Esc** je cofa. |
 | **Edytuj** | Wczytuje mapowanie do edytora. |
 | **W górę**, **W dół** | Przesuwają je w skrypcie, za sąsiednie mapowanie. Karta SQL pokazuje tę samą kolejność, bo to ten sam skrypt. |
 | **Usuń** | Usuwa mapowanie i jego wiersz SQL. **Cofnij** je przywraca. |
@@ -83,7 +84,7 @@ Każde nowe mapowanie zaczyna od pliku i arkusza użytych ostatnio, więc drugie
 
 ## Tworzenie mapowania
 
-Wybierz u góry **Węzeł** lub **Krawędź**. Węzeł potrzebuje **Pozycji**, a krawędź **Pozycji** i **Pozycji powiązanej**, czyli dwóch końców połączenia.
+Wybierz u góry karty, obok **+**, **Węzeł** lub **Krawędź**. Węzeł potrzebuje **Pozycji**, a krawędź **Pozycji** i **Pozycji powiązanej**, czyli dwóch końców połączenia.
 
 | Pole | Co to jest |
 | --- | --- |
@@ -146,7 +147,7 @@ Lista warunków, z których każdy to kolumna, warunek i wartość. Wybierz, czy
 Warunki to: **jest równe**, **nie jest równe**, **zawiera**, **zaczyna się od**, **kończy się na**, **jest jednym z**, **jest większe niż**, **jest większe lub równe**, **jest mniejsze niż**, **jest mniejsze lub równe**, **jest puste** i **nie jest puste**.
 
 - **nie jest równe** zachowuje wiersze, w których kolumna jest pusta. Porównanie, które pomijałoby je bez ostrzeżenia, nie jest tym, czego oczekuje większość osób.
-- **jest jednym z** przyjmuje listę oddzieloną przecinkami: `DLR, Bakerloo`. Element zawierający przecinek ujmuje się w cudzysłów, jak w pliku CSV: `DLR, "Garvin, Fred"` to dwa elementy. Cudzysłów wewnątrz cudzysłowu zapisuje się dwukrotnie. Listą może być symbol zastępczy (`{lines}`), którego wartość jest dzielona na elementy podczas uruchamiania skryptu.
+- **jest jednym z** przyjmuje listę oddzieloną przecinkami: `DLR, Bakerloo`. Element zawierający przecinek ujmuje się w cudzysłów, jak w pliku CSV: `DLR, "Garvin, Fred"` to dwa elementy. Cudzysłów wewnątrz cudzysłowu zapisuje się dwukrotnie. Listą może być symbol zastępczy (`{lines}`), którego wartość jest dzielona na elementy podczas uruchamiania skryptu. Sama `*`, wpisana lub jako wartość symbolu zastępczego, zachowuje wszystkie wiersze, także puste; `"*"` w cudzysłowie oznacza sam znak.
 - Warunki liczbowe wymagają liczby.
 - Warunek bez kolumny lub bez wartości jest pomijany.
 - Pod listą przykładowe wiersze odrzucane przez filtr są przekreślone, a wiersz tekstu podaje, ile z pokazanych wierszy filtr zachowuje. Cały plik jest liczony podczas uruchamiania skryptu.
@@ -203,6 +204,44 @@ Nazwa ze spacją, cudzysłowem lub znakiem równości blokuje **Zapisz**, a pow�
 To samo dla faktów [grafu wiedzy](/pl/docs/knowledge-graph/), na przykład `kind="app"`. Należą do węzła lub krawędzi.
 
 Właściwości stylu należą do każdej pozycji w tym stylu: zob. [Projektant stylów](/pl/docs/designer/#opis-i-własciwosci).
+
+Trzy kolejne sekcje mają w programie na razie angielskie nazwy, więc tak są tu zapisane.
+
+### Put on one rank
+
+Dla mapowania węzłów. Gdy jest zaznaczone, mapowanie nie tworzy węzłów: tworzy jeden wiersz, który każe Graphviz ustawić węzły z jego
+wierszy na jednym poziomie. Etykietka ma postać `rank=same`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/).
+
+- Wybierz poziom tak, jak zapisuje go Graphviz: `same`, `min`, `max`, `source` lub `sink`.
+- **One for each value of** z kolumną tworzy poziom dla każdej jej wartości, na przykład dla każdego roku. Pozostawione na **(wybierz kolumnę)** umieszcza wszystkie wiersze na jednym poziomie.
+- Używane są tylko **Pozycja** i filtr, więc pozostałe pola i sekcje są ukryte, dopóki jest zaznaczone. Ich wartości zostają i wracają po odznaczeniu.
+- Umieść ten wiersz po mapowaniach, które tworzą jego węzły. Graphviz nie wyrównuje węzłów leżących w różnych klastrach.
+
+### Link each row to the one before
+
+Dla mapowania krawędzi. Gdy jest zaznaczone, każdy wiersz staje się krawędzią od wiersza przed nim, więc lista staje się łańcuchem.
+Etykietka ma postać `CREATE EDGES`. Zob. [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/).
+
+- **Pozycja powiązana** i klastry są ukryte, bo drugim końcem jest wiersz poprzedni. **Etykieta**, **Nazwa stylu** i reszta opisują krawędź kończącą się na danym wierszu.
+- Kolejność wierszy jest kolejnością łańcucha, więc wybierz ją w **Sortuj wiersze**.
+- **One for each value of** z kolumną tworzy łańcuch dla każdej jej wartości, na przykład dla każdej linii kolei.
+
+### Make one for each number
+
+Dla mapowania węzłów oraz dla mapowania krawędzi, które łączy każdy wiersz z poprzednim. Tworzy węzeł albo krawędź dla każdej liczby
+z zakresu, na przykład dla każdego roku od 1965 do 1995, aby oś czasu nie miała luk. Etykietka pokazuje oba końce zakresu. Zob.
+[Generowanie sekwencji liczb](/pl/docs/sql-extensions/enumerate/).
+
+Sekcja to jeden wiersz: **From** liczba **to** liczba **by** krok.
+
+- Każdy koniec to wpisana liczba (**liczba**) albo kolumna. Obok kolumny wybierz **lowest** lub **highest**: jej najmniejszą albo największą liczbę.
+- Pusty krok oznacza 1. Krok ujemny liczy w dół: od największej do najmniejszej z krokiem `-1`.
+- Pola przyjmują tekst z `{step}`, na przykład `{step}` jako **Pozycję** i `Rok {step}` jako **Etykietę**. Pole, które używa kolumny, blokuje **Zapisz**, a komunikat je wymienia. Wiersze **Przykład** pokazują pierwszą liczbę.
+- Przy dwóch wpisanych liczbach żaden plik nie jest czytany, a filtr jest ukryty. Przy kolumnie filtr decyduje, które wiersze wyznaczają zakres, a wiersz, którego wartość nie jest liczbą, jest pomijany.
+- **Użyj każdej pozycji tylko raz**, **Sortuj wiersze**, **Grupuj w klastry** i **One for each value of** łańcucha są ukryte, dopóki jest zaznaczone.
+
+Dwa mapowania tworzą szkielet osi czasu: mapowanie węzłów, które tworzy węzeł dla każdego roku, i mapowanie krawędzi, które łączy każdy
+wiersz z poprzednim i tworzy krawędź dla każdego roku, więc lata następują po kolei.
 
 ## Zapisywanie
 

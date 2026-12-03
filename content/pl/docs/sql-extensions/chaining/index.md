@@ -8,12 +8,17 @@ description: "CREATE EDGES zamienia uporządkowaną listę wartości w łańcuch
 Wiele list to kolejność: kroki procesu, wersje programu, lata osi czasu. Zapytanie może zwrócić je po kolei, ale lista nie ma krawędzi. `CREATE EDGES` je tworzy: każdy
 wiersz jest łączony z wierszem po nim, więc kolumna wartości staje się łańcuchem, `A` do `B`, `B` do `C`, `C` do `D`.
 
+::: tip Bez pisania SQL
+Na karcie [Mapowania](/pl/docs/mappings/#link-each-row-to-the-one-before) mapowanie krawędzi pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Link each row to the one before**.
+:::
+
 ## Kolumny
 
 | Kolumna | Co zawiera |
 | --- | --- |
 | `CREATE EDGES` | `TRUE`. Kolumna włącza łańcuch, a jej wartość nie jest odczytywana. |
 | `Item` | Identyfikator węzła. Każdy wiersz jest ogniwem łańcucha. |
+| `FOR EACH` | Opcjonalna. Łańcuch dla każdej wartości tej kolumny zamiast jednego dla całego zapytania. |
 
 Kolejność wierszy jest kolejnością łańcucha, więc zapytanie, które tworzy łańcuch, potrzebuje `ORDER BY`. Zapytanie tworzy krawędzie, a nie węzły: dla każdej krawędzi tworzy wiersz karty Dane z dwoma identyfikatorami. Graphviz rysuje węzeł dla każdego identyfikatora, który znajdzie,
 a drugie zapytanie może utworzyć same węzły, gdy potrzebują etykiety lub stylu.
@@ -42,6 +47,21 @@ ORDER BY [Position]
 
 Krawędź od `Draft` do `Review` ma etykietę `Editor`, właściciela `Review`, krawędź od `Review` do `Approve` ma etykietę `Manager`, a krawędź od `Approve` do `Publish` ma etykietę `Web team`. Pierwszy wiersz daje tylko swoje `Item`: nazwa autora
 nie jest na żadnej krawędzi, bo żadna krawędź nie prowadzi do `Draft`. `Label`, `Style Name`, `Tooltip` i `Attributes` działają w ten sposób, podobnie jak `{rsc}`, który numeruje krawędzie od 1.
+
+## Łańcuch dla każdej grupy
+
+`FOR EACH` tworzy łańcuch dla każdej wartości kolumny, w kolejności, w jakiej wartości pojawiają się po raz pierwszy, a każdy łańcuch
+w kolejności wierszy. Plik `stations.csv` ma kolumny `Line`, `Position` i `Station`. To zapytanie łączy stacje każdej linii i żadnej
+z jednej linii do następnej:
+
+```sql
+SELECT [Station] AS [Item], TRUE AS [CREATE EDGES], [Line] AS [FOR EACH]
+FROM [stations]
+ORDER BY [Line], [Position]
+```
+
+Wiersz bez wartości w kolumnie `FOR EACH` nie trafia do żadnego łańcucha. `FOR EACH` jest własnym rozszerzeniem Graph Modeler: narzędzie
+Excel go nie ma, a Graph Modeler 1.7 i starsze tworzą jeden łańcuch ze wszystkich wierszy.
 
 ## Co warto wiedzieć
 

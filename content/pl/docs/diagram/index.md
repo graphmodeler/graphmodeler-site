@@ -83,14 +83,13 @@ Rząd przycisków nie zmieściłby się w jednej linii, więc niektóre grupy za
 
 ## Rysowanie
 
-Dwa przyciski obok przycisku z podzielonym oknem na karcie Dane decydują, kiedy obraz jest rysowany.
+Obraz jest rysowany ponownie po każdej zmianie danych, stylów lub ustawień, dopóki jest widoczny. Zmiany wprowadzone w trakcie rysowania
+czekają na jego koniec, a potem rysowana jest tylko najnowsza, więc duży graf, który rysuje się powoli, nie zostaje w tyle.
 
-| Przycisk | Działanie |
-| --- | --- |
-| Okrężne strzałki | Rysuje po każdej zmianie. Wyłącz go dla dużego grafu, który rysuje się powoli. |
-| Drugi przycisk | Rysuje raz, gdy jesteś gotowy. |
+**Odśwież diagram**, obok przycisku z podzielonym oknem na karcie Dane, rysuje go ponownie po zmianie spoza projektu, na przykład po edycji
+pliku obrazu w innym programie.
 
-Nieaktualny obraz informuje o tym. Obraz leży na szarym tle tak, jak narysował go Graphviz, bez niczego dodanego wokół.
+Obraz leży na szarym tle tak, jak narysował go Graphviz, bez niczego dodanego wokół.
 
 Pasek u dołu karty podaje, który Graphviz narysował obraz, chyba że wyłączono to na karcie [Ustawienia](/pl/docs/settings/#na-tym-komputerze).
 

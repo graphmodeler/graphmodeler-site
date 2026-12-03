@@ -109,7 +109,8 @@ The button with the split window on the toolbar shows the diagram beside the dat
 
 - It is as tall as the rows, and a large diagram scrolls in its own pane.
 - The diagram is always on the [Diagram](/docs/diagram/) tab as well.
-- The button beside the split window, with the arrows going round, draws after every change, and the button after that draws once.
+- It is drawn again after every change while it is shown. Hiding it stops the drawing, and showing it again draws the latest.
+- **Refresh the diagram**, the round arrow beside the split window, draws it again after a change made outside the project, such as an image file edited in another program.
 
 ### The dividing line
 
@@ -129,8 +130,7 @@ The buttons are in groups under captions, from left to right:
 | --- | --- | --- |
 | **Rows** | The row buttons | Add a row above or below, delete, comment out or back in, and wrap in a cluster. |
 | **Diagram** | Split window | Shows the diagram beside the data, or hides it. |
-| | Arrows going round | Draws after every change. |
-| | Draw now | Draws once. |
+| | **Refresh the diagram** | Draws it again, after a change made outside the project. |
 | **Columns** | Columns button | Shows or hides columns, and resets their widths. |
 | | Wrap button | Wraps text, where a column can wrap. |
 | **Tools** | **Clear data** | Removes every row and keeps your styles. |

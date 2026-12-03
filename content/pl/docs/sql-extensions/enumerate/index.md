@@ -9,6 +9,10 @@ description: "ENUMERATE tworzy wiersz dla każdej liczby z zakresu, więc zapyta
 oś czasu z wydarzeniami w latach 1972, 1976 i 1990: węzeł dla każdego roku, w którym jest wydarzenie, postawiłby 1976 obok 1990, jakby dzielił je jeden rok.
 Węzeł dla każdego roku od pierwszego do ostatniego zachowuje odstępy między nimi.
 
+::: tip Bez pisania SQL
+Na karcie [Mapowania](/pl/docs/mappings/#make-one-for-each-number) mapowanie węzłów, albo mapowanie krawędzi, które łączy każdy wiersz z poprzednim, pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Make one for each number**.
+:::
+
 ## Kolumny
 
 | Kolumna | Co zawiera |
@@ -51,6 +55,7 @@ SELECT TRUE AS [CREATE EDGES], TRUE AS [ENUMERATE], 1965 AS [START AT], 1969 AS 
 ```
 
 Tworzy cztery krawędzie, `1965` do `1966`, `1966` do `1967`, `1967` do `1968` i `1968` do `1969`: o jedną mniej niż liczb, bo łańcuch z pięciu ogniw ma cztery połączenia.
+Łańcuch idzie za krokiem: z krokiem `-1` od `1969` do `1965` biegnie od `1969` do `1968` i dalej w dół, a z krokiem `10` łączy dekady.
 Oba zapytania razem są szkieletem osi czasu: węzły z ich stylem i krawędzie między nimi.
 
 ## Co warto wiedzieć

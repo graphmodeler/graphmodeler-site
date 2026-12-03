@@ -20,7 +20,7 @@ so a graph appears on the [Data](/docs/data/) tab only after a run there.
 ## The short version
 
 1. Open the **Mappings** tab and press **+**. Choose the file, and the sheet or table if it has several.
-2. Choose **Node** or **Edge** at the top. Pick the column that names each item, and, if you want them, the columns for the label and the style.
+2. Choose **Node** or **Edge** at the top of the tab, beside **+**. Pick the column that names each item, and, if you want them, the columns for the label and the style.
 3. Press **Save**. The mapping is written to the script.
 4. Go to the **SQL** tab and press **Run SQL**. The rows appear on the Data tab, and the diagram can be drawn from them.
 
@@ -38,10 +38,11 @@ project, and a double click on the divider puts it back to where it started.
 The list holds every mapping of the project in the order of the script, nodes and edges mixed, each with a pill that says **Node**, **Edge** or
 **Placeholder**. Keeping an edge mapping next to the two node mappings it needs makes a project easier to review.
 
-Each row has four buttons, the same as on the SQL tab:
+Each row has a handle and four buttons, the same as on the SQL tab:
 
 | Button | Action |
 | --- | --- |
+| The handle, six dots | Drag it to move the mapping to another place in the script. A line shows where it will go, and **Esc** puts it back. |
 | **Edit** | Loads the mapping into the editor. |
 | **Move up**, **Move down** | Move it in the script, past the mapping next to it. The SQL tab shows the same order, because it is the same script. |
 | **Delete** | Removes the mapping and its line of SQL. **Undo** brings it back. |
@@ -83,7 +84,7 @@ Each new mapping starts with the file and sheet you used last, so making a secon
 
 ## Making a mapping
 
-Choose **Node** or **Edge** at the top. A node needs an **Item**, and an edge needs an **Item** and a **Related item**, the two ends of the connection.
+Choose **Node** or **Edge** at the top of the tab, beside **+**. A node needs an **Item**, and an edge needs an **Item** and a **Related item**, the two ends of the connection.
 
 | Field | What it is |
 | --- | --- |
@@ -146,7 +147,7 @@ A list of conditions, each a column, a condition and a value. Choose whether a r
 The conditions are: **is**, **is not**, **contains**, **starts with**, **ends with**, **is one of**, **is greater than**, **is greater than or equal to**, **is less than**, **is less than or equal to**, **is blank** and **is not blank**.
 
 - **is not** keeps the rows where the column is blank. A comparison that drops them without saying so is not what most people expect.
-- **is one of** takes a list separated by commas: `DLR, Bakerloo`. An item that has a comma in it goes in double quotes, as in a CSV file: `DLR, "Garvin, Fred"` is two items. A quote inside quotes is written twice. The list can be a placeholder (`{lines}`), and its value is split into items when the script runs.
+- **is one of** takes a list separated by commas: `DLR, Bakerloo`. An item that has a comma in it goes in double quotes, as in a CSV file: `DLR, "Garvin, Fred"` is two items. A quote inside quotes is written twice. The list can be a placeholder (`{lines}`), and its value is split into items when the script runs. A lone `*`, typed or as the placeholder's value, keeps every row, blank ones too; `"*"` in quotes is the character itself.
 - The number conditions need a number.
 - A condition with no column or no value is ignored.
 - Under the list, the sample rows the filter drops are struck through, and a line says how many of the shown rows it keeps. The whole file is counted when the script runs.
@@ -203,6 +204,41 @@ A name with a space, a quote or an equals sign stops the **Save**, and the reaso
 The same, for the facts of the [Knowledge Graph](/docs/knowledge-graph/), such as `kind="app"`. They belong to the node or edge.
 
 The properties of a style belong to every item of that style: see the [Designer](/docs/designer/#description-and-properties).
+
+### Put on one rank
+
+For a node mapping. When it is ticked, the mapping makes no nodes: it makes one line that tells Graphviz to put the nodes of its rows level
+with each other. The pill reads `rank=same`. See [Align nodes on a rank](/docs/sql-extensions/ranks/).
+
+- Choose the rank as Graphviz spells it: `same`, `min`, `max`, `source` or `sink`.
+- **One for each value of** a column makes a rank for each of its values, such as one for each year. Left at **(choose a column)**, every row goes on one rank.
+- Only **Item** and the filter are used, so the other fields and sections are hidden while it is ticked. Their values are kept, and come back when it is not.
+- Put the line after the mappings that make its nodes. Graphviz does not line up nodes that are in different clusters.
+
+### Link each row to the one before
+
+For an edge mapping. When it is ticked, each row becomes an edge from the row before it, so a list becomes a chain. The pill reads
+`CREATE EDGES`. See [Chain nodes with edges](/docs/sql-extensions/chaining/).
+
+- **Related item** and the clusters are hidden, because the row before is the other end. **Label**, **Style name** and the rest describe the edge that ends at the row.
+- The order of the rows is the order of the chain, so choose it with **Sort the rows**.
+- **One for each value of** a column makes a chain for each of its values, such as one for each line of a railway.
+
+### Make one for each number
+
+For a node mapping, and for an edge mapping that links each row to the one before. It makes a node, or an edge, for every number of a range,
+such as each year from 1965 to 1995, so a timeline has no gaps. The pill shows the two ends. See [Enumerate values](/docs/sql-extensions/enumerate/).
+
+The section is one line: **From** a number **to** a number **by** a step.
+
+- Each end is a number you type, or a column. Beside a column, choose **lowest** or **highest**: its smallest or its largest number.
+- The step is 1 when it is empty. A negative step counts down: from the highest to the lowest by `-1`.
+- The fields take text with `{step}` in it, such as `{step}` for the **Item** and `Year {step}` for the **Label**. A field that uses a column stops the **Save**, and the message names it. The **Example** lines show the first number.
+- With two typed numbers no file is read, and the filter is hidden. With a column, the filter decides which rows give the range, and a row whose value is not a number is left out.
+- **Use each Item only once**, **Sort the rows**, **Group into clusters** and a chain's **One for each value of** are hidden while it is ticked.
+
+Two mappings make the backbone of a timeline: a node mapping that makes a node for each year, and an edge mapping that links each row to the
+one before and makes an edge for each year, so the years follow in order.
 
 ## Saving
 

@@ -7,6 +7,35 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+<!-- DZIEŃ WYDANIA: odkomentuj ten wpis i ustaw jego wersję i datę.
+
+## Wersja 1.8.0 (XX grudnia 2026 r.)
+
+**Nowe**
+
+- **Poziomy, łańcuchy i zakresy na karcie Mapowania.** W **Więcej opcji** mapowanie węzłów można umieścić na jednym poziomie (**Put on one rank**), mapowanie krawędzi może łączyć każdy wiersz z poprzednim (**Link each row to the one before**), a każde z nich może tworzyć pozycję dla każdej liczby zakresu (**Make one for each number**), na przykład dla każdego roku osi czasu, w górę lub w dół. Zob. [Mapowania](/pl/docs/mappings/#put-on-one-rank).
+- **Jeden poziom albo jeden łańcuch dla każdej grupy.** Kolumna `FOR EACH` tworzy poziom albo łańcuch dla każdej wartości kolumny, na przykład dla każdego roku lub każdej linii kolei, bez `ITERATE`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/#poziom-dla-kazdej-grupy) i [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/#łancuch-dla-kazdej-grupy).
+- **Przeciąganie wiersza w inne miejsce.** Wiersze karty SQL, reguły karty SVG i mapowania na liście Mapowań mają uchwyt z sześcioma kropkami. **Esc** cofa wiersz na miejsce.
+
+**Zmienione**
+
+- **Pytanie o licencję pojawia się później,** od 14. dnia po pierwszym uruchomieniu programu, gdy wiesz już, czy licencja jest dla Ciebie warta zakupu. W tym czasie nic nie jest blokowane. Zob. [O programie](/pl/docs/about/).
+- **Diagram jest zawsze rysowany, gdy jest widoczny.** Przełącznik rysowania po każdej zmianie zniknął, a zmiany wprowadzone podczas rysowania dużego grafu czekają, więc rysowana jest tylko najnowsza. **Odśwież diagram** rysuje ponownie po zmianie spoza projektu. Zob. [kartę Diagram](/pl/docs/diagram/#rysowanie).
+- **Węzeł, Krawędź i Symbol zastępczy są u góry karty Mapowania,** obok **+**, więc edytor zaczyna się od pliku i arkusza.
+- **Pierwsze Zapisz pliku wymiany narzędzia Excel pyta o nazwę,** więc plik, który czyta narzędzie Excel, nie zostaje nadpisany. Okno zapisu otwiera się w folderze otwartego pliku. Zob. [Przejście z narzędzia Excel](/pl/docs/from-excel/).
+- **Sama `*` na liście „jest jednym z” zachowuje wszystkie wiersze,** więc symbol zastępczy może oznaczać „wszystko”. Zob. [Mapowania](/pl/docs/mappings/).
+- **`{view}` i `{project}` w wierszu SQL nie są oznaczane na bursztynowo,** bo są wstawiane przy rysowaniu grafu.
+- **Wąska lista Mapowań pokazuje na etykietkach tylko ikonę,** więc nazwy mają miejsce.
+
+**Poprawione**
+
+- **Łańcuch liczb z krokiem innym niż 1** łączył każdą liczbę z następną liczbą całkowitą. Liczenie w dół rysowało się w złą stronę, a krok 10 łączył 1960 z 1961. Teraz idzie za krokiem. Zob. [Generowanie sekwencji liczb](/pl/docs/sql-extensions/enumerate/).
+- **Lista opublikowanych plików zostawała** po rozpoczęciu lub otwarciu innego projektu.
+- **Przeciągnięcie diagramu na lewy panel** było brane za upuszczony plik, z czerwonym komunikatem, który nie znikał.
+- **Kilka wybranych wierszy pokazywało swoje przyciski,** które działają tylko na jeden wiersz.
+
+-->
+
 ## Wersja 1.7.0 (28 listopada 2026 r.)
 
 **Nowe**

@@ -9,6 +9,10 @@ description: "ENUMERATE makes a row for every number in a range, so a query can 
 timeline of events in 1972, 1976 and 1990: a node for each year that has an event would put 1976 next to 1990 as if they were a year apart.
 A node for every year from the first to the last keeps the spaces between them.
 
+::: tip Without writing SQL
+On the [Mappings](/docs/mappings/#make-one-for-each-number) tab, a node mapping, or an edge mapping that links each row to the one before, writes this query when **Make one for each number** is ticked under **More options**.
+:::
+
 ## The columns
 
 | Column | What it holds |
@@ -51,6 +55,7 @@ SELECT TRUE AS [CREATE EDGES], TRUE AS [ENUMERATE], 1965 AS [START AT], 1969 AS 
 ```
 
 It makes four edges, `1965` to `1966`, `1966` to `1967`, `1967` to `1968` and `1968` to `1969`: one fewer than the numbers, because a chain of five has four links.
+The chain follows the step: by `-1` from `1969` to `1965` it runs `1969` to `1968` and on down, and by `10` it links the decades.
 The two queries together are the backbone of a timeline: the nodes with their style, and the edges between them.
 
 ## Things to know

@@ -7,6 +7,35 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
+<!-- RELEASE DAY: uncomment this entry, and set its version and date.
+
+## Version 1.8.0 (December XX, 2026)
+
+**New**
+
+- **Ranks, chains and ranges in the Mappings tab.** Under **More options**, a node mapping can be **put on one rank**, an edge mapping can **link each row to the one before**, and either can **make one for each number** of a range, such as each year of a timeline, counting up or down. See [Mappings](/docs/mappings/#put-on-one-rank).
+- **One rank or one chain for each group.** A `FOR EACH` column makes a rank, or a chain, for each value of a column, such as one for each year or each line of a railway, without `ITERATE`. See [Align nodes on a rank](/docs/sql-extensions/ranks/#a-rank-for-each-group) and [Chain nodes with edges](/docs/sql-extensions/chaining/#a-chain-for-each-group).
+- **Drag a row to another place.** The lines of the SQL tab, the rules of the SVG tab and the mappings of the Mappings list each have a handle with six dots. **Esc** puts the row back.
+
+**Changed**
+
+- **The license question comes later,** from the 14th day after the program first starts, when you know whether it is worth a license to you. Nothing is locked in the meantime. See [About](/docs/about/#your-license).
+- **The diagram is always drawn while it is shown.** The switch to redraw after every change is gone, and changes made while a large graph is drawn wait, so only the latest is drawn. **Refresh the diagram** draws again after a change made outside the project. See [the Diagram tab](/docs/diagram/#drawing).
+- **Node, Edge and Placeholder are at the top of the Mappings tab,** beside **+**, so the editor starts with the file and sheet.
+- **The first Save of an Excel exchange file asks for a name,** so the file the Excel tool reads is not written over. The Save window starts in the folder of the open file. See [Coming from the Excel tool](/docs/from-excel/).
+- **A lone `*` in an "is one of" list keeps every row,** so a placeholder can stand for "all". See [Mappings](/docs/mappings/#only-use-some-rows).
+- **`{view}` and `{project}` in a SQL line are not marked amber,** because they are filled in when the graph is drawn.
+- **A narrow Mappings list shows only the icon on each pill,** so the names keep their room.
+
+**Fixed**
+
+- **A chain of numbers with a step other than 1** linked each number to the next whole number. Counting down drew the wrong way, and a step of 10 linked 1960 to 1961. It now follows the step. See [Enumerate values](/docs/sql-extensions/enumerate/).
+- **The list of published files stayed** after another project was started or opened.
+- **Dragging the diagram onto the left pane** was taken for a dropped file, with a red message that stayed.
+- **Several selected rows each showed their buttons,** which act on one row only.
+
+-->
+
 ## Version 1.7.0 (November 28, 2026)
 
 **New**

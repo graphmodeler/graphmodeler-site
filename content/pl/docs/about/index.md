@@ -14,16 +14,17 @@ Aby ją otworzyć, naciśnij **O programie** na [pasku tytułu](/pl/docs/title-b
 ## Twoja licencja
 
 Graph Modeler jest bezpłatny do użytku osobistego, edukacyjnego, badawczego i innego niekomercyjnego, a licencja komercyjna jest potrzebna do użytku w pracy, w firmie lub na rzecz klientów.
-Przy pierwszym uruchomieniu program pyta, co dotyczy Ciebie, a ta sekcja pokazuje odpowiedź.
+Od 14. dnia po pierwszym uruchomieniu program pyta raz, co dotyczy Ciebie, a ta sekcja pokazuje odpowiedź.
+**Wprowadź klucz licencyjny** i **Kup licencję** są na tej stronie od pierwszego dnia.
 
 ::: info
 **Niezależnie od wyboru nic nie jest wyłączane.**
 :::
 
-### Pierwsze uruchomienie
+### Pytanie o licencję
 
-<img class="shot shot-light" src="/shots/license-welcome-light.png" alt="Pytanie zadawane przy pierwszym uruchomieniu programu, z trzema opcjami">
-<img class="shot shot-dark" src="/shots/license-welcome-dark.png" alt="Pytanie zadawane przy pierwszym uruchomieniu programu, z trzema opcjami, w ciemnym motywie">
+<img class="shot shot-light" src="/shots/license-welcome-light.png" alt="Pytanie o licencję, z trzema opcjami">
+<img class="shot shot-dark" src="/shots/license-welcome-dark.png" alt="Pytanie o licencję, z trzema opcjami, w ciemnym motywie">
 
 Dostępne są trzy opcje:
 

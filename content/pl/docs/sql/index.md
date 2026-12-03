@@ -12,6 +12,9 @@ pliku bazy danych. **Uruchom SQL** wykonuje wiersze po kolei i zastępuje wiersz
 
 Każdy wiersz skryptu to polecenie albo zapytanie: `SELECT` lub `WITH`, które do niego prowadzi.
 
+Przyciski na końcu wiersza przesuwają go w górę lub w dół, dodają wiersz poniżej albo go usuwają. Przeciągnij sześć kropek przed nimi, aby
+przenieść wiersz dalej za jednym razem; linia pokazuje, gdzie trafi, a **Esc** go cofa.
+
 ::: tip Nie musisz pisać tych wierszy
 Karta [Mapowania](/pl/docs/mappings/) tworzy wiersz z wybranych kolumn, a ołówek przy takim wierszu otwiera go tam. Na tej karcie skrypt jest uruchamiany.
 :::
@@ -107,17 +110,17 @@ Zapytania napisane dla [narzędzia Excel](/pl/docs/from-excel/), z którego wyro
 `SELECT` może robić więcej niż wypełniać kolumny karty Dane. Kolumny o specjalnych nazwach, **rozszerzenia**, sprawiają, że zapytanie grupuje swoje
 wiersze w klastry, zawija etykiety, odlicza w zakresie, uruchamia drugie zapytanie dla każdej wartości pierwszego albo schodzi w dół hierarchii.
 
-Pochodzą z [narzędzia Excel](/pl/docs/from-excel/), a skrypt, który ich używa, działa tutaj. [Rozszerzenia SQL](/pl/docs/sql-extensions/) mają stronę dla każdego z nich.
+Pochodzą z [narzędzia Excel](/pl/docs/from-excel/), a skrypt, który ich używa, działa tutaj. `FOR EACH` jest własnym rozszerzeniem Graph Modeler. [Rozszerzenia SQL](/pl/docs/sql-extensions/) mają stronę dla każdego z nich.
 
 | Aby | Użyj | Najważniejsze kolumny |
 | --- | --- | --- |
 | Umieścić wiersze w ramkach w ramkach | [Grupowanie w klastry](/pl/docs/sql-extensions/clusters/) | `CLUSTER`, `CLUSTER LABEL`, `SUBCLUSTER` |
 | Zawinąć długą etykietę | [Dzielenie długich etykiet](/pl/docs/sql-extensions/split-labels/) | `SPLIT LENGTH`, `LINE ENDING` |
 | Zachować kolejność lub nadać każdemu klastrowi styl | [Numerowanie wierszy i klastrów](/pl/docs/sql-extensions/counters/) | `{rsc}`, `{clc}`, `{scc}` |
-| Połączyć uporządkowaną listę w łańcuch | [Łączenie węzłów](/pl/docs/sql-extensions/chaining/) | `CREATE EDGES` |
+| Połączyć uporządkowaną listę w łańcuch | [Łączenie węzłów](/pl/docs/sql-extensions/chaining/) | `CREATE EDGES`, `FOR EACH` |
 | Narysować schemat organizacyjny lub mapę tras | [Przechodzenie po drzewie](/pl/docs/sql-extensions/tree-query/) | `TREE QUERY`, `WHERE VALUE`, `WHERE COLUMN` |
 | Utworzyć węzeł dla każdego roku osi czasu | [Generowanie sekwencji liczb](/pl/docs/sql-extensions/enumerate/) | `ENUMERATE`, `START AT`, `STOP AT` |
-| Ustawić węzły na jednym poziomie | [Wyrównywanie węzłów](/pl/docs/sql-extensions/ranks/) | `CREATE RANK`, `RANK` |
+| Ustawić węzły na jednym poziomie | [Wyrównywanie węzłów](/pl/docs/sql-extensions/ranks/) | `CREATE RANK`, `RANK`, `FOR EACH` |
 | Narysować grupę wierszy dla każdego roku, zespołu lub klienta | [Iteracja zapytań](/pl/docs/sql-extensions/iterate/) | `ITERATE`, `SQL FOR ID`, `SQL FOR DATA` |
 | Połączyć wiele wierszy w jedną etykietę | [Łączenie wartości](/pl/docs/sql-extensions/concatenate/) | `CONCATENATE`, `FIELD`, `ASSIGN TO` |
 
@@ -249,7 +252,8 @@ Oznaczenie obok **#** pokazuje, jak wykonał się wiersz, i pojawia się w miar�
 | Brak oznaczenia | Wiersz jest w komentarzu albo pominięty przez filtr. |
 
 ::: tip Najczęstsze bursztynowe oznaczenie
-`{nazwa}`, której nie zastąpił żaden wiersz `SET PLACEHOLDER`. Zapytanie wykonało się z nawiasami klamrowymi tak, jak je wpisano, i nic nie znalazło.
+`{nazwa}`, której nie zastąpił żaden wiersz `SET PLACEHOLDER`. Zapytanie wykonało się z nawiasami klamrowymi tak, jak je wpisano, i nic nie znalazło. `{view}` i `{project}` nie są
+oznaczane, bo są wstawiane przy rysowaniu grafu.
 :::
 
 <img class="shot shot-light" src="/shots/sql-warning-light.png" alt="Karta SQL z bursztynowym oznaczeniem obok trzeciego wiersza, w którym nadal jest {kind}, którego nic nie zastąpiło">

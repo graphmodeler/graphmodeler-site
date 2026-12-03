@@ -41,6 +41,7 @@ z nich zastępuje każde wystąpienie swojego **Znajdź** w tekście SVG.
 | --- | --- |
 | **Dodaj** (przycisk z plusem u góry) | Dodaje regułę. |
 | Przyciski na końcu wiersza | Przesuwają regułę w górę lub w dół, dodają nową pod nią albo ją usuwają. |
+| Sześć kropek przed nimi | Przeciągnij, aby przenieść regułę dalej za jednym razem. Linia pokazuje, gdzie trafi, a **Esc** ją cofa. |
 | Ołówek obok komórki | Otwiera okno z całym tekstem, na potrzeby długiego skryptu, który może zawierać reguła. |
 | Komórka **#** | Zamienia regułę w komentarz. Reguła w komentarzu jest pomijana i służy też jako notatka. |
 | **Reguły standardowe** | Zastępuje wszystkie reguły tymi, które są dostarczane z aplikacją. |

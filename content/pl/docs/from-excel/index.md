@@ -29,7 +29,7 @@ SQL może też używać `WITH RECURSIVE`, czego nie potrafił SQL narzędzia Exc
 ## Co się otwiera
 
 **Pliki wymiany** narzędzia Excel, czyli pliki `.json` zapisywane przez jego kartę Exchange, otwierają się bezpośrednio w Graph Modeler. Są konwertowane podczas
-otwierania, a zapisanie tworzy własny plik projektu Graph Modeler.
+otwierania, a zapisanie tworzy własny plik projektu Graph Modeler. Pierwsze **Zapisz** pyta o nazwę, więc plik wymiany nie zostaje nadpisany.
 
 ::: warning Działa to w jedną stronę
 Graph Modeler czyta pliki wymiany, ale ich nie zapisuje, więc projektu nie można przenieść z powrotem do narzędzia Excel i nie ma planów, aby to

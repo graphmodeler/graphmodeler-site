@@ -41,6 +41,7 @@ one replaces every match of its **Find** in the text of the SVG.
 | --- | --- |
 | **Add** (the plus button at the top) | Adds a rule. |
 | The buttons at the end of a row | Move the rule up or down, add one below it, or delete it. |
+| The six dots in front of them | Drag to move the rule further in one go. A line shows where it will go, and **Esc** puts it back. |
 | The pencil beside a cell | Opens a box with the whole text, for the long script a rule can hold. |
 | The **#** cell | Comments a rule out. A commented-out rule is skipped and doubles as a note. |
 | **Standard rules** | Replaces all the rules with the ones that come with the app. |
