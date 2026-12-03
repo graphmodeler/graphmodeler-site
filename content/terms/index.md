@@ -4,7 +4,7 @@ description: "The terms that cover the Graph Modeler website, the software and t
 
 # Terms of Service
 
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 These terms cover your use of the Graph Modeler™ website at graphmodeler.com, the Graph Modeler software, and the commercial licenses sold for it.
 Graph Modeler is published by Jeffrey J. Long ("I", "me"). By downloading or using the software, or by buying a license, you agree to these terms. If

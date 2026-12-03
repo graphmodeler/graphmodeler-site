@@ -4,7 +4,7 @@ description: "Warunki, które obejmują witrynę Graph Modeler, oprogramowanie i
 
 # Warunki świadczenia usług
 
-Ostatnia aktualizacja: 2 grudnia 2026 r.
+Ostatnia aktualizacja: 3 grudnia 2026 r.
 
 ::: info Tłumaczenie
 To tłumaczenie udostępniamy dla wygody. Wiążąca jest [wersja angielska](/terms/). W razie rozbieżności pierwszeństwo ma wersja angielska, w zakresie, w jakim pozwala na to prawo.
