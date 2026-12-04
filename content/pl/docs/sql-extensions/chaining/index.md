@@ -9,7 +9,7 @@ Wiele list to kolejność: kroki procesu, wersje programu, lata osi czasu. Zapyt
 wiersz jest łączony z wierszem po nim, więc kolumna wartości staje się łańcuchem, `A` do `B`, `B` do `C`, `C` do `D`.
 
 ::: tip Bez pisania SQL
-Na karcie [Mapowania](/pl/docs/mappings/#połacz-kazdy-wiersz-z-poprzednim) mapowanie krawędzi pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Połącz każdy wiersz z poprzednim**.
+Na karcie [Mapowania](/pl/docs/mappings/#połacz-kazdy-wiersz-z-poprzednim) mapowanie krawędzi pisze to zapytanie, gdy w **Więcej opcji** włączysz **Połącz każdy wiersz z poprzednim**.
 :::
 
 ## Kolumny
@@ -62,6 +62,25 @@ ORDER BY [Line], [Position]
 
 Wiersz bez wartości w kolumnie `FOR EACH` nie trafia do żadnego łańcucha. `FOR EACH` jest własnym rozszerzeniem Graph Modeler: narzędzie
 Excel go nie ma, a Graph Modeler 1.7 i starsze tworzą jeden łańcuch ze wszystkich wierszy.
+
+## Łańcuch w klastrach
+
+Kolumny klastrów działają z łańcuchem. Każda krawędź jest zapisana w klastrach, które wskazuje jej wiersz, czyli ten, na którym się kończy, a Graphviz rysuje oba końce krawędzi zapisanej w klastrze wewnątrz niego. Plik `timeline.csv` ma kolumny `EventName`, `StartYear` i `StartQuarter`. To tworzy klaster dla każdego roku z klastrem dla każdego kwartału w nim i łączy w łańcuch wydarzenia każdego roku:
+
+```sql
+SELECT [EventName] AS [Item],
+  [StartYear] AS [CLUSTER1], [StartYear] AS [CLUSTER1 LABEL],
+  [StartQuarter] AS [CLUSTER2], [StartQuarter] AS [CLUSTER2 LABEL],
+  TRUE AS [CREATE EDGES], [StartYear] AS [FOR EACH]
+FROM [timeline]
+WHERE [EventName] IS NOT NULL
+ORDER BY [StartYear], [StartQuarter]
+```
+
+- Wiersze z tą samą wartością klastra dzielą klaster, nawet gdy są w różnych łańcuchach. Klastry powstają w kolejności swoich wartości.
+- Pierwszy wiersz łańcucha nie tworzy krawędzi, więc klaster, którego jedynym wierszem jest pierwszy wiersz łańcucha, nie jest rysowany.
+- `ENUMERATE` nie przyjmuje klastrów.
+- Narzędzie dla Excela nie rysowało klastrów dla łańcucha. Graph Modeler je rysuje.
 
 ## Co warto wiedzieć
 

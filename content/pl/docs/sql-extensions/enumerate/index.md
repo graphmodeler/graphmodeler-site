@@ -10,7 +10,7 @@ oś czasu z wydarzeniami w latach 1972, 1976 i 1990: węzeł dla każdego roku, 
 Węzeł dla każdego roku od pierwszego do ostatniego zachowuje odstępy między nimi.
 
 ::: tip Bez pisania SQL
-Na karcie [Mapowania](/pl/docs/mappings/#utworz-po-jednym-dla-kazdej-liczby) mapowanie węzłów, albo mapowanie krawędzi, które łączy każdy wiersz z poprzednim, pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Utwórz po jednym dla każdej liczby**.
+Na karcie [Mapowania](/pl/docs/mappings/#utworz-po-jednym-dla-kazdej-liczby) mapowanie węzłów, albo mapowanie krawędzi, które łączy każdy wiersz z poprzednim, pisze to zapytanie, gdy w **Więcej opcji** włączysz **Utwórz po jednym dla każdej liczby**.
 :::
 
 ## Kolumny

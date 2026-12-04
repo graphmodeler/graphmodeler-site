@@ -138,7 +138,18 @@ Po wpisaniu liczby pojawiają się pole **Koniec linii** oraz przykład zawinię
 
 ## Więcej opcji
 
-Reszta znajduje się w zwiniętych sekcjach pod **Więcej opcji**. Każda używana sekcja ma etykietkę na pasku, na przykład **Filtr: 2**, więc nic ukrytego nie jest zaskoczeniem.
+Reszta znajduje się w zwiniętych sekcjach pod **Więcej opcji**, w trzech grupach. Każda grupa ma krótki nagłówek, a nagłówek znika, gdy żadna z jego sekcji nie jest dostępna dla rodzaju tworzonego mapowania.
+
+<img class="shot shot-light" src="/shots/mappings-more-light.png" alt="Karta Mapowania z otwartymi Więcej opcji: nagłówki Które wiersze, Więcej tekstów i danych oraz Poziomy, łańcuchy i liczby, każdy nad swoimi zwiniętymi sekcjami" loading="lazy">
+<img class="shot shot-dark" src="/shots/mappings-more-dark.png" alt="To samo w ciemnym motywie" loading="lazy">
+
+| Grupa | Jej sekcje |
+| --- | --- |
+| **Które wiersze** | **Użyj tylko niektórych wierszy**, **Sortuj wiersze** i **Grupuj w klastry** |
+| **Więcej tekstów i danych** | **Inne kolumny tekstowe**, **Atrybuty** i **Właściwości** |
+| **Poziomy, łańcuchy i liczby** | **Umieść na jednym poziomie**, **Połącz każdy wiersz z poprzednim** i **Utwórz po jednym dla każdej liczby** |
+
+Gdy Więcej opcji jest zwinięte, mała liczba obok pokazuje, ile ma sekcji, a każda używana sekcja ma etykietkę na pasku, na przykład **Filtr: 2**, więc nic ukrytego nie jest zaskoczeniem.
 
 ### Użyj tylko niektórych wierszy
 
@@ -207,22 +218,24 @@ Właściwości stylu należą do każdej pozycji w tym stylu: zob. [Projektant s
 
 ### Umieść na jednym poziomie
 
-Dla mapowania węzłów. Gdy jest zaznaczone, mapowanie nie tworzy węzłów: tworzy jeden wiersz, który każe Graphviz ustawić węzły z jego
+Dla mapowania węzłów. Gdy jest **Włączone**, mapowanie nie tworzy węzłów: tworzy jeden wiersz, który każe Graphviz ustawić węzły z jego
 wierszy na jednym poziomie. Etykietka ma postać `rank=same`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/).
 
 - Wybierz poziom tak, jak zapisuje go Graphviz: `same`, `min`, `max`, `source` lub `sink`.
 - Kolumna wybrana w **Po jednym dla każdej wartości kolumny** tworzy poziom dla każdej jej wartości, na przykład dla każdego roku. Gdy lista zostaje na **(wybierz kolumnę)**, wszystkie wiersze są na jednym poziomie.
-- Używane są tylko **Pozycja** i filtr, więc pozostałe pola i sekcje są ukryte, dopóki jest zaznaczone. Ich wartości zostają i wracają po odznaczeniu.
+- Używane są tylko **Pozycja** i filtr, więc pozostałe pola i sekcje są ukryte, dopóki jest włączone. Ich wartości zostają i wracają po wyłączeniu.
 - Umieść ten wiersz po mapowaniach, które tworzą jego węzły. Graphviz nie wyrównuje węzłów leżących w różnych klastrach.
 
 ### Połącz każdy wiersz z poprzednim
 
-Dla mapowania krawędzi. Gdy jest zaznaczone, każdy wiersz staje się krawędzią od wiersza przed nim, więc lista staje się łańcuchem.
+Dla mapowania krawędzi. Gdy jest **Włączone**, każdy wiersz staje się krawędzią od wiersza przed nim, więc lista staje się łańcuchem.
 Etykietka ma postać `CREATE EDGES`. Zob. [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/).
 
-- **Pozycja powiązana** i klastry są ukryte, bo drugim końcem jest wiersz poprzedni. **Etykieta**, **Nazwa stylu** i reszta opisują krawędź kończącą się na danym wierszu.
+- **Pozycja** każdego wiersza jest łączona z **Pozycją** wiersza przed nim, więc to ona jest kolumną, która nazywa rzeczy do połączenia, na przykład stacje jednej linii kolei. Gdy **Pozycja** nie ma kolumny, sekcja o tym mówi, a kliknięcie jej wiersza przenosi do **Pozycji**.
+- **Pozycja powiązana** jest ukryta, bo drugim końcem jest wiersz poprzedni. **Etykieta**, **Nazwa stylu** i reszta opisują krawędź kończącą się na danym wierszu.
 - Kolejność wierszy jest kolejnością łańcucha, więc wybierz ją w **Sortuj wiersze**.
-- Kolumna wybrana w **Po jednym dla każdej wartości kolumny** tworzy łańcuch dla każdej jej wartości, na przykład dla każdej linii kolei.
+- Kolumna wybrana w **Zacznij osobny łańcuch dla każdej wartości kolumny** tworzy łańcuch dla każdej jej wartości, na przykład dla każdej linii kolei. Ta kolumna dzieli wiersze na łańcuchy; nie jest kolumną, która nazywa pozycje.
+- **Grupuj w klastry** zostaje: każda krawędź jest rysowana w klastrach, które wskazuje wiersz, na którym się kończy. Łańcuch dla każdego roku, z klastrem dla każdego roku i klastrem dla każdego kwartału w nim, wymaga jednego mapowania. Zob. [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/).
 
 ### Utwórz po jednym dla każdej liczby
 
@@ -230,13 +243,13 @@ Dla mapowania węzłów oraz dla mapowania krawędzi, które łączy każdy wier
 z zakresu, na przykład dla każdego roku od 1965 do 1995, aby oś czasu nie miała luk. Etykietka pokazuje oba końce zakresu. Zob.
 [Generowanie sekwencji liczb](/pl/docs/sql-extensions/enumerate/).
 
-Sekcja to jeden wiersz: **Od** liczba **do** liczba **co** krok.
+Sekcja to zdanie z osobnym wierszem na każdą lukę: **Od** liczba, **do** liczba, **co** krok. Wiersz nad nimi mówi, co powstanie, na przykład **Tworzy 1965, 1966, 1967 … 1995 (łącznie 31).**
 
-- Każdy koniec to wpisana liczba (**liczba**) albo kolumna. Obok kolumny wybierz **najmniejsza** lub **największa**: jej najmniejszą albo największą liczbę.
+- Każdy koniec ma własną listę: **liczba** (wpisz ją w polu), **najmniejsza wartość w kolumnie** albo **największa wartość w kolumnie**. Dwie ostatnie biorą najmniejszą albo największą liczbę znalezioną w kolumnie, na przykład najwcześniejszy rok.
 - Pusty krok oznacza 1. Krok ujemny liczy w dół: od największej do najmniejszej z krokiem `-1`.
-- Pola przyjmują tekst z `{step}`, na przykład `{step}` jako **Pozycję** i `Rok {step}` jako **Etykietę**. Pole, które używa kolumny, blokuje **Zapisz**, a komunikat je wymienia. Wiersze **Przykład** pokazują pierwszą liczbę.
+- Pola przyjmują tekst z `{step}`, na przykład `{step}` jako **Pozycję** i `Rok {step}` jako **Etykietę**. Włączenie sekcji wstawia `{step}` do **Pozycji**, a wyłączenie oddaje Twoją kolumnę. Pole, które używa kolumny, blokuje **Zapisz**, a komunikat je wymienia. Wiersze **Przykład** pokazują pierwszą liczbę.
 - Przy dwóch wpisanych liczbach żaden plik nie jest czytany, a filtr jest ukryty. Przy kolumnie filtr decyduje, które wiersze wyznaczają zakres, a wiersz, którego wartość nie jest liczbą, jest pomijany.
-- **Użyj każdej pozycji tylko raz**, **Sortuj wiersze**, **Grupuj w klastry** i **Po jednym dla każdej wartości kolumny** łańcucha są ukryte, dopóki jest zaznaczone.
+- **Użyj każdej pozycji tylko raz**, **Sortuj wiersze**, **Grupuj w klastry** i **Zacznij osobny łańcuch dla każdej wartości kolumny** są ukryte, dopóki jest włączone.
 
 Dwa mapowania tworzą szkielet osi czasu: mapowanie węzłów, które tworzy węzeł dla każdego roku, i mapowanie krawędzi, które łączy każdy
 wiersz z poprzednim i tworzy krawędź dla każdego roku, więc lata następują po kolei.

@@ -10,7 +10,7 @@ zwykle jest tym, czego chcesz. Czasem nie jest: członkowie zespołu powinni sta
 wiersze zapytania w jeden wiersz, który mówi Graphviz, które węzły należą do tego samego poziomu, więc zapytanie może to powiedzieć dla każdego węzła danego rodzaju.
 
 ::: tip Bez pisania SQL
-Na karcie [Mapowania](/pl/docs/mappings/#umiesc-na-jednym-poziomie) mapowanie węzłów pisze to zapytanie, gdy w **Więcej opcji** zaznaczysz **Umieść na jednym poziomie**.
+Na karcie [Mapowania](/pl/docs/mappings/#umiesc-na-jednym-poziomie) mapowanie węzłów pisze to zapytanie, gdy w **Więcej opcji** włączysz **Umieść na jednym poziomie**.
 :::
 
 ## Kolumny

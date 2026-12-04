@@ -10,7 +10,7 @@ usually what you want. Sometimes it is not: the members of a team should stand i
 rows of a query into one line that tells Graphviz which nodes belong on the same rank, so a query can say it for every node of a kind.
 
 ::: tip Without writing SQL
-On the [Mappings](/docs/mappings/#put-on-one-rank) tab, a node mapping writes this query when **Put on one rank** is ticked under **More options**.
+On the [Mappings](/docs/mappings/#put-on-one-rank) tab, a node mapping writes this query when **Put on one rank** is **On**, under **More options**.
 :::
 
 ## The columns

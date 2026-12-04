@@ -138,7 +138,18 @@ Once a number is entered, a **Line ending** box and a sample of the wrapped labe
 
 ## More options
 
-The rest is in closed sections under **More options**. Each section has a pill in the bar when it is in use, such as **Filter: 2**, so nothing hidden is a surprise.
+The rest is in closed sections under **More options**, in three groups. Each group has a short heading, and a heading is left out when none of its sections is offered for the kind of mapping you are making.
+
+<img class="shot shot-light" src="/shots/mappings-more-light.png" alt="The Mappings tab with More options open: the headings Which rows, More text and facts, and Ranks, chains and numbers, each over its closed sections" loading="lazy">
+<img class="shot shot-dark" src="/shots/mappings-more-dark.png" alt="The same, in the dark theme" loading="lazy">
+
+| Group | Its sections |
+| --- | --- |
+| **Which rows** | **Only use some rows**, **Sort the rows** and **Group into clusters** |
+| **More text and facts** | **Other text columns**, **Attributes** and **Properties** |
+| **Ranks, chains and numbers** | **Put on one rank**, **Link each row to the one before** and **Make one for each number** |
+
+While More options is closed, a small number beside it says how many sections it holds, and each section that is in use has a pill in the bar, such as **Filter: 2**, so nothing hidden is a surprise.
 
 ### Only use some rows
 
@@ -207,35 +218,37 @@ The properties of a style belong to every item of that style: see the [Designer]
 
 ### Put on one rank
 
-For a node mapping. When it is ticked, the mapping makes no nodes: it makes one line that tells Graphviz to put the nodes of its rows level
+For a node mapping. When it is **On**, the mapping makes no nodes: it makes one line that tells Graphviz to put the nodes of its rows level
 with each other. The pill reads `rank=same`. See [Align nodes on a rank](/docs/sql-extensions/ranks/).
 
 - Choose the rank as Graphviz spells it: `same`, `min`, `max`, `source` or `sink`.
 - **One for each value of** a column makes a rank for each of its values, such as one for each year. Left at **(choose a column)**, every row goes on one rank.
-- Only **Item** and the filter are used, so the other fields and sections are hidden while it is ticked. Their values are kept, and come back when it is not.
+- Only **Item** and the filter are used, so the other fields and sections are hidden while it is on. Their values are kept, and come back when it is turned off.
 - Put the line after the mappings that make its nodes. Graphviz does not line up nodes that are in different clusters.
 
 ### Link each row to the one before
 
-For an edge mapping. When it is ticked, each row becomes an edge from the row before it, so a list becomes a chain. The pill reads
+For an edge mapping. When it is **On**, each row becomes an edge from the row before it, so a list becomes a chain. The pill reads
 `CREATE EDGES`. See [Chain nodes with edges](/docs/sql-extensions/chaining/).
 
-- **Related item** and the clusters are hidden, because the row before is the other end. **Label**, **Style name** and the rest describe the edge that ends at the row.
+- The **Item** of each row is linked to the **Item** of the row before it, so it is the column that names the things you want to link, such as the stations of a railway line. While the Item has no column, the section says so, and a press on its line takes you to the Item.
+- **Related item** is hidden, because the row before is the other end. **Label**, **Style name** and the rest describe the edge that ends at the row.
 - The order of the rows is the order of the chain, so choose it with **Sort the rows**.
-- **One for each value of** a column makes a chain for each of its values, such as one for each line of a railway.
+- **Start a separate chain for each value of** a column makes a chain for each of its values, such as one for each line of a railway. That column splits the rows into chains; it is not the column that names the items.
+- **Group into clusters** stays: each edge is drawn in the clusters named by the row it ends at. A chain for each year, with a cluster for each year and a cluster for each quarter inside it, needs one mapping. See [Chain nodes with edges](/docs/sql-extensions/chaining/).
 
 ### Make one for each number
 
 For a node mapping, and for an edge mapping that links each row to the one before. It makes a node, or an edge, for every number of a range,
 such as each year from 1965 to 1995, so a timeline has no gaps. The pill shows the two ends. See [Enumerate values](/docs/sql-extensions/enumerate/).
 
-The section is one line: **From** a number **to** a number **by** a step.
+The section is a sentence, with a row for each gap: **From** a number, **to** a number, **by** a step. A line above the rows says what the range makes, such as **Makes 1965, 1966, 1967 … 1995 (31 in all).**
 
-- Each end is a number you type, or a column. Beside a column, choose **lowest** or **highest**: its smallest or its largest number.
+- Each end has a list of its own: **a number** (type it in the box), **the lowest value in** a column, or **the highest value in** a column. The last two take the smallest or the largest number found in the column, such as the earliest year.
 - The step is 1 when it is empty. A negative step counts down: from the highest to the lowest by `-1`.
-- The fields take text with `{step}` in it, such as `{step}` for the **Item** and `Year {step}` for the **Label**. A field that uses a column stops the **Save**, and the message names it. The **Example** lines show the first number.
+- The fields take text with `{step}` in it, such as `{step}` for the **Item** and `Year {step}` for the **Label**. Turning the section on puts `{step}` in the Item for you, and turning it off gives your column back. A field that uses a column stops the **Save**, and the message names it. The **Example** lines show the first number.
 - With two typed numbers no file is read, and the filter is hidden. With a column, the filter decides which rows give the range, and a row whose value is not a number is left out.
-- **Use each Item only once**, **Sort the rows**, **Group into clusters** and a chain's **One for each value of** are hidden while it is ticked.
+- **Use each Item only once**, **Sort the rows**, **Group into clusters** and a chain's **Start a separate chain for each value of** are hidden while it is on.
 
 Two mappings make the backbone of a timeline: a node mapping that makes a node for each year, and an edge mapping that links each row to the
 one before and makes an edge for each year, so the years follow in order.

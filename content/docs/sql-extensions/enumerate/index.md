@@ -10,7 +10,7 @@ timeline of events in 1972, 1976 and 1990: a node for each year that has an even
 A node for every year from the first to the last keeps the spaces between them.
 
 ::: tip Without writing SQL
-On the [Mappings](/docs/mappings/#make-one-for-each-number) tab, a node mapping, or an edge mapping that links each row to the one before, writes this query when **Make one for each number** is ticked under **More options**.
+On the [Mappings](/docs/mappings/#make-one-for-each-number) tab, a node mapping, or an edge mapping that links each row to the one before, writes this query when **Make one for each number** is **On**, under **More options**.
 :::
 
 ## The columns

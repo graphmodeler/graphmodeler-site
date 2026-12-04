@@ -9,7 +9,7 @@ Many lists are an order: the steps of a process, the versions of a program, the 
 row is joined to the row after it, so a column of values becomes a chain, `A` to `B`, `B` to `C`, `C` to `D`.
 
 ::: tip Without writing SQL
-On the [Mappings](/docs/mappings/#link-each-row-to-the-one-before) tab, an edge mapping writes this query when **Link each row to the one before** is ticked under **More options**.
+On the [Mappings](/docs/mappings/#link-each-row-to-the-one-before) tab, an edge mapping writes this query when **Link each row to the one before** is **On**, under **More options**.
 :::
 
 ## The columns
@@ -61,6 +61,25 @@ ORDER BY [Line], [Position]
 
 A row with no value in the `FOR EACH` column is in no chain. `FOR EACH` is Graph Modeler's own: the Excel tool does not have it, and Graph
 Modeler 1.7 and earlier make one chain of every row.
+
+## A chain in clusters
+
+The cluster columns work with a chain. Each edge is written in the clusters its row names, the row the edge ends at, and Graphviz draws both ends of an edge written in a cluster inside it. A file `timeline.csv` has an `EventName`, a `StartYear` and a `StartQuarter` column. This makes a cluster for each year with a cluster for each quarter inside it, and chains the events of each year:
+
+```sql
+SELECT [EventName] AS [Item],
+  [StartYear] AS [CLUSTER1], [StartYear] AS [CLUSTER1 LABEL],
+  [StartQuarter] AS [CLUSTER2], [StartQuarter] AS [CLUSTER2 LABEL],
+  TRUE AS [CREATE EDGES], [StartYear] AS [FOR EACH]
+FROM [timeline]
+WHERE [EventName] IS NOT NULL
+ORDER BY [StartYear], [StartQuarter]
+```
+
+- The rows with the same cluster value share the cluster, even when they are in different chains. The clusters come out in the order of their values.
+- The first row of a chain makes no edge, so a cluster whose only row is the first of a chain is not drawn.
+- `ENUMERATE` takes no clusters.
+- The Excel tool drew no clusters for a chain. Graph Modeler does.
 
 ## Things to know
 
