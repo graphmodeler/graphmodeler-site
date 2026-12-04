@@ -1,0 +1,433 @@
+{
+  "format": "graph-modeler-project",
+  "version": 1,
+  "name": "Untitled",
+  "settings": {
+    "graph": {
+      "engine": "dot",
+      "graphType": "directed",
+      "strict": false,
+      "rankdir": "",
+      "splines": "",
+      "clusterrank": "",
+      "compound": false,
+      "ordering": "",
+      "newrank": false,
+      "outputorder": "",
+      "dim": "",
+      "dimen": "",
+      "overlap": "",
+      "mode": "",
+      "model": "",
+      "smoothing": "",
+      "pack": "",
+      "packmode": "",
+      "packArray": "",
+      "concentrate": false,
+      "forcelabels": false,
+      "transparentBackground": false,
+      "landscape": false,
+      "includeImagePath": false,
+      "imagePath": "",
+      "additionalGraphOptions": "",
+      "debug": false
+    },
+    "nodes": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": true,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "edges": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": true,
+      "includeTailLabels": true,
+      "includeHeadLabels": true,
+      "includeTooltips": true,
+      "includePorts": true,
+      "blankLabels": "blank",
+      "blankTooltips": "default"
+    },
+    "clusters": {
+      "includeLabels": true,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "styles": {
+      "includeStyleFormat": true,
+      "includeExtraAttributes": true,
+      "affixOpen": "Begin",
+      "affixClose": "End",
+      "concatFormat": "{name} {affix}"
+    },
+    "sql": {
+      "dataFolder": "",
+      "dataFile": "timeline.xlsx",
+      "filterColumn": "",
+      "filter": "",
+      "clusterPlaceholder": "{clc}",
+      "subclusterPlaceholder": "{scc}",
+      "recordsetPlaceholder": "{rsc}",
+      "levelPlaceholder": "{level}",
+      "enumeratePlaceholder": "{step}",
+      "idPlaceholder": "{id}"
+    },
+    "output": {
+      "prefix": "Graph",
+      "versioning": "none",
+      "nameTemplate": "{prefix} {view} {version}",
+      "omitSingleView": true,
+      "nameStyle": "asTyped",
+      "counterWidth": 3,
+      "format": "svg",
+      "publishGraph": true,
+      "publishDot": false,
+      "publishKnowledge": false,
+      "knowledgeIndent": "2",
+      "renderer": ""
+    },
+    "view": {
+      "graphBeside": true,
+      "graphSplit": 55,
+      "hiddenColumns": {
+        "data": [
+          "tail",
+          "xlabel",
+          "head",
+          "tooltip"
+        ]
+      },
+      "wrapText": {
+        "styles": true
+      },
+      "columnWidths": {}
+    },
+    "indent": 4,
+    "units": "in"
+  },
+  "views": [
+    "All Styles"
+  ],
+  "styles": [
+    {
+      "name": "node",
+      "type": "node",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "edge",
+      "type": "edge",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-open",
+      "type": "subgraph-open",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-close",
+      "type": "subgraph-close",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "keyword",
+      "type": "keyword",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "native",
+      "type": "native",
+      "views": {
+        "All Styles": true
+      }
+    }
+  ],
+  "data": [
+    {
+      "item": "{",
+      "label": "2024"
+    },
+    {
+      "item": "{",
+      "label": "Q2"
+    },
+    {
+      "item": "Beacon UI Prototype",
+      "relatedItem": "Cipher Engine 1.0 Release"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q3"
+    },
+    {
+      "item": "Cipher Engine 1.0 Release",
+      "relatedItem": "Cipher 1.x Optimization"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "2025"
+    },
+    {
+      "item": "{",
+      "label": "Q2"
+    },
+    {
+      "item": "Beacon 1.0 Development",
+      "relatedItem": "DeltaCloud Integration"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q3"
+    },
+    {
+      "item": "DeltaCloud Integration",
+      "relatedItem": "Atlas 1.0 Release"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q4"
+    },
+    {
+      "item": "Atlas 1.0 Release",
+      "relatedItem": "Atlas 1.x Support"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "2026"
+    },
+    {
+      "item": "{",
+      "label": "Q1"
+    },
+    {
+      "item": "Atlas 2.0 Development",
+      "relatedItem": "Echo Services Pilot"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q3"
+    },
+    {
+      "item": "Echo Services Pilot",
+      "relatedItem": "Beacon 1.0 Release"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q4"
+    },
+    {
+      "item": "Beacon 1.0 Release",
+      "relatedItem": "Beacon 1.x Enhancements"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "2027"
+    },
+    {
+      "item": "{",
+      "label": "Q1"
+    },
+    {
+      "item": "DeltaCloud 2.0 Upgrade",
+      "relatedItem": "Echo 1.0 Release"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q2"
+    },
+    {
+      "item": "Echo 1.0 Release",
+      "relatedItem": "Echo 1.x Support"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "Q3"
+    },
+    {
+      "item": "Echo 1.x Support",
+      "relatedItem": "Fusion Platform R&D"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "{",
+      "label": "2029"
+    },
+    {
+      "item": "{",
+      "label": "Q4"
+    },
+    {
+      "item": "Fusion 1.0 Release",
+      "relatedItem": "Fusion 1.x Patch Cycle"
+    },
+    {
+      "item": "}"
+    },
+    {
+      "item": "}"
+    }
+  ],
+  "sql": [
+    {
+      "statement": "SELECT\n  [EventName] AS [Item],\n  [StartYear] AS [CLUSTER1],\n  [StartYear] AS [CLUSTER1 LABEL],\n  [StartQuarter] AS [CLUSTER2],\n  [StartQuarter] AS [CLUSTER2 LABEL],\n  TRUE AS [CREATE EDGES],\n  [StartYear] AS [FOR EACH]\nFROM [timeline]\nWHERE [EventName] IS NOT NULL\nORDER BY [timeline].[StartYear] COLLATE NOCASE, [timeline].[StartQuarter] COLLATE NOCASE",
+      "mapping": {
+        "version": 3,
+        "id": "7afd5537-de13-429d-8c31-be1034a8310b",
+        "name": "timeline – EventName (edge)",
+        "mode": "edge",
+        "sheet": "timeline",
+        "item": [
+          {
+            "before": "",
+            "column": "EventName",
+            "after": ""
+          }
+        ],
+        "relatedItem": [],
+        "label": [],
+        "labelFollowsItem": false,
+        "styleName": [],
+        "unique": true,
+        "wrapLength": "",
+        "lineEnding": "",
+        "externalLabel": [],
+        "tooltip": [],
+        "attributes": [],
+        "properties": [],
+        "tailLabel": [],
+        "headLabel": [],
+        "filter": {
+          "match": "all",
+          "rows": []
+        },
+        "sort": [
+          {
+            "column": "StartYear",
+            "descending": false
+          },
+          {
+            "column": "StartQuarter",
+            "descending": false
+          }
+        ],
+        "clusters": [
+          {
+            "cluster": [
+              {
+                "before": "",
+                "column": "StartYear",
+                "after": ""
+              }
+            ],
+            "label": [
+              {
+                "before": "",
+                "column": "StartYear",
+                "after": ""
+              }
+            ],
+            "styleName": [],
+            "attributes": [],
+            "tooltip": [],
+            "labelFollowsCluster": true
+          },
+          {
+            "cluster": [
+              {
+                "before": "",
+                "column": "StartQuarter",
+                "after": ""
+              }
+            ],
+            "label": [
+              {
+                "before": "",
+                "column": "StartQuarter",
+                "after": ""
+              }
+            ],
+            "styleName": [],
+            "attributes": [],
+            "tooltip": [],
+            "labelFollowsCluster": true
+          }
+        ],
+        "chain": true,
+        "chainForEach": "StartYear",
+        "fingerprint": "0477614b8471e8"
+      }
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "filters": [
+    "Filter 1"
+  ]
+}
