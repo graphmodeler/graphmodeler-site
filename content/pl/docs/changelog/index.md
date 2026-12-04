@@ -15,10 +15,13 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 
 - **Poziomy, łańcuchy i zakresy na karcie Mapowania.** W **Więcej opcji** mapowanie węzłów można umieścić na jednym poziomie (**Umieść na jednym poziomie**), mapowanie krawędzi może łączyć każdy wiersz z poprzednim (**Połącz każdy wiersz z poprzednim**), a każde z nich może tworzyć pozycję dla każdej liczby zakresu (**Utwórz po jednym dla każdej liczby**), na przykład dla każdego roku osi czasu, w górę lub w dół. Zob. [Mapowania](/pl/docs/mappings/#umiesc-na-jednym-poziomie).
 - **Jeden poziom albo jeden łańcuch dla każdej grupy.** Kolumna `FOR EACH` tworzy poziom albo łańcuch dla każdej wartości kolumny, na przykład dla każdego roku lub każdej linii kolei, bez `ITERATE`. Zob. [Wyrównywanie węzłów na jednym poziomie](/pl/docs/sql-extensions/ranks/#poziom-dla-kazdej-grupy) i [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/#łancuch-dla-kazdej-grupy).
+- **Łańcuch w klastrach.** Mapowanie, które łączy każdy wiersz z poprzednim, może umieścić swoje krawędzie w klastrach, na przykład w klastrze dla każdego roku z klastrem dla każdego kwartału w nim, z jednego mapowania. Zob. [Łączenie węzłów w łańcuch](/pl/docs/sql-extensions/chaining/#łancuch-w-klastrach).
 - **Przeciąganie wiersza w inne miejsce.** Wiersze karty SQL, reguły karty SVG i mapowania na liście Mapowań mają uchwyt z sześcioma kropkami. **Esc** cofa wiersz na miejsce.
 
 **Zmienione**
 
+- **Więcej opcji łatwiej znaleźć i przeczytać.** Gdy jest zwinięte, pokazuje, ile ma sekcji, jego sekcje są w trzech grupach z nagłówkami, każdy przełącznik ma podpis **Włączone**, a zakres czyta się jak zdanie z osobnym wierszem na każdą lukę. Zob. [Mapowania](/pl/docs/mappings/#wiecej-opcji).
+- **Edytor mapowań mówi, co stoi na przeszkodzie.** Komunikat wskazuje pole, które blokuje **Zapisz**, i przenosi do niego, obszar SQL mówi, dlaczego nie ma SQL, a wiersz pod polami pokazuje wynik zapisu zamiast tego, co by zrobił.
 - **Pytanie o licencję pojawia się później,** od 14. dnia po pierwszym uruchomieniu programu, gdy wiesz już, czy licencja jest dla Ciebie warta zakupu. W tym czasie nic nie jest blokowane. Zob. [O programie](/pl/docs/about/).
 - **Diagram jest zawsze rysowany, gdy jest widoczny.** Przełącznik rysowania po każdej zmianie zniknął, a zmiany wprowadzone podczas rysowania dużego grafu czekają, więc rysowana jest tylko najnowsza. **Odśwież diagram** rysuje ponownie po zmianie spoza projektu. Zob. [kartę Diagram](/pl/docs/diagram/#rysowanie).
 - **Węzeł, Krawędź i Symbol zastępczy są u góry karty Mapowania,** obok **+**, więc edytor zaczyna się od pliku i arkusza.

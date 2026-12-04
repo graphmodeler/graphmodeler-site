@@ -15,10 +15,13 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 
 - **Ranks, chains and ranges in the Mappings tab.** Under **More options**, a node mapping can be **put on one rank**, an edge mapping can **link each row to the one before**, and either can **make one for each number** of a range, such as each year of a timeline, counting up or down. See [Mappings](/docs/mappings/#put-on-one-rank).
 - **One rank or one chain for each group.** A `FOR EACH` column makes a rank, or a chain, for each value of a column, such as one for each year or each line of a railway, without `ITERATE`. See [Align nodes on a rank](/docs/sql-extensions/ranks/#a-rank-for-each-group) and [Chain nodes with edges](/docs/sql-extensions/chaining/#a-chain-for-each-group).
+- **A chain in clusters.** A mapping that links each row to the one before can put its edges in clusters, such as a cluster for each year with a cluster for each quarter in it, from one mapping. See [Chain nodes with edges](/docs/sql-extensions/chaining/#a-chain-in-clusters).
 - **Drag a row to another place.** The lines of the SQL tab, the rules of the SVG tab and the mappings of the Mappings list each have a handle with six dots. **Esc** puts the row back.
 
 **Changed**
 
+- **More options is easier to find and read.** While it is closed it shows how many sections it holds, its sections are in three groups with headings, each switch is labeled **On**, and the range reads as a sentence with a row for each gap. See [Mappings](/docs/mappings/#more-options).
+- **The Mappings editor says what stands in the way.** A message names the field that stops a Save and takes you to it, the SQL area says why it has no SQL, and the line under the fields shows the result of a save in place of what it would do.
 - **The license question comes later,** from the 14th day after the program first starts, when you know whether it is worth a license to you. Nothing is locked in the meantime. See [About](/docs/about/#your-license).
 - **The diagram is always drawn while it is shown.** The switch to redraw after every change is gone, and changes made while a large graph is drawn wait, so only the latest is drawn. **Refresh the diagram** draws again after a change made outside the project. See [the Diagram tab](/docs/diagram/#drawing).
 - **Node, Edge and Placeholder are at the top of the Mappings tab,** beside **+**, so the editor starts with the file and sheet.
