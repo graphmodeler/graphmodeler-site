@@ -1,0 +1,298 @@
+{
+  "format": "graph-modeler-project",
+  "version": 1,
+  "name": "Staff by department",
+  "settings": {
+    "graph": {
+      "engine": "dot",
+      "graphType": "directed",
+      "strict": false,
+      "rankdir": "",
+      "splines": "",
+      "clusterrank": "",
+      "compound": false,
+      "ordering": "",
+      "newrank": false,
+      "outputorder": "",
+      "dim": "",
+      "dimen": "",
+      "overlap": "",
+      "mode": "",
+      "model": "",
+      "smoothing": "",
+      "pack": "",
+      "packmode": "",
+      "packArray": "",
+      "concentrate": false,
+      "forcelabels": false,
+      "transparentBackground": false,
+      "landscape": false,
+      "includeImagePath": false,
+      "imagePath": "",
+      "additionalGraphOptions": "",
+      "debug": false
+    },
+    "nodes": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": true,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "edges": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": true,
+      "includeTailLabels": true,
+      "includeHeadLabels": true,
+      "includeTooltips": true,
+      "includePorts": true,
+      "blankLabels": "blank",
+      "blankTooltips": "default"
+    },
+    "clusters": {
+      "includeLabels": true,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "styles": {
+      "includeStyleFormat": true,
+      "includeExtraAttributes": true,
+      "affixOpen": "Begin",
+      "affixClose": "End",
+      "concatFormat": "{name} {affix}"
+    },
+    "sql": {
+      "dataFolder": "",
+      "dataFile": "staff.csv",
+      "filterColumn": "",
+      "filter": "",
+      "clusterPlaceholder": "{clc}",
+      "subclusterPlaceholder": "{scc}",
+      "recordsetPlaceholder": "{rsc}",
+      "levelPlaceholder": "{level}",
+      "enumeratePlaceholder": "{step}",
+      "idPlaceholder": "{id}"
+    },
+    "output": {
+      "prefix": "Graph",
+      "versioning": "none",
+      "nameTemplate": "{prefix} {view} {version}",
+      "omitSingleView": true,
+      "nameStyle": "asTyped",
+      "counterWidth": 3,
+      "format": "svg",
+      "publishGraph": true,
+      "publishDot": false,
+      "publishKnowledge": false,
+      "knowledgeIndent": "2",
+      "renderer": ""
+    },
+    "view": {
+      "graphBeside": true,
+      "graphSplit": 55,
+      "hiddenColumns": {
+        "data": [
+          "tail",
+          "xlabel",
+          "head",
+          "tooltip"
+        ]
+      },
+      "wrapText": {
+        "styles": true
+      },
+      "columnWidths": {}
+    },
+    "indent": 4
+  },
+  "views": [
+    "All Styles"
+  ],
+  "styles": [
+    {
+      "name": "node",
+      "type": "node",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "edge",
+      "type": "edge",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-open",
+      "type": "subgraph-open",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-close",
+      "type": "subgraph-close",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "keyword",
+      "type": "keyword",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "native",
+      "type": "native",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Person",
+      "type": "node",
+      "format": {
+        "shape": "box",
+        "style": "rounded"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Reports to",
+      "type": "edge",
+      "format": {
+        "arrowhead": "empty"
+      },
+      "views": {
+        "All Styles": true
+      }
+    }
+  ],
+  "data": [],
+  "sql": [
+    {
+      "statement": "-- Which department\nSET PLACEHOLDER dept = Engineering"
+    },
+    {
+      "statement": "SELECT DISTINCT\n  [Employee ID] AS [Item],\n  [Name] AS [Label],\n  'Person' AS [Style Name]\nFROM [staff]\nWHERE [Employee ID] IS NOT NULL\n  AND Fold([Department]) = Fold('{dept}')",
+      "mapping": {
+        "version": 2,
+        "id": "429b323f-bdf2-4fe0-a10b-a13a91901907",
+        "name": "People",
+        "mode": "node",
+        "sheet": "staff",
+        "item": [
+          {
+            "before": "",
+            "column": "Employee ID",
+            "after": ""
+          }
+        ],
+        "relatedItem": [],
+        "label": [
+          {
+            "before": "",
+            "column": "Name",
+            "after": ""
+          }
+        ],
+        "labelFollowsItem": false,
+        "styleName": [
+          {
+            "before": "Person",
+            "column": "",
+            "after": ""
+          }
+        ],
+        "unique": true,
+        "wrapLength": "",
+        "lineEnding": "",
+        "externalLabel": [],
+        "tooltip": [],
+        "attributes": [],
+        "properties": [],
+        "tailLabel": [],
+        "headLabel": [],
+        "filter": {
+          "match": "all",
+          "rows": [
+            {
+              "column": "Department",
+              "condition": "is",
+              "value": "{dept}"
+            }
+          ]
+        },
+        "sort": [],
+        "clusters": [],
+        "fingerprint": "1acdf1bec09c6e"
+      }
+    },
+    {
+      "statement": "SELECT\n  [Employee ID] AS [Item],\n  [Manager ID] AS [Related Item],\n  'Reports to' AS [Style Name]\nFROM [staff]\nWHERE [Employee ID] IS NOT NULL\n  AND [Manager ID] IS NOT NULL\n  AND Fold([Department]) = Fold('{dept}')",
+      "mapping": {
+        "version": 2,
+        "id": "e84836b5-01da-40d4-831f-01593c05b92d",
+        "name": "Reports to",
+        "mode": "edge",
+        "sheet": "staff",
+        "item": [
+          {
+            "before": "",
+            "column": "Employee ID",
+            "after": ""
+          }
+        ],
+        "relatedItem": [
+          {
+            "before": "",
+            "column": "Manager ID",
+            "after": ""
+          }
+        ],
+        "label": [],
+        "labelFollowsItem": false,
+        "styleName": [
+          {
+            "before": "Reports to",
+            "column": "",
+            "after": ""
+          }
+        ],
+        "unique": true,
+        "wrapLength": "",
+        "lineEnding": "",
+        "externalLabel": [],
+        "tooltip": [],
+        "attributes": [],
+        "properties": [],
+        "tailLabel": [],
+        "headLabel": [],
+        "filter": {
+          "match": "all",
+          "rows": [
+            {
+              "column": "Department",
+              "condition": "is",
+              "value": "{dept}"
+            }
+          ]
+        },
+        "sort": [],
+        "clusters": [],
+        "fingerprint": "183057164e2338"
+      }
+    }
+  ],
+  "filters": [
+    "Filter 1"
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "format": "graph-modeler-project",
+  "version": 1,
+  "name": "Order process",
+  "settings": {
+    "graph": {
+      "engine": "dot",
+      "graphType": "directed",
+      "strict": false,
+      "rankdir": "LR",
+      "splines": "",
+      "clusterrank": "",
+      "compound": false,
+      "ordering": "",
+      "newrank": false,
+      "outputorder": "",
+      "dim": "",
+      "dimen": "",
+      "overlap": "",
+      "mode": "",
+      "model": "",
+      "smoothing": "",
+      "pack": "",
+      "packmode": "",
+      "packArray": "",
+      "concentrate": false,
+      "forcelabels": false,
+      "transparentBackground": false,
+      "landscape": false,
+      "includeImagePath": false,
+      "imagePath": "",
+      "additionalGraphOptions": "",
+      "debug": false
+    },
+    "nodes": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": false,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "edges": {
+      "includeOrphans": true,
+      "includeLabels": true,
+      "includeXLabels": true,
+      "includeTailLabels": true,
+      "includeHeadLabels": true,
+      "includeTooltips": true,
+      "includePorts": true,
+      "blankLabels": "blank",
+      "blankTooltips": "default"
+    },
+    "clusters": {
+      "includeLabels": true,
+      "includeTooltips": true,
+      "blankLabels": "default",
+      "blankTooltips": "default"
+    },
+    "styles": {
+      "includeStyleFormat": true,
+      "includeExtraAttributes": true,
+      "affixOpen": "Begin",
+      "affixClose": "End",
+      "concatFormat": "{name} {affix}"
+    },
+    "sql": {
+      "dataFolder": "",
+      "dataFile": "",
+      "filterColumn": "",
+      "filter": "",
+      "clusterPlaceholder": "{clc}",
+      "subclusterPlaceholder": "{scc}",
+      "recordsetPlaceholder": "{rsc}",
+      "levelPlaceholder": "{level}",
+      "enumeratePlaceholder": "{step}",
+      "idPlaceholder": "{id}"
+    },
+    "output": {
+      "prefix": "Graph",
+      "versioning": "none",
+      "nameTemplate": "{prefix} {view} {version}",
+      "omitSingleView": true,
+      "nameStyle": "asTyped",
+      "counterWidth": 3,
+      "format": "svg",
+      "publishGraph": true,
+      "publishDot": false,
+      "publishKnowledge": false,
+      "knowledgeIndent": "2",
+      "renderer": ""
+    },
+    "view": {
+      "graphBeside": true,
+      "graphSplit": 55,
+      "hiddenColumns": {
+        "data": [
+          "tail",
+          "xlabel",
+          "head",
+          "tooltip"
+        ]
+      },
+      "wrapText": {
+        "styles": true
+      },
+      "columnWidths": {}
+    },
+    "indent": 4,
+    "units": "in"
+  },
+  "views": [
+    "All Styles"
+  ],
+  "styles": [
+    {
+      "name": "node",
+      "type": "node",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "edge",
+      "type": "edge",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-open",
+      "type": "subgraph-open",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "subgraph-close",
+      "type": "subgraph-close",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "keyword",
+      "type": "keyword",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "native",
+      "type": "native",
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Step",
+      "type": "node",
+      "description": "A step in the process",
+      "format": {
+        "shape": "box",
+        "style": "rounded,filled",
+        "fillcolor": "#e0f2f7",
+        "color": "#0e7490",
+        "fontname": "Arial"
+      },
+      "views": {
+        "All Styles": true
+      },
+      "properties": "owner=\"Fulfillment team\" criticality=3 automated=true"
+    },
+    {
+      "name": "Decision",
+      "type": "node",
+      "description": "A choice between paths",
+      "format": {
+        "shape": "diamond",
+        "style": "filled",
+        "fillcolor": "#fff4cc",
+        "color": "#b45309",
+        "fontname": "Arial"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Store",
+      "type": "node",
+      "description": "Somewhere data is kept",
+      "format": {
+        "shape": "cylinder",
+        "style": "filled",
+        "fillcolor": "#eceff1",
+        "color": "#546e7a",
+        "fontname": "Arial"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Flow",
+      "type": "edge",
+      "description": "Work moves on",
+      "format": {
+        "color": "#0e7490",
+        "fontname": "Arial",
+        "fontsize": "10"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Lookup",
+      "type": "edge",
+      "description": "Reads data",
+      "format": {
+        "style": "dashed",
+        "color": "#546e7a",
+        "fontname": "Arial",
+        "fontsize": "10"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Warehouse Begin",
+      "type": "subgraph-open",
+      "format": {
+        "style": "rounded",
+        "color": "#90a4ae",
+        "fontname": "Arial"
+      },
+      "views": {
+        "All Styles": true
+      }
+    },
+    {
+      "name": "Warehouse End",
+      "type": "subgraph-close",
+      "views": {
+        "All Styles": true
+      }
+    }
+  ],
+  "data": [
+    {
+      "item": "Order received",
+      "styleName": "Step"
+    },
+    {
+      "item": "Credit check",
+      "styleName": "Decision"
+    },
+    {
+      "item": "Customers",
+      "styleName": "Store"
+    },
+    {
+      "item": "Order received",
+      "relatedItem": "Credit check",
+      "styleName": "Flow"
+    },
+    {
+      "item": "Credit check",
+      "label": "look up",
+      "relatedItem": "Customers",
+      "styleName": "Lookup"
+    },
+    {
+      "item": "{",
+      "label": "Warehouse",
+      "styleName": "Warehouse Begin"
+    },
+    {
+      "item": "Pick items",
+      "styleName": "Step"
+    },
+    {
+      "item": "Pack order",
+      "styleName": "Step"
+    },
+    {
+      "item": "Pick items",
+      "relatedItem": "Pack order",
+      "styleName": "Flow"
+    },
+    {
+      "item": "}",
+      "styleName": "Warehouse End"
+    },
+    {
+      "item": "Credit check",
+      "label": "approved",
+      "relatedItem": "Pick items",
+      "styleName": "Flow"
+    },
+    {
+      "item": "Ship order",
+      "styleName": "Step"
+    },
+    {
+      "item": "Pack order",
+      "relatedItem": "Ship order",
+      "styleName": "Flow"
+    },
+    {
+      "item": "Order received",
+      "relatedItem": "Order received",
+      "enabled": false
+    }
+  ],
+  "sql": [],
+  "filters": [
+    "Filter 1"
+  ]
+}
