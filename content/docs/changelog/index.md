@@ -7,9 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!-- RELEASE DAY: uncomment this entry, and set its version and date.
-
-## Version 1.8.0 (December XX, 2026)
+## Version 1.8.0 (December 4, 2026)
 
 **New**
 
@@ -36,8 +34,6 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 - **The list of published files stayed** after another project was started or opened.
 - **Dragging the diagram onto the left pane** was taken for a dropped file, with a red message that stayed.
 - **Several selected rows each showed their buttons,** which act on one row only.
-
--->
 
 ## Version 1.7.0 (November 28, 2026)
 

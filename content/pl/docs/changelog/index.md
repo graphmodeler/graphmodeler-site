@@ -7,9 +7,7 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
-<!-- DZIEŃ WYDANIA: odkomentuj ten wpis i ustaw jego wersję i datę.
-
-## Wersja 1.8.0 (XX grudnia 2026 r.)
+## Wersja 1.8.0 (4 grudnia 2026 r.)
 
 **Nowe**
 
@@ -36,8 +34,6 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 - **Lista opublikowanych plików zostawała** po rozpoczęciu lub otwarciu innego projektu.
 - **Przeciągnięcie diagramu na lewy panel** było brane za upuszczony plik, z czerwonym komunikatem, który nie znikał.
 - **Kilka wybranych wierszy pokazywało swoje przyciski,** które działają tylko na jeden wiersz.
-
--->
 
 ## Wersja 1.7.0 (28 listopada 2026 r.)
 
