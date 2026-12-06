@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme';
 import type { Theme } from 'vitepress';
 import Layout from './Layout.vue';
+import AppShowcase from './components/AppShowcase.vue';
 import ExampleDownload from './components/ExampleDownload.vue';
 import ExampleDiagram from './components/ExampleDiagram.vue';
 import ExampleFacts from './components/ExampleFacts.vue';
@@ -14,6 +15,7 @@ const theme: Theme = {
   Layout,
   // The pieces an example page is made of (see templates/example.md and the Examples part of the README).
   enhanceApp({ app }) {
+    app.component('AppShowcase', AppShowcase);
     app.component('ExampleDownload', ExampleDownload);
     app.component('ExampleDiagram', ExampleDiagram);
     app.component('ExampleFacts', ExampleFacts);

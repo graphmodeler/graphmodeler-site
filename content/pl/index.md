@@ -65,24 +65,41 @@ features:
     linkText: Przykłady
 ---
 
-## Jak to wygląda
-
-To całe okno aplikacji, z paskiem tytułu, lewym panelem, danymi grafu i obszarem roboczym diagramu.
-
-<img class="shot shot-light" src="/shots/full-app-light.png" alt="Całe okno aplikacji: pasek tytułu, lewy panel i karty">
-<img class="shot shot-dark" src="/shots/full-app-dark.png" alt="Całe okno aplikacji: pasek tytułu, lewy panel i karty w ciemnym motywie">
-
-Karta [Dane](/pl/docs/data/) pokazuje wiersze, które definiują graf, i [style](/pl/docs/styles/) przypisane do każdej pozycji. Style tworzy się w [Projektancie stylów](/pl/docs/designer/). Dane można wpisać ręcznie albo zaimportować z plików zewnętrznych za pomocą [mapowań](/pl/docs/mappings/) lub [SQL](/pl/docs/sql/).
-
-<img class="shot shot-light" src="/shots/home-data-light.png" alt="Karta Dane: wiersze pozycji i styl, którego używa każda z nich">
-<img class="shot shot-dark" src="/shots/home-data-dark.png" alt="Karta Dane w ciemnym motywie">
-
-Karta [Diagram](/pl/docs/diagram/) pokazuje te wiersze jako graf, ułożony od lewej do prawej, z ustawianym układem, sposobem prowadzenia krawędzi i kierunkiem.
-
-<img class="shot shot-light" src="/shots/diagram-light.png" alt="Karta Diagram: narysowany graf z przyciskami układu, prowadzenia krawędzi i kierunku">
-<img class="shot shot-dark" src="/shots/diagram-dark.png" alt="Karta Diagram w ciemnym motywie">
-
-Karta [Graf wiedzy](/pl/docs/knowledge-graph/) pokazuje graf opublikowany jako przenośny JSON. Eksport zachowuje węzły, krawędzie, style, opisy i właściwości w otwartym [formacie RV-KGF](https://github.com/jjlong150/rv-kgf), dzięki czemu graf łatwo przekazać narzędziom AI, innym aplikacjom i własnym procesom.
-
-<img class="shot shot-light" src="/shots/knowledge-graph-home-light.png" alt="Karta Graf wiedzy: graf jako JSON, z przyciskami do kopiowania i zapisywania oraz liczbą znaków, tokenów, wierszy, węzłów i krawędzi">
-<img class="shot shot-dark" src="/shots/knowledge-graph-home-dark.png" alt="Karta Graf wiedzy w ciemnym motywie">
+<AppShowcase
+  heading="Jak to wygląda"
+  zoom-hint="Kliknij obraz, aby powiększyć"
+  :tabs="[
+    {
+      id: 'workspace',
+      label: 'Pełny obszar roboczy',
+      caption: 'Kompletne okno aplikacji z paskiem tytułu, panelem bocznym, danymi grafu oraz obszarem roboczym diagramu.',
+      lightSrc: '/shots/full-app-light.png',
+      darkSrc: '/shots/full-app-dark.png',
+      alt: 'Pełne okno aplikacji: pasek tytułu, panel boczny i karty'
+    },
+    {
+      id: 'data',
+      label: 'Karta Dane',
+      caption: 'Wiersze definiujące graf oraz style przypisane do każdego elementu — wprowadzane ręcznie lub importowane za pomocą mapowań plików i zapytań SQL.',
+      lightSrc: '/shots/home-data-light.png',
+      darkSrc: '/shots/home-data-dark.png',
+      alt: 'Karta Dane: wiersze elementów i przypisane do nich style'
+    },
+    {
+      id: 'diagram',
+      label: 'Karta Diagram',
+      caption: 'Wiersze narysowane w postaci grafu z konfigurowalnymi opcjami układu Graphviz, trasowania krawędzi oraz kierunku rysowania.',
+      lightSrc: '/shots/diagram-light.png',
+      darkSrc: '/shots/diagram-dark.png',
+      alt: 'Karta Diagram: narysowany graf z przyciskami układu, trasowania krawędzi i kierunku'
+    },
+    {
+      id: 'kg',
+      label: 'Karta Graf wiedzy',
+      caption: 'Graf opublikowany jako przenośny plik JSON w otwartym formacie RV-KGF, ze statystykami liczby znaków, tokenów, wierszy, węzłów i krawędzi.',
+      lightSrc: '/shots/knowledge-graph-home-light.png',
+      darkSrc: '/shots/knowledge-graph-home-dark.png',
+      alt: 'Karta Graf wiedzy: graf w formacie JSON z przyciskami kopiowania i zapisu'
+    }
+  ]"
+/>

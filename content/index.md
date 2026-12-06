@@ -65,24 +65,40 @@ features:
     linkText: Examples
 ---
 
-## What it looks like
-
-This is the complete application window, showing the title bar, left pane, graph data, and diagram workspace.
-
-<img class="shot shot-light" src="/shots/full-app-light.png" alt="The full application window: Title bar, left pane, and tabs">
-<img class="shot shot-dark" src="/shots/full-app-dark.png" alt="The full application window: Title bar, left pane, and tabs in the dark theme">
-
-The [Data](/docs/data/) tab shows the rows that define the graph, and the [styles](/docs/styles/) applied to each item. Styles are created with the style [designer](/docs/designer/). Data can be entered manually, or imported from external files using file [mappings](/docs/mappings/) or [SQL](/docs/sql/).
-
-<img class="shot shot-light" src="/shots/home-data-light.png" alt="The Data tab: rows of items and the style each uses">
-<img class="shot shot-dark" src="/shots/home-data-dark.png" alt="The Data tab in the dark theme">
-
-The [Diagram](/docs/diagram/) tab shows those rows as a graph, laid out from left to right with configurable layout, routing, and direction options.
-
-<img class="shot shot-light" src="/shots/diagram-light.png" alt="The Diagram tab: the graph drawn, with buttons for layout, edge routing and direction">
-<img class="shot shot-dark" src="/shots/diagram-dark.png" alt="The Diagram tab in the dark theme">
-
-The [Knowledge Graph](/docs/knowledge-graph/) tab shows the graph published as portable JSON. The export preserves nodes, edges, styles, descriptions, and properties using the open [RV-KGF format](https://github.com/jjlong150/rv-kgf), making the graph easy to share with AI tools, other applications, and custom workflows.
-
-<img class="shot shot-light" src="/shots/knowledge-graph-home-light.png" alt="The Knowledge Graph tab: the graph as JSON, with buttons to copy and save it and a count of characters, tokens, lines, nodes and edges">
-<img class="shot shot-dark" src="/shots/knowledge-graph-home-dark.png" alt="The Knowledge Graph tab in the dark theme">
+<AppShowcase
+  heading="What it looks like"
+  :tabs="[
+    {
+      id: 'workspace',
+      label: 'Full Workspace',
+      caption: 'The complete application window, showing the title bar, left pane, graph data, and diagram workspace.',
+      lightSrc: '/shots/full-app-light.png',
+      darkSrc: '/shots/full-app-dark.png',
+      alt: 'The full application window: Title bar, left pane, and tabs'
+    },
+    {
+      id: 'data',
+      label: 'Data Tab',
+      caption: 'Rows that define the graph and the styles applied to each item, entered manually or imported via file mappings or SQL.',
+      lightSrc: '/shots/home-data-light.png',
+      darkSrc: '/shots/home-data-dark.png',
+      alt: 'The Data tab: rows of items and the style each uses'
+    },
+    {
+      id: 'diagram',
+      label: 'Diagram Tab',
+      caption: 'Those rows drawn as a graph, laid out with configurable Graphviz layout, edge routing, and direction options.',
+      lightSrc: '/shots/diagram-light.png',
+      darkSrc: '/shots/diagram-dark.png',
+      alt: 'The Diagram tab: the graph drawn, with buttons for layout, edge routing and direction'
+    },
+    {
+      id: 'kg',
+      label: 'Knowledge Graph Tab',
+      caption: 'The graph published as portable RV-KGF JSON with live character, token, line, node, and edge counts.',
+      lightSrc: '/shots/knowledge-graph-home-light.png',
+      darkSrc: '/shots/knowledge-graph-home-dark.png',
+      alt: 'The Knowledge Graph tab: the graph as JSON'
+    }
+  ]"
+/>
