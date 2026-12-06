@@ -1,7 +1,7 @@
-<!-- .vitepress/theme/components/AppShowcase.vue -->
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { ref, computed, watch, nextTick } from 'vue'
 import { useData } from 'vitepress'
+import mediumZoom from 'medium-zoom'
 
 export interface ShowcaseTab {
   id: string
@@ -12,13 +12,29 @@ export interface ShowcaseTab {
   alt: string
 }
 
-const props = defineProps<{
-  heading: string
-  tabs: ShowcaseTab[]
-}>()
+const props = withDefaults(
+  defineProps<{
+    heading: string
+    windowTitlePrefix?: string
+    zoomHint?: string
+    tabs: ShowcaseTab[]
+  }>(),
+  {
+    windowTitlePrefix: 'Graph Modeler',
+    zoomHint: 'Click to zoom'
+  }
+)
 
 const { isDark } = useData()
 const activeId = ref(props.tabs[0]?.id ?? '')
+
+watch([activeId, isDark], () => {
+  nextTick(() => {
+    mediumZoom('.gm-screenshot', {
+      background: 'var(--vp-c-bg)'
+    })
+  })
+})
 
 const activeTab = computed(
   () => props.tabs.find((t) => t.id === activeId.value) ?? props.tabs[0]
@@ -52,9 +68,11 @@ const activeTab = computed(
         <span class="dot red"></span>
         <span class="dot yellow"></span>
         <span class="dot green"></span>
-        <span class="gm-window-title">Graph Modeler — {{ activeTab.label }}</span>
+        <span class="gm-window-title">{{ windowTitlePrefix }} - {{ activeTab.label }}</span>
+        <span class="gm-zoom-hint">{{ zoomHint }}</span>
       </div>
       <img
+        :key="`${activeTab.id}-${isDark}`"
         :src="isDark ? activeTab.darkSrc : activeTab.lightSrc"
         :alt="activeTab.alt"
         class="gm-screenshot"
@@ -158,9 +176,18 @@ const activeTab = computed(
   color: var(--vp-c-text-3);
 }
 
+.gm-zoom-hint {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
+}
+
 .gm-screenshot {
   display: block;
   width: 100%;
   height: auto;
+  cursor: zoom-in;
 }
 </style>

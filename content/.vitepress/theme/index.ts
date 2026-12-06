@@ -1,4 +1,6 @@
 import DefaultTheme from 'vitepress/theme';
+import { onMounted, watch, nextTick } from 'vue';
+import { useRoute } from 'vitepress';
 import type { Theme } from 'vitepress';
 import Layout from './Layout.vue';
 import AppShowcase from './components/AppShowcase.vue';
@@ -8,6 +10,7 @@ import ExampleFacts from './components/ExampleFacts.vue';
 import ExampleGallery from './components/ExampleGallery.vue';
 import ExampleKnowledgeViewer from './components/ExampleKnowledgeViewer.vue';
 import ExtensionCards from './components/ExtensionCards.vue';
+import mediumZoom from 'medium-zoom';
 import './custom.css';
 
 const theme: Theme = {
@@ -23,6 +26,20 @@ const theme: Theme = {
     app.component('ExampleKnowledgeViewer', ExampleKnowledgeViewer);
     app.component('ExtensionCards', ExtensionCards);
   },
+  setup() {
+    const route = useRoute();
+    const initZoom = () => {
+      mediumZoom('.vp-doc img:not(.no-zoom), .gm-screenshot', {
+        background: 'var(--vp-c-bg)'
+      });
+    };
+
+    onMounted(() => initZoom());
+    watch(
+      () => route.path,
+      () => nextTick(() => initZoom())
+    );
+  }
 };
 
 export default theme;

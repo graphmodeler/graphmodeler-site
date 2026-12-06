@@ -427,3 +427,15 @@ a.gm-card:hover {
 .dark .VPHero .image-src {
   filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.55));
 }
+
+.medium-zoom-overlay {
+  z-index: 999 !important;
+  background-color: var(--vp-c-bg) !important;
+  opacity: 0.95 !important;
+}
+
+.medium-zoom-image--opened {
+  z-index: 1000 !important;
+  border-radius: 8px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+}
