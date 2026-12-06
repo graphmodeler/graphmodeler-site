@@ -79,7 +79,7 @@ features:
     },
     {
       id: 'data',
-      label: 'Karta Dane',
+      label: 'Dane',
       caption: 'Wiersze definiujące graf oraz style przypisane do każdego elementu — wprowadzane ręcznie lub importowane za pomocą mapowań plików i zapytań SQL.',
       lightSrc: '/shots/home-data-light.png',
       darkSrc: '/shots/home-data-dark.png',
@@ -87,7 +87,7 @@ features:
     },
     {
       id: 'diagram',
-      label: 'Karta Diagram',
+      label: 'Diagram',
       caption: 'Wiersze narysowane w postaci grafu z konfigurowalnymi opcjami układu Graphviz, trasowania krawędzi oraz kierunku rysowania.',
       lightSrc: '/shots/diagram-light.png',
       darkSrc: '/shots/diagram-dark.png',
@@ -95,7 +95,7 @@ features:
     },
     {
       id: 'kg',
-      label: 'Karta Graf wiedzy',
+      label: 'Graf wiedzy',
       caption: 'Graf opublikowany jako przenośny plik JSON w otwartym formacie RV-KGF, ze statystykami liczby znaków, tokenów, wierszy, węzłów i krawędzi.',
       lightSrc: '/shots/knowledge-graph-home-light.png',
       darkSrc: '/shots/knowledge-graph-home-dark.png',

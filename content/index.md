@@ -70,7 +70,7 @@ features:
   :tabs="[
     {
       id: 'workspace',
-      label: 'Full Workspace',
+      label: 'Workspace',
       caption: 'The complete application window, showing the title bar, left pane, graph data, and diagram workspace.',
       lightSrc: '/shots/full-app-light.png',
       darkSrc: '/shots/full-app-dark.png',
@@ -78,7 +78,7 @@ features:
     },
     {
       id: 'data',
-      label: 'Data Tab',
+      label: 'Data',
       caption: 'Rows that define the graph and the styles applied to each item, entered manually or imported via file mappings or SQL.',
       lightSrc: '/shots/home-data-light.png',
       darkSrc: '/shots/home-data-dark.png',
@@ -86,7 +86,7 @@ features:
     },
     {
       id: 'diagram',
-      label: 'Diagram Tab',
+      label: 'Diagram',
       caption: 'Those rows drawn as a graph, laid out with configurable Graphviz layout, edge routing, and direction options.',
       lightSrc: '/shots/diagram-light.png',
       darkSrc: '/shots/diagram-dark.png',
@@ -94,7 +94,7 @@ features:
     },
     {
       id: 'kg',
-      label: 'Knowledge Graph Tab',
+      label: 'Knowledge Graph',
       caption: 'The graph published as portable RV-KGF JSON with live character, token, line, node, and edge counts.',
       lightSrc: '/shots/knowledge-graph-home-light.png',
       darkSrc: '/shots/knowledge-graph-home-dark.png',

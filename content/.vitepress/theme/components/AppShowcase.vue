@@ -68,8 +68,8 @@ const activeTab = computed(
         <span class="dot red"></span>
         <span class="dot yellow"></span>
         <span class="dot green"></span>
-        <span class="gm-window-title">{{ windowTitlePrefix }} - {{ activeTab.label }}</span>
-        <span class="gm-zoom-hint">{{ zoomHint }}</span>
+        <span class="gm-window-title">{{ activeTab.label }}</span>
+        <!--<span class="gm-zoom-hint">{{ zoomHint }}</span>-->
       </div>
       <img
         :key="`${activeTab.id}-${isDark}`"
