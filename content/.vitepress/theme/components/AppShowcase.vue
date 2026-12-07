@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed, watch, nextTick } from 'vue'
+import { ref, computed, watch, onMounted, nextTick } from 'vue'
 import { useData } from 'vitepress'
 import mediumZoom from 'medium-zoom'
 
@@ -28,12 +28,27 @@ const props = withDefaults(
 const { isDark } = useData()
 const activeId = ref(props.tabs[0]?.id ?? '')
 
-watch([activeId, isDark], () => {
+const attachZoom = () => {
   nextTick(() => {
     mediumZoom('.gm-screenshot', {
       background: 'var(--vp-c-bg)'
     })
   })
+}
+
+onMounted(() => {
+  attachZoom()
+
+  props.tabs.forEach((tab) => {
+    const lightImg = new Image()
+    lightImg.src = tab.lightSrc
+    const darkImg = new Image()
+    darkImg.src = tab.darkSrc
+  })
+})
+
+watch(isDark, () => {
+  attachZoom()
 })
 
 const activeTab = computed(
@@ -72,9 +87,13 @@ const activeTab = computed(
         <!--<span class="gm-zoom-hint">{{ zoomHint }}</span>-->
       </div>
       <img
-        :key="`${activeTab.id}-${isDark}`"
-        :src="isDark ? activeTab.darkSrc : activeTab.lightSrc"
-        :alt="activeTab.alt"
+        v-for="tab in tabs"
+        :key="`${tab.id}-${isDark}`"
+        v-show="activeId === tab.id"
+        :src="isDark ? tab.darkSrc : tab.lightSrc"
+        :alt="tab.alt"
+        loading="eager"
+        decoding="async"
         class="gm-screenshot"
       />
     </div>
