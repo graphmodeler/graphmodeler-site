@@ -33,7 +33,7 @@ Okno ma trzy części, a każda ma własne strony.
 | --- | --- |
 | **[Pasek tytułu](/pl/docs/title-bar/)** | Pasek u góry. Jego przełączniki włączają ciemny motyw i [tryb prosty](/pl/docs/simple-mode/), mniejsze okno dla osób, które tylko uruchamiają gotowy model. Jego przycisk **O programie** otwiera [stronę O programie](/pl/docs/about/): wersję, licencję i podziękowania. |
 | **[Lewy panel](/pl/docs/left-pane/)** | Na każdej karcie: przyciski projektu, wartości, o które prosi skrypt, cofanie i ponawianie, wybór widoku, Publikuj i komunikaty o tym, co znalazła aplikacja. [Zapisz kopię do udostępnienia](/pl/docs/sharing/) tworzy kopię projektu dla kogoś innego. |
-| **Karty** | W trzech nazwanych grupach, w kolejności takiej jak w aplikacji. Każda grupa ma nad swoimi kartami nazwę z kolorową kropką. **Ustawienia** i **SVG** są na końcu, za cienką linią, bez nazwy. |
+| **Karty** | W czterech szarych tabletkach, w kolejności takiej jak w aplikacji. Każda tabletka ma małą ikonę w kolorze swojej grupy, a otwarta karta jest obwiedziona. **Ustawienia** i **SVG** są w ostatniej tabletce. |
 
 ### Dane: wprowadzanie danych i zapisywanie grafu
 

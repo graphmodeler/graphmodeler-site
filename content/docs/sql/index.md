@@ -59,6 +59,12 @@ A CSV file is one table, and a statement runs against one file. To join tables, 
 
 A script can still use several CSV files, one on each line. The rows the lines produce are put together on the Data tab.
 
+### A file that is too big
+
+A spreadsheet, CSV or TSV file with more than about 5 million cells, the rows times the columns, is not read. Graph Modeler says so, in place of running out of memory, with a message
+such as **This workbook has about 6,000,000 cells, which is more than Graph Modeler can read at once. Try a smaller export, or save only the rows you need to a new file.** A CSV file is
+named by its rows and columns instead. Access and SQLite files have no such limit.
+
 ### Which file a line uses
 
 The first of these that applies:

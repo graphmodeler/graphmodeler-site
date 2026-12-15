@@ -35,21 +35,25 @@ project, and a double click on the divider puts it back to where it started.
 
 ### The list
 
-The list holds every mapping of the project in the order of the script, nodes and edges mixed, each with a pill that says **Node**, **Edge** or
+The list holds every mapping of the project in the order of the script, nodes and edges mixed, each with a pill that says **Node**, **Edge**, **Graph** or
 **Placeholder**. Keeping an edge mapping next to the two node mappings it needs makes a project easier to review.
 
-Each row has a handle and four buttons, the same as on the SQL tab:
+Click a row to open its mapping in the editor. The row that is shaded is the mapping the editor holds, and no row is shaded while the editor holds a new mapping.
+If the editor has changes that are not saved, the program asks **Discard your changes?** first, and **Cancel** leaves everything as it was.
+
+Each row has a handle and three buttons, the same as on the SQL tab:
 
 | Button | Action |
 | --- | --- |
 | The handle, six dots | Drag it to move the mapping to another place in the script. A line shows where it will go, and **Esc** puts it back. |
-| **Edit** | Loads the mapping into the editor. |
 | **Move up**, **Move down** | Move it in the script, past the mapping next to it. The SQL tab shows the same order, because it is the same script. |
 | **Delete** | Removes the mapping and its line of SQL. **Undo** brings it back. |
 
 - The buttons show on the row under the pointer and on the chosen row, and on the first row while none is chosen.
-- Double-click a name to rename it.
-- Under the list, a row named **SQL** opens a read-only area that shows the SQL of the mapping you are editing, or of the one you clicked, in color. It is closed the first time you use the tab, and the app remembers whether you left it open.
+- Double-click a name to rename it. If it is the mapping the editor holds, the editor follows the new name.
+- The arrow keys move a ring from row to row without opening anything. **Enter** opens the row the ring is on, and **Delete** removes it.
+- A small link mark after the name of a row means that it clusters together with the mapping above. It is red, with the reason when you rest the pointer on it, when it cannot. See [Cluster together with the mapping above](#cluster-together-with-the-mapping-above).
+- Under the list, a row named **The SQL you are editing** opens a read-only area that shows, in color, the SQL of what the editor holds. It is closed the first time you use the tab, and the app remembers whether you left it open. To read the SQL of another mapping, open it, or look at the [SQL](/docs/sql/) tab, which shows every line.
 
 The list does not show the commands or the lines you wrote by hand. They are on the SQL tab, which also decides which lines run, and which are
 switched off or left out by a filter.
@@ -57,6 +61,10 @@ switched off or left out by a filter.
 ### The editor
 
 On the right is the editor, where a mapping is made or changed.
+
+- **+** at the top of the tab starts a new mapping of the kind that is shown: an edge while the editor shows an edge, a placeholder while it shows a placeholder. A node is the start when no kind has been chosen.
+- **Start over**, before **Save**, puts a blank mapping of the same kind, file and sheet in place of the one shown. It asks **Discard your changes?** only when there are changes. A mapping that is saved is not touched.
+- Deleting the mapping that the editor shows starts the editor over, so the values of a mapping that is gone are not saved again by mistake. A draft with changes is kept, and **Save** adds it as a new mapping. **Undo** of the delete shows the mapping in the editor again.
 
 ## Choosing the file
 
@@ -85,6 +93,7 @@ Each new mapping starts with the file and sheet you used last, so making a secon
 ## Making a mapping
 
 Choose **Node** or **Edge** at the top of the tab, beside **+**. A node needs an **Item**, and an edge needs an **Item** and a **Related item**, the two ends of the connection.
+A small icon stands beside the name of each field.
 
 | Field | What it is |
 | --- | --- |
@@ -136,6 +145,23 @@ Once a number is entered, a **Line ending** box and a sample of the wrapped labe
 - The External label is wrapped in the same way. See [Split long labels](/docs/sql-extensions/split-labels/).
 - A label that ends with `\l` or `\r` keeps its last line aligned; put it in the **text after** box of the label.
 
+### A graph mapping
+
+**Graph**, between **Edge** and **Placeholder**, makes a line that sets something for the whole graph: its label, its style, or attributes such as `nodesep`. It writes one row
+with the Item `graph`, which is how a graph is told its options in the [Data](/docs/data/) tab and the [SQL](/docs/sql/) tab.
+
+<img class="shot shot-light" src="/shots/mappings-graph-light.png" alt="The Mappings tab with the Graph kind chosen: a Label and a Style name, and More options holding Attributes and Properties">
+<img class="shot shot-dark" src="/shots/mappings-graph-dark.png" alt="The Mappings tab with the Graph kind chosen, in the dark theme">
+
+- It reads no file, as a placeholder does, so there is no file, sample row, Item or column to choose. **Label** and **Style name** are typed text, and **Attributes** and **Properties** are under **More options**, with typed values.
+- A placeholder works in the label, as it does everywhere in the script: `Staff of {dept}` becomes `Staff of Engineering` when the script runs.
+- It needs something to say. A label, a style name, attributes or properties must be given, or **Save** says so.
+- Its attributes win over the format of its style, as a node's attributes do. Its properties are the defaults that the [Knowledge Graph](/docs/knowledge-graph/) merges into every node and edge.
+- It is added at the end of the script. Drag it to where you want it. Where it sits changes where inheritance begins, and whether the label is at the top or the bottom of the graph.
+- A graph mapping inside a cluster labels that cluster.
+- You can have several, each with its own name, and switch them on and off with the lines' tags and filters on the SQL tab. A new one is named **Graph options**.
+- Pressing **Node** or **Edge** on a graph mapping that has no file asks for one, as a new mapping does.
+
 ## More options
 
 The rest is in closed sections under **More options**, in three groups. Each group has a short heading, and a heading is left out when none of its sections is offered for the kind of mapping you are making.
@@ -145,11 +171,11 @@ The rest is in closed sections under **More options**, in three groups. Each gro
 
 | Group | Its sections |
 | --- | --- |
-| **Which rows** | **Only use some rows**, **Sort the rows** and **Group into clusters** |
+| **Which rows** | **Only use some rows**, **Sort the rows**, **Limit the rows** and **Group into clusters** |
 | **More text and facts** | **Other text columns**, **Attributes** and **Properties** |
 | **Ranks, chains and numbers** | **Put on one rank**, **Link each row to the one before** and **Make one for each number** |
 
-While More options is closed, a small number beside it says how many sections it holds, and each section that is in use has a pill in the bar, such as **Filter: 2**, so nothing hidden is a surprise.
+While More options is closed, a small number beside it says how many sections it holds, and each section that is in use has a pill in the bar, such as **Filter: 2**, so nothing hidden is a surprise. Press a pill to open its section.
 
 ### Only use some rows
 
@@ -174,12 +200,47 @@ A list of columns, each **Ascending** or **Descending**, written as an `ORDER BY
 - When the mapping has clusters, the rows are sorted inside each cluster.
 - The order is for the one statement, so the order between mappings is the order of the lines on the SQL tab.
 
+### Limit the rows
+
+Two boxes, **Rows to skip** and **Most rows to use**. They keep a graph small while you are making it, and with a placeholder they page through a file. The pill reads **Limit: 1** or **Limit: 2**, for how many of the boxes are filled.
+
+- Each box takes a whole number, or a [placeholder](#placeholders) such as `{rows}` as the whole value. The script fills the placeholder in before the statement runs, so a model can move through a file by changing one value in the **Parameters** of the [left pane](/docs/left-pane/). Anything else is a problem, shown under the boxes and beside **Save**.
+- The statement ends with `LIMIT` and `OFFSET`, after any sort. A skip alone writes `LIMIT -1 OFFSET`, and a skip of 0 writes nothing.
+- The rows are taken after the filter, the skip of rows with no Item, and the sort. Without a sort they come in the order of the file, so sort them to skip the same rows each time.
+- A node mapping counts distinct items, and an edge mapping counts edges. Two mappings of one sheet with the same limit do not take the same rows, so the end of an edge may lack a node of its own.
+- The limit counts the rows the SQL reads, and not the rows of the Data tab. With clusters on, the cluster lines come on top of the limit.
+- The [styles check](#the-styles-check) reads the style names of all the rows the filter keeps, and does not look at the limit.
+- It is not offered for a rank line or a range, which have no rows to limit.
+
 ### Group into clusters
 
 A card for each level of cluster, with **Cluster**, **Label** and **Style name** as the same rows of boxes as every other field, and a link to **Attributes and tooltip**.
 **Add an inner level** adds the next card, up to 25 levels, and an inner level has **Remove level**.
 
 The program writes the numbered columns, `CLUSTER1`, `CLUSTER2` and on. See [Group rows into clusters](/docs/sql-extensions/clusters/).
+
+#### Cluster together with the mapping above
+
+Clusters are made one mapping at a time, so nodes read by different mappings, such as the actors and the applications of one sheet, do not land in the same cluster. The box
+**Cluster together with the mapping above**, the first thing in this section, puts them together. A cluster with the same name in both mappings becomes one cluster, and the mapping higher up decides its label and style.
+
+<img class="shot shot-light" src="/shots/mappings-join-light.png" alt="The Group into clusters section of the mapping Managers, with the box Cluster together with the mapping above ticked, and a link mark beside Managers in the list">
+<img class="shot shot-dark" src="/shots/mappings-join-dark.png" alt="The same, in the dark theme">
+
+The people of a department and its managers are two mappings of one sheet, **People** and **Managers**, each with the department as its cluster. With the box ticked on **Managers**, the department is one box with both in it:
+
+<img class="shot shot-light" src="/shots/mappings-join-diagram-light.png" alt="The diagram: one cluster named Engineering holding Alex Chen, Sofia Rossi and Priya Nair">
+<img class="shot shot-dark" src="/shots/mappings-join-diagram-dark.png" alt="The same diagram, in the dark theme">
+
+- The two mappings must make the same kind of item, nodes with nodes or edges with edges, and read the same data file. The mapping must be right under the other one. Blank lines are not counted.
+- **Use each Item only once** works inside each mapping, and not across the two.
+- Several mappings in a row can each be ticked, and all of them cluster together with the first.
+- The script keeps each mapping's own line, and joins them only when it runs. Each keeps its own sort and limit, and nothing joined is stored, so it cannot go stale.
+- When it cannot be done, the box is grayed out and says why, for example **Not possible here, because the line above is not a mapping.** A mapping that is ticked and cannot be joined stays ticked, with the reason in red. It runs on its own, and the SQL tab says **ran on its own, because** and the reason.
+- The reasons are that the line above is not a mapping, that it did not run (it is switched off, or a filter leaves it out), that it makes a different kind of item, that it reads another data file, and that a graph, rank, chain or number range mapping cannot be joined.
+- A line that was joined says **ran together with line** and a number on the SQL tab.
+- Moving a mapping within a set that is linked keeps the set linked.
+- It is not offered for a graph, rank, chain or number range mapping.
 
 ::: warning Each cluster style needs a Begin and an End style
 A cluster is drawn with its **Begin** and **End** styles, so a level whose style name is `Region` needs styles named `Region Begin` and `Region End`.
@@ -262,6 +323,8 @@ one before and makes an edge for each year, so the years follow in order.
 
 The save is one step that **Undo** takes back.
 
+After a save, a red notice across the top of the tab says that **The SQL or its values have changed since the rows were made**, with a **Run SQL** button. It shows after the very first save in a project that has not been run, too, so a first mapping is not left waiting for a run that nobody told you about. It goes when the script is run, and when another project is opened. Ticking **Cluster together with the mapping above** counts as a change to the script, though the statement is the same.
+
 ### The name is the key
 
 A line beside the button says what will happen before you press it: **Will add a new mapping**, or **Will update** the one of that name, as for a style in the Designer.
@@ -318,7 +381,7 @@ See [Placeholders](/docs/placeholders/) for how they work.
 
 What you are editing is kept when you go to another tab and come back.
 
-If you press **Edit** on another mapping while the editor holds changes that were not saved, the program asks **Discard your changes?** and does nothing until you answer.
+If you click another mapping in the list while the editor holds changes that were not saved, the program asks **Discard your changes?** and does nothing until you answer.
 
 ## Changing the SQL by hand
 

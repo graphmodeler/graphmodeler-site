@@ -31,7 +31,7 @@ The theme is not saved in a project, so a project you send to someone else does 
 The switch puts the window in [Simple mode](/docs/simple-mode/): a smaller window for someone who is given a finished model, chooses
 a data file, types a value or two and presses Run. Press the switch again to bring everything back.
 
-Simple mode has the three **Output** tabs, **Diagram**, **Knowledge Graph** and **DOT**, and none of the controls that change the project.
+Simple mode has three tabs, **Diagram**, **Knowledge Graph** and **DOT**, and none of the controls that change the project.
 The switch always does what it says, so the quickest way to see what it does is to press it, as with dark mode.
 
 - **The window starts in Full mode**, every time the program starts. Simple mode is not remembered between launches, and pressing the switch never changes the project file.

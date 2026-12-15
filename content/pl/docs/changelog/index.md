@@ -7,6 +7,30 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+<!-- DZIEŃ WYDANIA: odkomentuj ten wpis i ustaw jego wersję i datę.
+
+## Wersja 1.9.0 (XX grudnia 2026 r.)
+
+**Nowe**
+
+- **Grupuj w jednym klastrze z mapowaniem powyżej.** Pole w **Grupuj w klastry** umieszcza węzły dwóch mapowań, które czytają ten sam plik, w tych samych klastrach, dla osób, które wolą nie pisać SQL. Ikona łącza przy wierszu na liście to pokazuje, na czerwono, gdy się nie da. Zob. [Mapowania](/pl/docs/mappings/#grupuj-w-jednym-klastrze-z-mapowaniem-powyzej).
+- **Mapowanie grafu.** Czwarty rodzaj, obok Węzła, Krawędzi i Symbolu zastępczego, ustawia etykietę, styl albo atrybuty całego grafu, bez pliku danych. Zob. [Mapowania](/pl/docs/mappings/#mapowanie-grafu).
+- **Ogranicz wiersze.** Mapowanie może pominąć część wierszy i użyć najwyżej tylu, każde jako liczba lub symbol zastępczy, aby graf był mały podczas tworzenia albo aby przeglądać plik porcjami. Zob. [Mapowania](/pl/docs/mappings/#ogranicz-wiersze).
+- **Odstępy.** Grupa **Odstępy** na karcie Ustawienia ustawia odstęp między kolumnami i wierszami, między pierścieniami, między węzłami, między krawędziami a węzłami, długość krawędzi i odstęp wokół rysunku, jako długości w jednostce projektu. Zob. [Ustawienia](/pl/docs/settings/#odstepy).
+- **Przycisk Odstępy na karcie Diagram** i **Ctrl+Shift+G** otwierają małe okno, w którym te długości można zmieniać krok po kroku, gdy obraz jest widoczny. Zob. [Karta Diagram](/pl/docs/diagram/#odstepy).
+- **Przycisk Zatrzymaj dla wolnego rysowania.** Po sekundzie pasek pod diagramem podaje silnik układu i sekundy, a **Zatrzymaj** kończy rysowanie. Rysowanie kończy też nowsza zmiana. Zob. [Karta Diagram](/pl/docs/diagram/#rysowanie).
+
+**Zmienione**
+
+- **Karty są w szarych tabletkach,** po jednej dla każdej grupy, z małą ikoną w kolorze grupy i kółkiem wokół otwartej karty. Nazw grup już nie ma. Zob. [Pierwsze kroki](/pl/docs/getting-started/).
+- **Karta Mapowania jest łatwiejsza do śledzenia.** Kliknięcie wiersza otwiera go w edytorze, a ołówka już nie ma. **+** zaczyna pokazany rodzaj, **Zacznij od nowa** czyści edytor, usunięcie pokazanego mapowania go opróżnia, a obok każdego pola stoi mała ikona. Etykietka otwiera swoją sekcję. Po pierwszym zapisaniu powiadomienie mówi, że wiersze są nieaktualne. Zob. [Mapowania](/pl/docs/mappings/#lista).
+- **Dopasowanie nigdy nie schodzi poniżej 5%,** więc bardzo szeroki lub wysoki diagram jest pokazany mały i można go przewijać, a nie wygląda tak, jakby nic nie narysowano.
+- **Plik z więcej niż około 5 milionami komórek jest odrzucany** z komunikatem, który mówi, co zrobić, a wcześniej zawodził lub brakowało mu pamięci. Dotyczy to arkuszy, plików CSV i TSV. Zob. [SQL](/pl/docs/sql/#plik-ktory-jest-za-duzy).
+- **Projektant stylów trzyma Zapisz w stylach w zasięgu wzroku** u dołu kolumny, a jego pole Ciąg formatu zaczyna się mniejsze.
+- **Grupy przycisków i wybory zwijane do jednego przycisku** mają ten sam szary kolor co karty, tak samo jak przyciski surowego widoku i drzewa w grafie wiedzy.
+
+-->
+
 ## Wersja 1.8.0 (4 grudnia 2026 r.)
 
 **Nowe**

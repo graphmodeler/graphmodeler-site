@@ -49,7 +49,7 @@ Część tych różnic jest celowa: gdy narzędzie Excel robiło coś tylko dlat
 
 | | Narzędzie Excel | Graph Modeler |
 | --- | --- | --- |
-| **Projekt** | Skoroszyt z arkuszami do ukrywania lub pokazywania i wstążką | Plik w formacie JSON. Karty są stałe, w trzech nazwanych grupach (Dane, Wygląd i Wyniki), po których są Ustawienia i SVG, a nad każdą kartą jest jeden rząd pasków narzędzi. |
+| **Projekt** | Skoroszyt z arkuszami do ukrywania lub pokazywania i wstążką | Plik w formacie JSON. Karty są stałe, w czterech tabletkach (Dane, Mapowania i SQL; Projektant stylów i Style; Diagram, Graf wiedzy i DOT; Ustawienia i SVG), a nad każdą kartą jest jeden rząd pasków narzędzi. |
 | **Zapytania** | Silnik baz danych programów Excel i Access | SQLite. Większość zapytań się nie zmienia, a kilka funkcji jest innych; strona [karty SQL](/pl/docs/sql/) wymienia, co zostało odtworzone. |
 | **Publikowanie** | Przełączniki | Szablon nazwy pliku z datą i godziną albo licznikiem. Zapisane pliki są wymieniane w lewym panelu i nic nie jest otwierane za Ciebie. |
 | **Jednostki** | Pole Millimetres w projektancie węzłów | Ustawienie projektu, cale lub milimetry. Plik mówi, której jednostki używa, a [długości w Projektancie stylów i ustawienia pakowania](/pl/docs/units-and-packing/) się do niej stosują. |
@@ -62,6 +62,7 @@ Część tych różnic jest celowa: gdy narzędzie Excel robiło coś tylko dlat
 - Dane pochodzą z plików, które wskazujesz: skoroszytów Excel i LibreOffice, plików CSV, baz danych Access i baz danych SQLite.
 - Skoroszyt, który przechowuje projekt, tu nie istnieje, a bazy MySQL i Postgres nie są jeszcze obsługiwane.
 - Zapytanie zwraca najwyżej 100 000 wierszy, a takie, które nigdy się nie kończy, jest zatrzymywane z komunikatem.
+- Arkusz kalkulacyjny, plik CSV lub TSV z więcej niż około 5 milionami komórek jest odrzucany z komunikatem, który mówi, co zrobić. Zob. [Plik, który jest za duży](/pl/docs/sql/#plik-ktory-jest-za-duzy).
 
 ### Czego nie ma
 

@@ -33,7 +33,7 @@ The window has three parts, and each has its own pages.
 | --- | --- |
 | **[The title bar](/docs/title-bar/)** | The strip across the top. Its switches turn on the dark theme and [Simple mode](/docs/simple-mode/), a smaller window for people who only run a finished model. Its **About** button opens [the About page](/docs/about/): the version, the license and the credits. |
 | **[The left pane](/docs/left-pane/)** | On every tab: the project buttons, the values a script asks for, undo and redo, the choice of view, Publish, and the messages about what the app found. [Save a copy for sharing](/docs/sharing/) makes a copy of a project for someone else. |
-| **The tabs** | In three named groups, in the order they are in the app. Each group has its name, with a colored dot, above its tabs. **Settings** and **SVG** come last, after a thin line, with no name. |
+| **The tabs** | In four gray pills, in the order they are in the app. Each pill has a small icon in the color of its group, and the open tab is circled. **Settings** and **SVG** are in the last pill. |
 
 ### Data: bringing data in and writing the graph
 

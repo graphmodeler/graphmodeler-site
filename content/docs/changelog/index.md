@@ -7,6 +7,30 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
+<!-- RELEASE DAY: uncomment this entry, and set its version and date.
+
+## Version 1.9.0 (December XX, 2026)
+
+**New**
+
+- **Cluster together with the mapping above.** A box in **Group into clusters** puts the nodes of two mappings that read the same file into the same clusters, for people who would rather not write SQL. A link mark on the row in the list shows it, in red when it cannot. See [Mappings](/docs/mappings/#cluster-together-with-the-mapping-above).
+- **A Graph mapping.** A fourth kind, beside Node, Edge and Placeholder, sets the label, the style or the attributes of the whole graph, without a data file. See [Mappings](/docs/mappings/#a-graph-mapping).
+- **Limit the rows.** A mapping can skip some rows and use at most so many, each as a number or a placeholder, to keep a graph small while you make it or to page through a file. See [Mappings](/docs/mappings/#limit-the-rows).
+- **Spacing.** A **Spacing** group in Settings sets the space between columns and rows, between rings, between nodes, between edges and nodes, the edge length and the space around the drawing, as lengths in the unit of the project. See [Settings](/docs/settings/#spacing).
+- **A Spacing button on the Diagram tab,** and **Ctrl+Shift+G**, open a small window to step those lengths up and down while the picture is in view. See [the Diagram tab](/docs/diagram/#spacing).
+- **A Stop button for a slow drawing.** After a second, the strip under the diagram names the layout engine and the seconds, and **Stop** ends the drawing. A newer change also ends the one that runs. See [the Diagram tab](/docs/diagram/#drawing).
+
+**Changed**
+
+- **The tabs are in gray pills,** one for each group, with a small icon in the color of the group and a circle around the open tab. The group names are gone. See [Getting started](/docs/getting-started/).
+- **The Mappings tab is simpler to follow.** A click on a row opens it in the editor, and the pencil is gone. **+** starts the kind that is shown, **Start over** clears the editor, deleting the mapping that is shown empties it, and a small icon stands beside each field. A pill opens its section. After the first save, a notice says that the rows are out of date. See [Mappings](/docs/mappings/#the-list).
+- **A fit never goes below 5%,** so a very wide or tall diagram is shown small and can be scrolled, and does not look as if nothing was drawn.
+- **A file of more than about 5 million cells is refused** with a message that says what to do, where it used to fail or run out of memory. This is for spreadsheets, CSV and TSV files. See [SQL](/docs/sql/#a-file-that-is-too-big).
+- **The Designer keeps Save to styles in view** at the foot of the column, and its Format string box starts smaller.
+- **The groups of buttons and the choices that fold into one button** are the same gray as the tabs, and so are the raw and tree buttons of the Knowledge Graph.
+
+-->
+
 ## Version 1.8.0 (December 4, 2026)
 
 **New**

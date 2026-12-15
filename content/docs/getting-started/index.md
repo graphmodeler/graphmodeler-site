@@ -15,15 +15,16 @@ You need Graph Modeler, and a Graphviz to see the picture: the copy [included wi
 
 Open the app. It starts with a new project: a few empty rows on the **Data** tab, and the styles every project has.
 
-The tabs are in three groups, each with its name above it:
+The tabs are in four gray pills, each with a small icon in the color of its group, and the open tab is circled:
 
-| Group | Tabs |
+| Pill | Tabs |
 | --- | --- |
-| **Data** | Data, Mappings and SQL |
-| **Look** | Designer and Styles |
-| **Output** | Diagram, Knowledge Graph and DOT |
+| Green | Data, Mappings and SQL |
+| Purple | Designer and Styles |
+| Red | Diagram, Knowledge Graph and DOT |
+| Gray | Settings and SVG |
 
-**Settings** and **SVG** come after them, set apart by a thin line, and the **About** button is in the title bar.
+The **About** button is in the title bar.
 
 The [left pane](/docs/left-pane/) has the project's name and the buttons for **New**, **Open**, **Save** and **Save as**, then **Undo** and **Redo**, then
 **Publish**. A project is saved as a `.json` file.

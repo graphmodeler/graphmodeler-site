@@ -35,21 +35,25 @@ w projekcie, a dwukrotne kliknięcie linii przywraca ją do położenia początk
 
 ### Lista
 
-Lista zawiera wszystkie mapowania projektu w kolejności skryptu, węzły i krawędzie razem, każde z etykietką **Węzeł**, **Krawędź** lub
+Lista zawiera wszystkie mapowania projektu w kolejności skryptu, węzły i krawędzie razem, każde z etykietką **Węzeł**, **Krawędź**, **Graf** lub
 **Symbol zastępczy**. Umieszczenie mapowania krawędzi obok dwóch potrzebnych mu mapowań węzłów ułatwia przeglądanie projektu.
 
-Każdy wiersz ma uchwyt i cztery przyciski, takie same jak na karcie SQL:
+Kliknij wiersz, aby otworzyć jego mapowanie w edytorze. Zacieniony wiersz to mapowanie, które trzyma edytor, a gdy edytor trzyma nowe mapowanie, żaden wiersz nie jest zacieniony.
+Jeśli edytor ma niezapisane zmiany, program najpierw pyta **Odrzucić swoje zmiany?**, a **Anuluj** zostawia wszystko tak, jak było.
+
+Każdy wiersz ma uchwyt i trzy przyciski, takie same jak na karcie SQL:
 
 | Przycisk | Działanie |
 | --- | --- |
 | Uchwyt z sześcioma kropkami | Przeciągnij go, aby przenieść mapowanie w inne miejsce skryptu. Linia pokazuje, gdzie trafi, a **Esc** je cofa. |
-| **Edytuj** | Wczytuje mapowanie do edytora. |
 | **W górę**, **W dół** | Przesuwają je w skrypcie, za sąsiednie mapowanie. Karta SQL pokazuje tę samą kolejność, bo to ten sam skrypt. |
 | **Usuń** | Usuwa mapowanie i jego wiersz SQL. **Cofnij** je przywraca. |
 
 - Przyciski są widoczne w wierszu pod wskaźnikiem i w wybranym wierszu, a gdy nic nie jest wybrane, w pierwszym wierszu.
-- Kliknij dwukrotnie nazwę, aby ją zmienić.
-- Pod listą wiersz o nazwie **SQL** otwiera obszar tylko do odczytu, który pokazuje w kolorze SQL edytowanego mapowania albo tego, które kliknięto. Przy pierwszym użyciu karty jest zamknięty, a program pamięta, czy zostawiono go otwartym.
+- Kliknij dwukrotnie nazwę, aby ją zmienić. Jeśli to mapowanie, które trzyma edytor, edytor przejmuje nową nazwę.
+- Klawisze strzałek przesuwają obwódkę z wiersza na wiersz, niczego nie otwierając. **Enter** otwiera wiersz, na którym jest obwódka, a **Delete** go usuwa.
+- Mała ikona łącza za nazwą wiersza oznacza, że mapowanie tworzy klastry razem z mapowaniem powyżej. Jest czerwona, a po zatrzymaniu na niej wskaźnika pokazuje powód, gdy się nie da. Zob. [Grupuj w jednym klastrze z mapowaniem powyżej](#grupuj-w-jednym-klastrze-z-mapowaniem-powyzej).
+- Pod listą wiersz o nazwie **SQL, który edytujesz** otwiera obszar tylko do odczytu, który pokazuje w kolorze SQL tego, co trzyma edytor. Przy pierwszym użyciu karty jest zamknięty, a program pamięta, czy zostawiono go otwartym. Aby przeczytać SQL innego mapowania, otwórz je albo zajrzyj na kartę [SQL](/pl/docs/sql/), która pokazuje każdy wiersz.
 
 Lista nie pokazuje poleceń ani wierszy napisanych ręcznie. Są one na karcie SQL, która decyduje też, które wiersze są uruchamiane, a które
 są wyłączone lub pominięte przez filtr.
@@ -57,6 +61,10 @@ są wyłączone lub pominięte przez filtr.
 ### Edytor
 
 Po prawej jest edytor, w którym tworzy się lub zmienia mapowanie.
+
+- **+** u góry karty zaczyna nowe mapowanie rodzaju, który jest pokazany: krawędź, gdy edytor pokazuje krawędź, symbol zastępczy, gdy pokazuje symbol zastępczy. Węzeł jest początkiem, gdy nie wybrano żadnego rodzaju.
+- **Zacznij od nowa**, przed **Zapisz**, wstawia puste mapowanie tego samego rodzaju, pliku i arkusza w miejsce pokazanego. Pyta **Odrzucić swoje zmiany?** tylko wtedy, gdy są zmiany. Zapisane mapowanie nie jest ruszane.
+- Usunięcie mapowania, które pokazuje edytor, zaczyna edytor od nowa, więc wartości mapowania, którego już nie ma, nie zostaną przez pomyłkę zapisane ponownie. Szkic ze zmianami zostaje, a **Zapisz** dodaje go jako nowe mapowanie. **Cofnij** usunięcia pokazuje mapowanie w edytorze z powrotem.
 
 ## Wybór pliku
 
@@ -85,6 +93,7 @@ Każde nowe mapowanie zaczyna od pliku i arkusza użytych ostatnio, więc drugie
 ## Tworzenie mapowania
 
 Wybierz u góry karty, obok **+**, **Węzeł** lub **Krawędź**. Węzeł potrzebuje **Pozycji**, a krawędź **Pozycji** i **Pozycji powiązanej**, czyli dwóch końców połączenia.
+Mała ikona stoi obok nazwy każdego pola.
 
 | Pole | Co to jest |
 | --- | --- |
@@ -136,6 +145,23 @@ Po wpisaniu liczby pojawiają się pole **Koniec linii** oraz przykład zawinię
 - Etykieta zewnętrzna jest zawijana tak samo. Zob. [Dzielenie długich etykiet](/pl/docs/sql-extensions/split-labels/).
 - Etykieta, która kończy się na `\l` lub `\r`, zachowuje wyrównanie ostatniego wiersza; wpisz ten znak w polu **Tekst po** etykiety.
 
+### Mapowanie grafu
+
+**Graf**, między **Krawędź** a **Symbol zastępczy**, tworzy wiersz, który coś ustawia dla całego grafu: jego etykietę, styl albo atrybuty, takie jak `nodesep`. Zapisuje jeden wiersz
+z Pozycją `graph`, w ten sposób grafowi podaje się opcje na kartach [Dane](/pl/docs/data/) i [SQL](/pl/docs/sql/).
+
+<img class="shot shot-light" src="/shots/mappings-graph-light.png" alt="Karta Mapowania z wybranym rodzajem Graf: Etykieta i Nazwa stylu oraz Więcej opcji z Atrybutami i Właściwościami">
+<img class="shot shot-dark" src="/shots/mappings-graph-dark.png" alt="Karta Mapowania z wybranym rodzajem Graf, w ciemnym motywie">
+
+- Nie czyta pliku, tak jak symbol zastępczy, więc nie wybiera się pliku, przykładowego wiersza, Pozycji ani kolumn. **Etykieta** i **Nazwa stylu** to wpisany tekst, a **Atrybuty** i **Właściwości** są pod **Więcej opcji**, z wpisanymi wartościami.
+- Symbol zastępczy działa w etykiecie, jak w całym skrypcie: `Staff of {dept}` staje się `Staff of Engineering` podczas uruchamiania skryptu.
+- Musi mieć coś do powiedzenia. Trzeba podać etykietę, nazwę stylu, atrybuty lub właściwości, w przeciwnym razie **Zapisz** o tym mówi.
+- Jego atrybuty wygrywają z formatem jego stylu, tak jak atrybuty węzła. Jego właściwości to wartości domyślne, które [graf wiedzy](/pl/docs/knowledge-graph/) dołącza do każdego węzła i każdej krawędzi.
+- Jest dodawane na końcu skryptu. Przeciągnij je tam, gdzie chcesz. Miejsce zmienia to, gdzie zaczyna się dziedziczenie, i czy etykieta jest u góry, czy na dole grafu.
+- Mapowanie grafu wewnątrz klastra opisuje ten klaster.
+- Możesz mieć kilka, każde z własną nazwą, i włączać je oraz wyłączać znacznikami i filtrami wierszy na karcie SQL. Nowe nazywa się **Opcje grafu**.
+- Naciśnięcie **Węzeł** lub **Krawędź** na mapowaniu grafu, które nie ma pliku, prosi o plik, jak nowe mapowanie.
+
 ## Więcej opcji
 
 Reszta znajduje się w zwiniętych sekcjach pod **Więcej opcji**, w trzech grupach. Każda grupa ma krótki nagłówek, a nagłówek znika, gdy żadna z jego sekcji nie jest dostępna dla rodzaju tworzonego mapowania.
@@ -145,11 +171,11 @@ Reszta znajduje się w zwiniętych sekcjach pod **Więcej opcji**, w trzech grup
 
 | Grupa | Jej sekcje |
 | --- | --- |
-| **Które wiersze** | **Użyj tylko niektórych wierszy**, **Sortuj wiersze** i **Grupuj w klastry** |
+| **Które wiersze** | **Użyj tylko niektórych wierszy**, **Sortuj wiersze**, **Ogranicz wiersze** i **Grupuj w klastry** |
 | **Więcej tekstów i danych** | **Inne kolumny tekstowe**, **Atrybuty** i **Właściwości** |
 | **Poziomy, łańcuchy i liczby** | **Umieść na jednym poziomie**, **Połącz każdy wiersz z poprzednim** i **Utwórz po jednym dla każdej liczby** |
 
-Gdy Więcej opcji jest zwinięte, mała liczba obok pokazuje, ile ma sekcji, a każda używana sekcja ma etykietkę na pasku, na przykład **Filtr: 2**, więc nic ukrytego nie jest zaskoczeniem.
+Gdy Więcej opcji jest zwinięte, mała liczba obok pokazuje, ile ma sekcji, a każda używana sekcja ma etykietkę na pasku, na przykład **Filtr: 2**, więc nic ukrytego nie jest zaskoczeniem. Naciśnij etykietkę, aby otworzyć jej sekcję.
 
 ### Użyj tylko niektórych wierszy
 
@@ -174,12 +200,47 @@ Lista kolumn, każda **Rosnąco** lub **Malejąco**, zapisana jako `ORDER BY`. K
 - Gdy mapowanie ma klastry, wiersze są sortowane wewnątrz każdego klastra.
 - Kolejność dotyczy jednej instrukcji, więc kolejność między mapowaniami to kolejność wierszy na karcie SQL.
 
+### Ogranicz wiersze
+
+Dwa pola, **Wiersze do pominięcia** i **Maksymalna liczba wierszy**. Utrzymują graf małym, gdy go tworzysz, a z symbolem zastępczym przeglądają plik porcjami. Etykietka brzmi **Limit: 1** lub **Limit: 2**, zależnie od tego, ile pól jest wypełnionych.
+
+- Każde pole przyjmuje liczbę całkowitą albo [symbol zastępczy](#symbole-zastepcze), na przykład `{rows}`, jako całą wartość. Skrypt wypełnia symbol zastępczy przed uruchomieniem instrukcji, więc model może przechodzić przez plik, zmieniając jedną wartość w **Parametrach** w [lewym panelu](/pl/docs/left-pane/). Cokolwiek innego jest problemem, pokazanym pod polami i obok **Zapisz**.
+- Instrukcja kończy się `LIMIT` i `OFFSET`, po ewentualnym sortowaniu. Samo pominięcie zapisuje `LIMIT -1 OFFSET`, a pominięcie 0 nie zapisuje nic.
+- Wiersze są brane po filtrze, pominięciu wierszy bez Pozycji i sortowaniu. Bez sortowania przychodzą w kolejności z pliku, więc posortuj je, aby za każdym razem pomijać te same wiersze.
+- Mapowanie węzłów liczy różne pozycje, a mapowanie krawędzi liczy krawędzie. Dwa mapowania jednego arkusza z tym samym limitem nie biorą tych samych wierszy, więc koniec krawędzi może nie mieć własnego węzła.
+- Limit liczy wiersze, które czyta SQL, a nie wiersze karty Dane. Gdy klastry są włączone, wiersze klastrów dochodzą do limitu.
+- [Sprawdzenie stylów](#sprawdzenie-stylow) czyta nazwy stylów ze wszystkich wierszy, które zachowuje filtr, i nie patrzy na limit.
+- Nie jest dostępny dla wiersza poziomu ani zakresu, które nie mają wierszy do ograniczenia.
+
 ### Grupuj w klastry
 
 Karta dla każdego poziomu klastra, z polami **Klaster**, **Etykieta** i **Nazwa stylu** w postaci takich samych rzędów pól jak każde inne pole, oraz łączem **Atrybuty i podpowiedź**.
 **Dodaj poziom wewnętrzny** dodaje kolejną kartę, maksymalnie do 25 poziomów, a poziom wewnętrzny ma przycisk **Usuń poziom**.
 
 Program zapisuje numerowane kolumny `CLUSTER1`, `CLUSTER2` i kolejne. Zob. [Grupowanie w klastry](/pl/docs/sql-extensions/clusters/).
+
+#### Grupuj w jednym klastrze z mapowaniem powyżej
+
+Klastry powstają po jednym mapowaniu naraz, więc węzły czytane przez różne mapowania, takie jak aktorzy i aplikacje z jednego arkusza, nie trafiają do tego samego klastra. Pole
+**Grupuj w jednym klastrze z mapowaniem powyżej**, pierwsza rzecz w tej sekcji, łączy je. Klaster o tej samej nazwie w obu mapowaniach staje się jednym klastrem, a jego etykietę i styl ustala mapowanie położone wyżej.
+
+<img class="shot shot-light" src="/shots/mappings-join-light.png" alt="Sekcja Grupuj w klastry mapowania Managers z zaznaczonym polem Grupuj w jednym klastrze z mapowaniem powyżej oraz ikoną łącza obok Managers na liście">
+<img class="shot shot-dark" src="/shots/mappings-join-dark.png" alt="To samo w ciemnym motywie">
+
+Osoby z działu i jego kierownicy to dwa mapowania jednego arkusza, **People** i **Managers**, każde z działem jako klastrem. Gdy pole jest zaznaczone przy **Managers**, dział jest jednym pudełkiem z oboma:
+
+<img class="shot shot-light" src="/shots/mappings-join-diagram-light.png" alt="Diagram: jeden klaster Engineering z Alex Chen, Sofia Rossi i Priya Nair">
+<img class="shot shot-dark" src="/shots/mappings-join-diagram-dark.png" alt="Ten sam diagram w ciemnym motywie">
+
+- Oba mapowania muszą tworzyć ten sam rodzaj elementów, węzły z węzłami albo krawędzie z krawędziami, i czytać ten sam plik danych. Mapowanie musi być tuż pod drugim. Puste wiersze nie są liczone.
+- **Użyj każdej pozycji tylko raz** działa wewnątrz każdego mapowania, a nie między dwoma.
+- Kilka mapowań z rzędu może mieć to pole zaznaczone i wszystkie grupują się razem z pierwszym.
+- Skrypt zachowuje wiersz każdego mapowania i łączy je dopiero podczas uruchamiania. Każde zachowuje własne sortowanie i limit, a nic połączonego nie jest zapisywane, więc nie może się zestarzeć.
+- Gdy się nie da, pole jest wyszarzone i podaje powód, na przykład **Nie jest to tutaj możliwe, ponieważ wiersz powyżej nie jest mapowaniem.** Mapowanie z zaznaczonym polem, które nie może się połączyć, zostaje zaznaczone, z powodem na czerwono. Działa osobno, a karta SQL mówi **uruchomiono osobno, ponieważ** i podaje powód.
+- Powody to: wiersz powyżej nie jest mapowaniem, mapowanie powyżej nie zostało uruchomione (jest wyłączone albo filtr je pomija), tworzy inny rodzaj elementu, odczytuje inny plik danych, a mapowania grafu, poziomu, łańcucha lub zakresu liczb nie można połączyć.
+- Wiersz, który został połączony, na karcie SQL ma **uruchomiono razem z wierszem** i numer.
+- Przesunięcie mapowania w obrębie połączonego zestawu zachowuje zestaw połączony.
+- Nie jest dostępne dla mapowania grafu, poziomu, łańcucha ani zakresu liczb.
 
 ::: warning Każdy styl klastra potrzebuje stylu Begin i End
 Klaster jest rysowany ze stylami **Begin** i **End**, więc poziom, którego nazwa stylu to `Region`, potrzebuje stylów `Region Begin` i `Region End`.
@@ -263,6 +324,8 @@ z przyciskiem **Uruchom SQL**, który od razu uruchamia skrypt, oraz przyciskiem
 
 Zapisanie to jeden krok, który **Cofnij** wycofuje.
 
+Po zapisaniu czerwone powiadomienie u góry karty mówi, że **SQL lub jego wartości zmieniły się od utworzenia wierszy**, z przyciskiem **Uruchom SQL**. Pokazuje się też po samym pierwszym zapisaniu w projekcie, który nie był uruchamiany, więc pierwsze mapowanie nie czeka na uruchomienie, o którym nikt nie powiedział. Znika po uruchomieniu skryptu i po otwarciu innego projektu. Zaznaczenie **Grupuj w jednym klastrze z mapowaniem powyżej** liczy się jako zmiana skryptu, chociaż instrukcja jest ta sama.
+
 ### Nazwa jest kluczem
 
 Wiersz obok przycisku mówi, co się stanie, zanim go naciśniesz: **Zostanie dodane nowe mapowanie** albo mapowanie o tej nazwie **zostanie zaktualizowane**, tak jak w przypadku stylu w Projektancie stylów.
@@ -319,7 +382,7 @@ Zob. [Symbole zastępcze](/pl/docs/placeholders/), aby dowiedzieć się, jak dzi
 
 To, co edytujesz, jest zachowywane, gdy przejdziesz na inną kartę i wrócisz.
 
-Jeśli naciśniesz **Edytuj** przy innym mapowaniu, gdy edytor zawiera niezapisane zmiany, program zapyta **Odrzucić swoje zmiany?** i nic nie zrobi, dopóki nie odpowiesz.
+Jeśli klikniesz inne mapowanie na liście, gdy edytor zawiera niezapisane zmiany, program zapyta **Odrzucić swoje zmiany?** i nic nie zrobi, dopóki nie odpowiesz.
 
 ## Ręczna zmiana SQL
 

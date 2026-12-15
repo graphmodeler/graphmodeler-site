@@ -20,7 +20,7 @@ w trybie prostym (zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/)).
 
 | Część | Co zawiera |
 | --- | --- |
-| **Trzy karty z grupy Wyniki** | [Diagram](/pl/docs/diagram/), [Graf wiedzy](/pl/docs/knowledge-graph/) i [DOT](/pl/docs/dot/), pod nazwą **Wyniki**. Kart, na których powstaje model, takich jak Dane, Style i SQL, tu nie ma. |
+| **Trzy karty** | [Diagram](/pl/docs/diagram/), [Graf wiedzy](/pl/docs/knowledge-graph/) i [DOT](/pl/docs/dot/), w osobnej tabletce. Kart, na których powstaje model, takich jak Dane, Style i SQL, tu nie ma. |
 | **Lewy panel** | **Nowy** i **Otwórz**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
 | **Przycisk O programie** | Na [pasku tytułu](/pl/docs/title-bar/), tak jak w trybie pełnym, więc tutaj także można wpisać klucz licencyjny. |
 

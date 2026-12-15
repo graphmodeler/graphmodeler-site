@@ -46,6 +46,29 @@ Ta grupa nosi nazwę używanego układu, na przykład „Opcje układu dot”, i
 | **neato**, **fdp**, **sfdp** | Jak rozsuwane są nakładające się węzły, liczba wymiarów, a dla niektórych z nich tryb, model i wygładzanie. |
 | Każdy układ poza **patchwork** | **Odstęp między oddzielnymi częściami**, **Tryb pakowania** i **Opcje pakowania w siatce**, które mówią, jak dopasowywane są do siebie części grafu, które nie są połączone. Zob. [Jednostki i pakowanie](/pl/docs/units-and-packing/#pakowanie). |
 
+## Odstępy
+
+Ile miejsca jest między węzłami i wokół rysunku, podane jako długość w jednostce projektu. Puste pole zostawia długość Graphviz, a obrazek obok każdego pola pokazuje, jaki odstęp ono ustawia.
+Długość jest pokazywana tylko dla układów, które jej używają.
+
+<img class="shot shot-light" src="/shots/settings-spacing-light.png" alt="Grupa Odstępy na karcie Ustawienia: odstęp między kolumnami, odstęp między wierszami i odstęp wokół rysunku, każdy z obrazkiem odstępu">
+<img class="shot shot-dark" src="/shots/settings-spacing-dark.png" alt="Grupa Odstępy na karcie Ustawienia w ciemnym motywie">
+
+| Ustawienie | Układy | Co robi |
+| --- | --- | --- |
+| **Odstęp między kolumnami** | **dot** | Odstęp z boku na bok między węzłami. |
+| **Odstęp między wierszami** | **dot** | Odstęp od góry do dołu między węzłami. |
+| **Odstęp między pierścieniami** | **twopi** | Odstęp od jednego pierścienia węzłów do następnego. |
+| **Najmniejszy odstęp między węzłami** | **circo**, **fdp**, **sfdp**, **neato** | Najmniejszy odstęp między węzłami. W układach sprężynowych działa tylko wtedy, gdy ustawienie nakładania rozsuwa nakładające się węzły. |
+| **Najmniejszy odstęp między krawędziami a węzłami** | **neato**, **sfdp** | Najmniejszy odstęp między krawędzią a węzłami, które mija. Działa tylko wtedy, gdy krawędzie są prowadzone wokół węzłów. |
+| **Długość krawędzi (w przybliżeniu)** | **fdp** | Mniej więcej, jak długie są krawędzie. Wynik jest tylko w przybliżeniu taki i nie może być mniejszy, niż pozwalają węzły. |
+| **Odstęp wokół rysunku** | Każdy układ | Miejsce zostawione wokół rysunku z każdej strony. |
+
+Pole jest wyszarzone, z powodem obok, gdy najpierw trzeba zmienić inne ustawienie, na przykład **Nakładanie** dla najmniejszego odstępu między węzłami albo prowadzenie krawędzi wokół węzłów dla odstępu między krawędziami a węzłami.
+
+Kolumny i wiersze są nazwane według tego, gdzie są na ekranie, więc zachowują znaczenie, gdy zmienia się kierunek poziomów.
+Te same długości można zmieniać krok po kroku na karcie [Diagram](/pl/docs/diagram/#odstepy), gdy obraz jest widoczny.
+
 ## Jednostki
 
 | Ustawienie | Co robi |

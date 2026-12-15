@@ -16,15 +16,16 @@ Potrzebujesz programu Graph Modeler, a żeby zobaczyć obraz, także Graphviz: k
 
 Otwórz aplikację. Zaczyna od nowego projektu: kilku pustych wierszy na karcie **Dane** i stylów, które ma każdy projekt.
 
-Karty są w trzech grupach, a nad każdą jest jej nazwa:
+Karty są w czterech szarych tabletkach, a każda ma małą ikonę w kolorze swojej grupy. Otwarta karta jest obwiedziona:
 
-| Grupa | Karty |
+| Tabletka | Karty |
 | --- | --- |
-| **Dane** | Dane, Mapowania i SQL |
-| **Wygląd** | Projektant stylów i Style |
-| **Wyniki** | Diagram, Graf wiedzy i DOT |
+| Zielona | Dane, Mapowania i SQL |
+| Fioletowa | Projektant stylów i Style |
+| Czerwona | Diagram, Graf wiedzy i DOT |
+| Szara | Ustawienia i SVG |
 
-Po nich, oddzielone cienką linią, są **Ustawienia** i **SVG**, a przycisk **O programie** jest na pasku tytułu.
+Przycisk **O programie** jest na pasku tytułu.
 
 [Lewy panel](/pl/docs/left-pane/) zawiera nazwę projektu i przyciski **Nowy**, **Otwórz**, **Zapisz** i **Zapisz jako**, potem **Cofnij** i **Ponów**, a potem
 **Publikuj**. Projekt jest zapisywany jako plik `.json`.

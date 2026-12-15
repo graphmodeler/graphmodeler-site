@@ -21,7 +21,7 @@ also holds the **Description** and the **Properties** of a style, which do not c
    it shows what is being written.
 3. Give the style a **Style name**. A **Description** and **Properties** say what the style means, for the Knowledge Graph; see
    [Description and properties](#description-and-properties).
-4. Press **Save to styles**. The style is added to the Styles tab, or updated if one of that name is there.
+4. Press **Save to styles**. The style is added to the Styles tab, or updated if one of that name is there. The row with the button stays at the foot of the column, so it is in view wherever you have scrolled.
 
 To change a style you already have, click its **Format** cell on the Styles tab and press the pencil that appears in the cell. The
 Designer opens with that style loaded, and **Start over** clears everything.

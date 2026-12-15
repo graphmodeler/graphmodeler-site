@@ -31,6 +31,7 @@ Hover over a button to read what it does. The ones you use most are first, and t
 | **Direction** | Which way the ranks run: top to bottom, left to right, bottom to top or right to left. Only the **dot** engine uses this. |
 | **Edge routing** | How edges run: curves (`spline`), straight lines, polylines, arcs, right angles (`ortho`), or none. |
 | **Output order** | **Nodes first** draws the edges over the nodes, and **Edges first** draws them under. |
+| **Spacing** | Opens a small window that makes the space between the nodes larger or smaller while you watch the picture. See [Spacing](#spacing). |
 
 For edge routing, direction and output order, pressing the button that is on again goes back to Graphviz's own choice. The same choices
 are in **Settings**, with the picture of the one in use beside each.
@@ -52,6 +53,8 @@ The box shows the magnification in percent.
 
 While a fit is on, the box shows the magnification it comes to, and the minus and plus buttons start from it.
 
+A fit never goes below 5%. A very wide or tall graph is shown at 5% and you scroll it, so the picture never shrinks to nothing and looks as if nothing was drawn.
+
 ### Layout engines
 
 <img class="shot shot-light" src="/shots/diagram-light.png" alt="The Diagram tab's buttons, with the layout engines among them" style="max-width: 240px;">
@@ -71,6 +74,24 @@ While a fit is on, the box shows the magnification it comes to, and the minus an
 
 Choose **Edges first** when edges cross behind a node in a large graph. The other two orders Graphviz has, breadth first and depth first, are
 seldom wanted and are in Settings.
+
+### Spacing
+
+The **Spacing** button, after the output order, opens a small window under the row of buttons. It holds the lengths of the **Spacing** group of
+[Settings](/docs/settings/#spacing) that the layout engine in use takes. For **dot** they are the space between columns, the space between rows and the space around
+the drawing. Each length has a minus button, a box, its unit (in or mm) and a plus button.
+
+<img class="shot shot-light" src="/shots/diagram-spacing-light.png" alt="The Diagram tab with the Spacing window open, showing the space between columns, the space between rows and the space around the drawing">
+<img class="shot shot-dark" src="/shots/diagram-spacing-dark.png" alt="The Diagram tab with the Spacing window open, in the dark theme">
+
+- Press minus or plus to step a length. A step is 0.1 in, or 2 mm, and half of that for the space around the drawing and the space between edges and nodes. A length is never below 0.
+- The Up and Down keys in a box do the same. You can also type a length. A blank box leaves the length to Graphviz, and the first step starts from the length Graphviz uses.
+- The picture is drawn again at each change, and it stays in view, so you see the result as you step. Several steps in a row end in one drawing.
+- **Use Graphviz defaults** clears every length in the window as one change, and **Undo** takes it back at once.
+- If you choose another layout engine while the window is open, its rows change. A length that does nothing as things are set is grayed out and says why, as it does in Settings.
+
+**Ctrl+Shift+G** opens and closes the window wherever the diagram is in view, beside the data too. It also closes with its X, with the button, with **Esc**
+inside it, and when the diagram goes out of view.
 
 ### In a narrow window
 
@@ -92,6 +113,10 @@ edited in another program.
 The picture lies on a gray canvas as Graphviz drew it, with nothing added around it.
 
 A strip along the bottom of the tab says which Graphviz drew it, unless that is turned off in [Settings](/docs/settings/#on-this-computer).
+
+When a drawing takes longer than a second, the strip also says which layout engine is drawing and for how many seconds, and it has a **Stop** button. A layout of
+thousands of nodes can run for minutes with some engines. **Stop** ends the drawing, the strip says **Drawing stopped**, and the earlier picture stays, dimmed, until
+the next change draws a new one.
 
 ### Graphviz messages
 

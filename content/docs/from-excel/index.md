@@ -49,7 +49,7 @@ Some of this is on purpose: where the Excel tool did something only because it l
 
 | | The Excel tool | Graph Modeler |
 | --- | --- | --- |
-| **A project** | A workbook, with worksheets to hide or show and a ribbon | A file, in JSON. The tabs are fixed, in three named groups (Data, Look and Output) and then Settings and SVG, and one toolbar row sits over each. |
+| **A project** | A workbook, with worksheets to hide or show and a ribbon | A file, in JSON. The tabs are fixed, in four pills (Data, Mappings and SQL; Designer and Styles; Diagram, Knowledge Graph and DOT; Settings and SVG), and one toolbar row sits over each. |
 | **Queries** | The database engine of Excel and Access | SQLite. Most queries are unchanged and a few functions are different; the [SQL tab](/docs/sql/) page lists what is reproduced. |
 | **Publishing** | Switches | A template for the file name, with a date and time or a counter. The files it writes are listed in the left pane, and nothing is opened for you. |
 | **Units** | The Millimetres box of the node designer | A setting of the project, inches or millimeters. The file says which it uses, and the [lengths in the Designer and the packing settings](/docs/units-and-packing/) follow it. |
@@ -62,6 +62,7 @@ Some of this is on purpose: where the Excel tool did something only because it l
 - Data comes from files that you name: Excel and LibreOffice workbooks, CSV files, Access databases and SQLite databases.
 - The workbook that holds a project does not exist here, and MySQL and Postgres are not supported yet.
 - A query returns at most 100,000 rows, and one that never ends is stopped with a message.
+- A spreadsheet, CSV or TSV file of more than about 5 million cells is refused with a message that says what to do. See [A file that is too big](/docs/sql/#a-file-that-is-too-big).
 
 ### What is gone
 

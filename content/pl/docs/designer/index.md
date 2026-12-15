@@ -21,7 +21,7 @@ przechowuje też **Opis** i **Właściwości** stylu, które nie zmieniają rysu
    nim pokazuje, co jest zapisywane.
 3. Nadaj stylowi **Nazwę stylu**. **Opis** i **Właściwości** mówią, co styl oznacza, na potrzeby grafu wiedzy; zob.
    [Opis i właściwości](#opis-i-własciwosci).
-4. Naciśnij **Zapisz w stylach**. Styl zostanie dodany na karcie Style albo zaktualizowany, jeśli styl o tej nazwie już tam jest.
+4. Naciśnij **Zapisz w stylach**. Styl zostanie dodany na karcie Style albo zaktualizowany, jeśli styl o tej nazwie już tam jest. Wiersz z tym przyciskiem zostaje u dołu kolumny, więc jest widoczny, dokądkolwiek przewiniesz.
 
 Aby zmienić istniejący styl, kliknij jego komórkę **Format** na karcie Style i naciśnij ołówek, który pojawi się w komórce.
 Projektant stylów otworzy się z wczytanym stylem, a **Zacznij od nowa** czyści wszystko.

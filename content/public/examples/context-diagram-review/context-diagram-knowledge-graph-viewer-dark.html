@@ -9,7 +9,7 @@
     color-scheme: light; --rv-font-ui: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', sans-serif; --rv-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; --rv-fs-body: 13px; --rv-fs-caption: 12px; --rv-fs-code: 12.5px; --rv-fw-regular: 400; --rv-fw-strong: 600;
     --rv-bg: #ffffff; --rv-surface: #ffffff; --rv-text: #000000; --rv-text-2: #4b5a63;
     --rv-border: #d1d5db; --rv-control-border: #79838f; --rv-control-bg: #f3f4f6; --rv-control-hover: #e5e7eb;
-    --rv-icon: #374151; --rv-accent: #1d4ed8; --rv-accent-bg: #dbeafe; --rv-banner: #f3f4f6; --rv-shadow: rgb(0 0 0 / 15%);
+    --rv-icon: #374151; --rv-accent: #1d4ed8; --rv-accent-bg: #dbeafe; --rv-banner: #f3f4f6; --rv-banner-text: #1f2937; --rv-pill: color-mix(in srgb, var(--rv-banner-text) 8%, var(--rv-banner)); --rv-shadow: rgb(0 0 0 / 15%);
     --rv-error-text: #991b1b; --rv-error-bg: #fee2e2;
     --rv-syn-attribute: #a1260d; --rv-syn-string: #0a7c2f; --rv-syn-number: #1a56db; --rv-syn-keyword: #9b1bb3; --rv-syn-punctuation: #555555;
     --v-match: #fff6b0; --v-current: #ffcf40;
@@ -18,7 +18,7 @@ html.dark {
     color-scheme: dark;
     --rv-bg: #1b1f24; --rv-surface: #22272e; --rv-text: #e6e8eb; --rv-text-2: #a6afba;
     --rv-border: #3a414b; --rv-control-border: #7f8996; --rv-control-bg: #2b313a; --rv-control-hover: #373e48;
-    --rv-icon: #cbd5e1; --rv-accent: #6ea8fe; --rv-accent-bg: #1e3a5f; --rv-banner: #2b313a; --rv-shadow: rgb(0 0 0 / 50%);
+    --rv-icon: #cbd5e1; --rv-accent: #6ea8fe; --rv-accent-bg: #1e3a5f; --rv-banner: #2b313a; --rv-banner-text: #e6e8eb; --rv-shadow: rgb(0 0 0 / 50%);
     --rv-error-text: #f0625f; --rv-error-bg: #3a1f22;
     --rv-syn-attribute: #f0846f; --rv-syn-string: #5fd18a; --rv-syn-number: #6ea8fe; --rv-syn-keyword: #d79bef; --rv-syn-punctuation: #9aa3af;
     --v-match: #4a4320; --v-current: #7a6212;
@@ -73,8 +73,9 @@ svg { fill: currentColor; }
 }
 .ib:hover { background: var(--rv-control-hover); }
 .ib.on { border-color: var(--rv-accent); background: var(--rv-accent-bg); color: var(--rv-accent); }
-/* One of several choices: the buttons share one track, and the chosen one is drawn over its edge, as in the app. */
-.seg { display: flex; box-sizing: border-box; height: 1.75rem; border: 1px solid var(--rv-control-border); border-radius: 5px; background: var(--rv-surface); }
+/* One of several choices: the buttons share one gray pill, and the chosen one is drawn over its edge, as in the app. The border has no color so that the buttons do not move. */
+.seg { display: flex; box-sizing: border-box; height: 1.75rem; border: 1px solid transparent; border-radius: 5px; background: var(--rv-pill); }
+.seg .ib:hover:not(.on) { background: color-mix(in srgb, var(--rv-banner-text) 10%, transparent); }
 .seg .ib { margin: -1px 0; }
 .seg .ib:first-child { margin-left: -1px; }
 .seg .ib:last-child { margin-right: -1px; }

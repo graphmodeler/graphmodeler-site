@@ -59,6 +59,12 @@ Plik CSV to jedna tabela, a instrukcja działa na jednym pliku. Aby łączyć ta
 
 Skrypt może jednak używać kilku plików CSV, po jednym w każdym wierszu. Wiersze, które tworzą, są łączone na karcie Dane.
 
+### Plik, który jest za duży
+
+Arkusz kalkulacyjny, plik CSV lub TSV z więcej niż około 5 milionami komórek, czyli wierszami razy kolumny, nie jest wczytywany. Graph Modeler mówi o tym zamiast zabraknąć mu pamięci, komunikatem
+w rodzaju **Ten skoroszyt ma około 6 000 000 komórek, czyli więcej, niż Graph Modeler może wczytać naraz. Spróbuj mniejszego eksportu albo zapisz tylko potrzebne wiersze w nowym pliku.** Plik CSV jest opisany
+liczbą wierszy i kolumn. Pliki Access i SQLite nie mają takiego limitu.
+
 ### Jak wybierany jest plik dla wiersza
 
 Pierwsza z tych możliwości, która ma zastosowanie:

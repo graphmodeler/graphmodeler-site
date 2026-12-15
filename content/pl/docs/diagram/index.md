@@ -31,6 +31,7 @@ Najedź wskaźnikiem na przycisk, aby przeczytać, co robi. Najczęściej używa
 | **Kierunek** | W którą stronę biegną poziomy: z góry na dół, od lewej do prawej, z dołu do góry lub od prawej do lewej. Używa go tylko silnik **dot**. |
 | **Sposób prowadzenia krawędzi** | Jak biegną krawędzie: krzywe (`spline`), linie proste, łamane, łuki, kąty proste (`ortho`) albo brak krawędzi. |
 | **Kolejność rysowania** | **Najpierw węzły** rysuje krawędzie nad węzłami, a **Najpierw krawędzie** rysuje je pod węzłami. |
+| **Odstępy** | Otwiera małe okno, w którym powiększasz lub zmniejszasz odstępy między węzłami, patrząc na obraz. Zob. [Odstępy](#odstepy). |
 
 W przypadku prowadzenia krawędzi, kierunku i kolejności rysowania ponowne naciśnięcie włączonego przycisku przywraca wybór samego Graphviz. Te same opcje
 są na karcie **Ustawienia**, z obrazkiem używanej opcji obok każdej z nich.
@@ -52,6 +53,8 @@ Pole pokazuje powiększenie w procentach.
 
 Gdy dopasowanie jest włączone, pole pokazuje wynikające z niego powiększenie, a przyciski minus i plus zaczynają od tej wartości.
 
+Dopasowanie nigdy nie schodzi poniżej 5%. Bardzo szeroki lub wysoki graf jest pokazany w 5% i przewijasz go, więc obraz nie kurczy się do niczego i nie wygląda tak, jakby nic nie narysowano.
+
 ### Silniki układu
 
 <img class="shot shot-light" src="/shots/diagram-light.png" alt="Przyciski karty Diagram, wśród nich silniki układu" style="max-width: 240px;">
@@ -71,6 +74,23 @@ Gdy dopasowanie jest włączone, pole pokazuje wynikające z niego powiększenie
 
 Wybierz **Najpierw krawędzie**, gdy w dużym grafie krawędzie przecinają się za węzłem. Pozostałe dwie kolejności Graphviz, wszerz i w głąb,
 rzadko są potrzebne i znajdują się na karcie Ustawienia.
+
+### Odstępy
+
+Przycisk **Odstępy**, za kolejnością rysowania, otwiera małe okno pod rzędem przycisków. Zawiera te długości z grupy **Odstępy** na karcie
+[Ustawienia](/pl/docs/settings/#odstepy), których używa silnik układu. Dla silnika **dot** są to odstęp między kolumnami, odstęp między wierszami i odstęp wokół rysunku.
+Każda długość ma przycisk minus, pole, swoją jednostkę (cale albo mm) i przycisk plus.
+
+<img class="shot shot-light" src="/shots/diagram-spacing-light.png" alt="Karta Diagram z otwartym oknem Odstępy: odstęp między kolumnami, odstęp między wierszami i odstęp wokół rysunku">
+<img class="shot shot-dark" src="/shots/diagram-spacing-dark.png" alt="Karta Diagram z otwartym oknem Odstępy, w ciemnym motywie">
+
+- Naciśnij minus lub plus, aby zmienić długość o krok. Krok to 0,1 cala albo 2 mm, a o połowę mniej dla odstępu wokół rysunku i odstępu między krawędziami a węzłami. Długość nigdy nie jest mniejsza niż 0.
+- Klawisze strzałki w górę i w dół w polu działają tak samo. Możesz też wpisać długość. Puste pole zostawia długość Graphviz, a pierwszy krok zaczyna od długości, której używa Graphviz.
+- Obraz jest rysowany ponownie po każdej zmianie i zostaje na widoku, więc widzisz wynik podczas zmian. Kilka kroków z rzędu kończy się jednym rysowaniem.
+- **Użyj domyślnych wartości Graphviz** czyści wszystkie długości w oknie jako jedną zmianę, a **Cofnij** przywraca je od razu.
+- Jeśli podczas otwartego okna wybierzesz inny silnik układu, zmienią się jego wiersze. Długość, która w obecnych ustawieniach nic nie robi, jest wyszarzona i podaje powód, tak jak na karcie Ustawienia.
+
+**Ctrl+Shift+G** otwiera i zamyka okno wszędzie tam, gdzie widać diagram, także obok danych. Zamyka je też jego X, przycisk, **Esc** w jego wnętrzu oraz to, że diagram znika z widoku.
 
 ### W wąskim oknie
 
@@ -92,6 +112,8 @@ pliku obrazu w innym programie.
 Obraz leży na szarym tle tak, jak narysował go Graphviz, bez niczego dodanego wokół.
 
 Pasek u dołu karty podaje, który Graphviz narysował obraz, chyba że wyłączono to na karcie [Ustawienia](/pl/docs/settings/#na-tym-komputerze).
+
+Gdy rysowanie trwa dłużej niż sekundę, pasek podaje też, który silnik układu rysuje i od ilu sekund, oraz ma przycisk **Zatrzymaj**. Układ tysięcy węzłów może trwać minuty w niektórych silnikach. **Zatrzymaj** kończy rysowanie, pasek podaje **Rysowanie zatrzymane**, a poprzedni obraz zostaje, przyciemniony, aż następna zmiana narysuje nowy.
 
 ### Komunikaty Graphviz
 

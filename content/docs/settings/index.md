@@ -46,6 +46,29 @@ This group is named after the layout in use, such as "Options for the dot layout
 | **neato**, **fdp**, **sfdp** | How overlapping nodes are moved apart, the dimensions, and for some of them the mode, the model and the smoothing. |
 | Every layout except **patchwork** | The **space between separate parts**, the **pack mode** and the **array packing options**, which say how the parts of a graph that are not joined are fitted together. See [Units and packing](/docs/units-and-packing/#packing). |
 
+## Spacing
+
+How much room there is between nodes and around the drawing, as a length in the unit of the project. A box left blank leaves the length to Graphviz, and a picture beside each box shows which gap it sets.
+A length is shown only for the layouts that use it.
+
+<img class="shot shot-light" src="/shots/settings-spacing-light.png" alt="The Spacing group of the Settings tab, with the space between columns, the space between rows and the space around the drawing, each with a picture of the gap">
+<img class="shot shot-dark" src="/shots/settings-spacing-dark.png" alt="The Spacing group of the Settings tab in the dark theme">
+
+| Setting | Layouts | What it does |
+| --- | --- | --- |
+| **Space between columns** | **dot** | The space from side to side between nodes. |
+| **Space between rows** | **dot** | The space from top to bottom between nodes. |
+| **Space between rings** | **twopi** | The space from one ring of nodes to the next. |
+| **Least space between nodes** | **circo**, **fdp**, **sfdp**, **neato** | The least space between nodes. In the spring layouts it has an effect only when the overlap setting moves overlapping nodes apart. |
+| **Least space between edges and nodes** | **neato**, **sfdp** | The least space between an edge and the nodes it passes. It has an effect only when the edges are routed around nodes. |
+| **Edge length (roughly)** | **fdp** | About how long the edges are. The result is only roughly this, and it cannot be less than the nodes allow. |
+| **Space around the drawing** | Every layout | The room left around the drawing, on every side. |
+
+A box is grayed out, with the reason beside it, when another setting must change first, such as **Overlap** for the least space between nodes, or an edge routing that goes around nodes for the space between edges and nodes.
+
+The columns and rows are named for where they are on the screen, so they keep their meaning when the direction of the ranks changes.
+The same lengths can be stepped on the [Diagram](/docs/diagram/#spacing) tab while the picture is in view.
+
 ## Units
 
 | Setting | What it does |

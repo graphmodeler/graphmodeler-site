@@ -20,7 +20,7 @@ What a row means depends on which cells you fill in, and the mark at the start o
 | **Item** and **Related Item** | An edge from the item to the related item | An orange arrow |
 | An item that ends in `{`, such as `cluster_Warehouse {` | The start of a cluster | A teal box with two dots |
 | An item that is `}` | The end of the innermost open cluster | A teal box with two dots |
-| An item that is `node`, `edge` or `graph` | Default attributes for everything after it, in the same scope | A gray diamond |
+| An item that is `node`, `edge` or `graph` | Default attributes for everything after it, in the same scope. A [Graph mapping](/docs/mappings/#a-graph-mapping) writes a `graph` row for you | A gray diamond |
 | An item that is `>` | Raw DOT, written into the output exactly as you typed it in **Label** | A purple triangle |
 
 ::: tip Hollow marks

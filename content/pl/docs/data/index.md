@@ -20,7 +20,7 @@ Znaczenie wiersza zależy od tego, które komórki wypełnisz, a znacznik na poc
 | **Pozycja** i **Pozycja powiązana** | Krawędź od pozycji do pozycji powiązanej | Pomarańczowa strzałka |
 | Pozycja zakończona znakiem `{`, na przykład `cluster_Warehouse {` | Początek klastra | Turkusowa ramka z dwiema kropkami |
 | Pozycja równa `}` | Koniec najbardziej wewnętrznego otwartego klastra | Turkusowa ramka z dwiema kropkami |
-| Pozycja równa `node`, `edge` lub `graph` | Domyślne atrybuty dla wszystkiego, co jest po niej, w tym samym zakresie | Szary romb |
+| Pozycja równa `node`, `edge` lub `graph` | Domyślne atrybuty dla wszystkiego, co jest po niej, w tym samym zakresie. [Mapowanie grafu](/pl/docs/mappings/#mapowanie-grafu) zapisuje wiersz `graph` za Ciebie | Szary romb |
 | Pozycja równa `>` | Surowy kod DOT, zapisywany w wyniku dokładnie tak, jak wpisano go w polu **Etykieta** | Fioletowy trójkąt |
 
 ::: tip Puste znaczniki

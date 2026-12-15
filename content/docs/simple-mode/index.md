@@ -20,7 +20,7 @@ Simple mode (see [Save a copy for sharing](/docs/sharing/)).
 
 | Part | What it holds |
 | --- | --- |
-| **The three Output tabs** | [Diagram](/docs/diagram/), [Knowledge Graph](/docs/knowledge-graph/) and [DOT](/docs/dot/), under the name **Output**. The tabs that make a model, such as Data, Styles and SQL, are not there. |
+| **Three tabs** | [Diagram](/docs/diagram/), [Knowledge Graph](/docs/knowledge-graph/) and [DOT](/docs/dot/), in a pill of their own. The tabs that make a model, such as Data, Styles and SQL, are not there. |
 | **A left pane** | **New** and **Open**, the name of the project (which cannot be changed here), the **Data file** or **Data folder**, the **Parameters**, the **Run** button, and the **Publish** section, which works as it does in Full mode: see [the left pane](/docs/left-pane/#publish). |
 | **The About button** | In the [title bar](/docs/title-bar/), as in Full mode, so a license key can be entered here too. |
 
