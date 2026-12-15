@@ -7,9 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!-- RELEASE DAY: uncomment this entry, and set its version and date.
-
-## Version 1.9.0 (December XX, 2026)
+## Version 1.9.0 (December 15, 2026)
 
 **New**
 
@@ -28,8 +26,6 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 - **A file of more than about 5 million cells is refused** with a message that says what to do, where it used to fail or run out of memory. This is for spreadsheets, CSV and TSV files. See [SQL](/docs/sql/#a-file-that-is-too-big).
 - **The Designer keeps Save to styles in view** at the foot of the column, and its Format string box starts smaller.
 - **The groups of buttons and the choices that fold into one button** are the same gray as the tabs, and so are the raw and tree buttons of the Knowledge Graph.
-
--->
 
 ## Version 1.8.0 (December 4, 2026)
 

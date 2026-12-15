@@ -7,9 +7,7 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
-<!-- DZIEŃ WYDANIA: odkomentuj ten wpis i ustaw jego wersję i datę.
-
-## Wersja 1.9.0 (XX grudnia 2026 r.)
+## Wersja 1.9.0 (15 grudnia 2026 r.)
 
 **Nowe**
 
@@ -28,8 +26,6 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 - **Plik z więcej niż około 5 milionami komórek jest odrzucany** z komunikatem, który mówi, co zrobić, a wcześniej zawodził lub brakowało mu pamięci. Dotyczy to arkuszy, plików CSV i TSV. Zob. [SQL](/pl/docs/sql/#plik-ktory-jest-za-duzy).
 - **Projektant stylów trzyma Zapisz w stylach w zasięgu wzroku** u dołu kolumny, a jego pole Ciąg formatu zaczyna się mniejsze.
 - **Grupy przycisków i wybory zwijane do jednego przycisku** mają ten sam szary kolor co karty, tak samo jak przyciski surowego widoku i drzewa w grafie wiedzy.
-
--->
 
 ## Wersja 1.8.0 (4 grudnia 2026 r.)
 
