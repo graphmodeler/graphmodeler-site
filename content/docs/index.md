@@ -52,7 +52,7 @@ The window has three parts, and each has its own pages.
 - [Knowledge Graph](/docs/knowledge-graph/): the JSON file for programs and AI tools, and its viewer.
 - [DOT](/docs/dot/): the text Graphviz is given.
 
-### Settings and SVG
+### Configuration: how the project is set up
 
 - [Settings](/docs/settings/): the choices that apply to the whole project.
 - [SVG](/docs/svg/): post-processing, and why it is a security matter.

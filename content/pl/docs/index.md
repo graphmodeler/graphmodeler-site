@@ -52,7 +52,7 @@ Okno ma trzy części, a każda ma własne strony.
 - [Graf wiedzy](/pl/docs/knowledge-graph/): plik JSON dla programów i narzędzi AI oraz jego przeglądarka.
 - [DOT](/pl/docs/dot/): tekst przekazywany do Graphviz.
 
-### Ustawienia i SVG
+### Konfiguracja: jak projekt jest ustawiony
 
 - [Ustawienia](/pl/docs/settings/): wybory, które dotyczą całego projektu.
 - [SVG](/pl/docs/svg/): przetwarzanie końcowe i dlaczego jest kwestią bezpieczeństwa.

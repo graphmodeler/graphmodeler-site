@@ -372,8 +372,8 @@ export default defineConfig({
                 {
                   text: 'The tabs',
                   collapsed: false,
-                  // The three named groups of the tab bar, as headings that stay open: every page is seen without a click, and a page is found
-                  // by the name of its tab, which is how a reader knows it. Settings and SVG follow with no heading, as the app shows them.
+                  // The four groups of the tab bar (the pills of the app), as headings that stay open: every page is seen without a click, and a page is found
+                  // by the name of its tab, which is how a reader knows it. The app names no group; these names are the site's.
                   items: [
                     {
                       text: 'Data',
@@ -398,8 +398,13 @@ export default defineConfig({
                         { text: 'DOT', link: '/docs/dot/' },
                       ],
                     },
-                    { text: 'Settings', link: '/docs/settings/' },
-                    { text: 'SVG', link: '/docs/svg/' },
+                    {
+                      text: 'Configuration',
+                      items: [
+                        { text: 'Settings', link: '/docs/settings/' },
+                        { text: 'SVG', link: '/docs/svg/' },
+                      ],
+                    },
                   ],
                 },
               ],
@@ -516,8 +521,13 @@ export default defineConfig({
                         { text: 'DOT', link: '/pl/docs/dot/' },
                       ],
                     },
-                    { text: 'Ustawienia', link: '/pl/docs/settings/' },
-                    { text: 'SVG', link: '/pl/docs/svg/' },
+                    {
+                      text: 'Konfiguracja',
+                      items: [
+                        { text: 'Ustawienia', link: '/pl/docs/settings/' },
+                        { text: 'SVG', link: '/pl/docs/svg/' },
+                      ],
+                    },
                   ],
                 },
               ],
