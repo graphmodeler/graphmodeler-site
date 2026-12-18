@@ -59,17 +59,32 @@ The window has three parts, and each has its own pages.
 
 ## Topics
 
+### Guides: how to do one thing
+
 - [Graph from a CSV file](/docs/from-csv/): draw a graph from a file of connections without writing code, and publish it.
 - [Graph from an Excel sheet](/docs/from-spreadsheet/): turn a sheet of people and their managers, or any rows that point at each other, into a graph.
 - [Graph from a SQLite database](/docs/from-sqlite/): join the tables of a database, or run any SQL query, and draw the result as a graph.
 - [Knowledge Graph from a spreadsheet](/docs/from-spreadsheet-to-knowledge-graph/): turn the rows of a workbook into a JSON Knowledge Graph with styles and properties.
 - [Several views from one dataset](/docs/views-from-one-dataset/): an overview, a detail diagram and a diagram for each part, from the same rows, published with one click.
-- [Coming from the Excel tool](/docs/from-excel/): for people who know Relationship Visualizer, also called Excel to Graphviz.
-- [Publishing](/docs/publishing/): how a file name is built from the prefix, the template, the counter and the style, and what Publish will not write over.
+
+### Scripting: going further with SQL
+
 - [Placeholders](/docs/placeholders/): the words in braces, such as `{label}` and `{rsc}`, that are replaced in labels and in SQL, and how to make your own.
 - [SQL extensions](/docs/sql-extensions/): the special columns a `SELECT` can return, for clusters, long labels split into lines, counters, chains of edges, trees, loops and joined values.
+
+### Output and appearance
+
+- [Publishing](/docs/publishing/): how a file name is built from the prefix, the template, the counter and the style, and what Publish will not write over.
 - [Units and packing](/docs/units-and-packing/): inches or millimeters for the lengths you type, and how the separate parts of a graph are packed together.
 - [Fonts](/docs/fonts/): how the app finds the fonts on your computer, what to do after installing one, and what happens to it in a shared picture.
+- [The included Graphviz](/docs/builtin-graphviz/): the copy of Graphviz that comes with the program, so pictures can be drawn with nothing else installed, and what it does not do.
+
+### Using the app
+
 - [Find and replace](/docs/find-and-replace/): one search bar for the Data, Styles, SQL, DOT and Knowledge Graph tabs, and Replace in the tabs where you type.
 - [Languages](/docs/languages/): choosing the language of the program, and using a language file of your own.
+
+### Background
+
+- [Coming from the Excel tool](/docs/from-excel/): for people who know Relationship Visualizer, also called Excel to Graphviz.
 - [What's new](/docs/changelog/): what each version changed.
