@@ -413,6 +413,7 @@ export default defineConfig({
               text: 'Topics',
               items: [
                 { text: 'Graph from a CSV file', link: '/docs/from-csv/' },
+                { text: 'Graph from an Excel sheet', link: '/docs/from-spreadsheet/' },
                 { text: 'Coming from the Excel tool', link: '/docs/from-excel/' },
                 { text: 'Publishing', link: '/docs/publishing/' },
                 { text: 'Placeholders', link: '/docs/placeholders/' },
@@ -537,6 +538,7 @@ export default defineConfig({
               text: 'Tematy',
               items: [
                 { text: 'Graf z pliku CSV', link: '/pl/docs/from-csv/' },
+                { text: 'Graf z arkusza Excel', link: '/pl/docs/from-spreadsheet/' },
                 { text: 'Przejście z narzędzia Excel', link: '/pl/docs/from-excel/' },
                 { text: 'Publikowanie', link: '/pl/docs/publishing/' },
                 { text: 'Symbole zastępcze', link: '/pl/docs/placeholders/' },
