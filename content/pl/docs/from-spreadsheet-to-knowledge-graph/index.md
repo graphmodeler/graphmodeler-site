@@ -46,13 +46,16 @@ Arkusz `Dependencies` ma jeden wiersz dla każdego połączenia:
 
 ## Tworzenie wierszy
 
-1. Otwórz program Graph Modeler i przejdź na kartę **Mapowania**. Naciśnij **+**, wybierz skoroszyt i arkusz `Applications`, a następnie wybierz **tylko tego mapowania**.
+1. Otwórz program Graph Modeler i naciśnij **Zapisz jako** w lewym panelu. Zapisz projekt w folderze, w którym leży skoroszyt, aby skoroszyt był zapamiętany tylko z nazwy. Przejdź na kartę **Mapowania**, wybierz **Wybierz plik…**, wskaż skoroszyt, wybierz arkusz `Applications` i naciśnij **OK**.
 2. Wybierz **Węzeł**. Ustaw **Pozycję** na `Application`, a **Nazwę stylu** na `Kind`.
 3. Otwórz **Więcej opcji**, a w nich **Właściwości**. Dodaj wiersz z nazwą `team` i kolumną `Team` oraz drugi z nazwą `criticality` i kolumną `Criticality`.
    Kolumna liczb jest zapisywana jako liczba, a kolumna tekstu jako tekst.
 4. Naciśnij **Zapisz**. Jeśli program wyświetli listę stylów, które jeszcze nie istnieją, `Service` i `Store`, naciśnij **Dodaj je i zapisz**.
 5. Naciśnij **Krawędź**. Naciśnij **Zmień…** i wybierz arkusz `Dependencies`. Ustaw **Pozycję** na `From`, a **Pozycję powiązaną** na `To`. Naciśnij **Zapisz**.
-6. Przejdź na kartę **SQL** i naciśnij **Uruchom SQL**. Wiersze pojawią się na karcie **Dane**, a diagram zostanie narysowany.
+6. Naciśnij **Uruchom SQL** w lewym panelu. Wiersze pojawią się na karcie **Dane**, a diagram zostanie narysowany.
+
+<img class="shot shot-light" src="/shots/kg-mappings-light.png" alt="Karta Mapowania z otwartym mapowaniem węzłów aplikacji: Pozycja i Etykieta to Application, Nazwa stylu to Kind, ustawione są dwie właściwości">
+<img class="shot shot-dark" src="/shots/kg-mappings-dark.png" alt="Karta Mapowania w ciemnym motywie">
 
 Pola mapowania, w tym [Właściwości](/pl/docs/mappings/#własciwosci), opisuje [karta Mapowania](/pl/docs/mappings/).
 
@@ -69,31 +72,55 @@ Opis trafia do pliku raz, razem ze stylem, a nie przy każdym węźle tego rodza
 ## Odczyt grafu wiedzy
 
 Otwórz kartę **Graf wiedzy**. Plik tworzy program, więc Graphviz nie jest potrzebny. Przeglądarka pokazuje JSON jako tekst albo jako drzewo, które można otwierać i zamykać, a wiersz u dołu pokazuje,
-ile zawiera znaków, tokenów, węzłów i krawędzi. Oto początek pliku dla tego skoroszytu, skrócony:
+ile zawiera znaków, tokenów, węzłów i krawędzi.
+
+<img class="shot shot-light" src="/shots/kg-viewer-light.png" alt="Karta Graf wiedzy z tekstem JSON: format, wersja, style i pierwszy węzeł z właściwościami">
+<img class="shot shot-dark" src="/shots/kg-viewer-dark.png" alt="Karta Graf wiedzy w ciemnym motywie">
+
+Oto plik dla tego skoroszytu, skrócony do stylów, jednego węzła i jednej krawędzi:
 
 ```json
 {
   "format": "RV-KGF",
   "version": "1.1",
   "directed": true,
+  "source_workbook": "applications.json",
   "view": "All Styles",
+  "export_datetime": "2026-12-18T15:38:46",
   "styles": {
     "Service": {
-      "description": "An application that does work for other applications or for people.",
+      "description": "An application that does work for other applications or for people",
       "type": "node"
     },
     "Store": {
-      "description": "A database or a cache that holds data for the applications.",
+      "description": "A database or a cache that holds data for the applications",
       "type": "node"
     },
-    "edge": { "type": "edge" }
+    "edge": {
+      "type": "edge"
+    }
   },
   "nodes": [
-    { "id": "Web app", "style": "Service", "properties": { "team": "Frontend", "criticality": 2 } },
-    { "id": "API", "style": "Service", "properties": { "team": "Platform", "criticality": 3 } }
+    {
+      "id": "API",
+      "style": "Service",
+      "label": {
+        "value": "API",
+        "type": "text"
+      },
+      "properties": {
+        "team": "Platform",
+        "criticality": 3
+      }
+    }
   ],
   "edges": [
-    { "id": "Web app->API", "source": "Web app", "target": "API", "style": "edge" }
+    {
+      "id": "Web app->API",
+      "source": "Web app",
+      "target": "API",
+      "style": "edge"
+    }
   ]
 }
 ```

@@ -39,22 +39,26 @@ Jeśli Twoje dane są w programie Excel lub LibreOffice, kroki są takie same: k
 
 ## Tworzenie grafu
 
-1. Otwórz program Graph Modeler i przejdź na kartę **Mapowania**. Naciśnij **+**.
-2. Wybierz **Wybierz plik…** i wskaż plik CSV. Okno pokazuje plik i jego pierwsze pięć wierszy, aby można było sprawdzić, czy to właściwy plik. Wybierz **tylko tego mapowania**.
+1. Otwórz program Graph Modeler i naciśnij **Zapisz jako** w lewym panelu. Zapisz projekt w folderze, w którym leży plik CSV. Plik obok pliku projektu jest zapamiętywany tylko z nazwy, więc projekt działa nadal po przeniesieniu folderu.
+2. Przejdź na kartę **Mapowania**, wybierz **Wybierz plik…** i wskaż plik CSV. Okno pokazuje plik i jego pierwsze pięć wierszy, aby można było sprawdzić, czy to właściwy plik. Naciśnij **OK**.
 3. Wybierz u góry karty **Krawędź**. Ustaw **Pozycję** na `From`, a **Pozycję powiązaną** na `To`. Ustaw **Etykietę** na `Relationship`, aby krawędzie niosły swój tekst. Naciśnij **Zapisz**.
-4. Naciśnij **Węzeł**. Pola zostają, a nazwa jest czyszczona. Ustaw **Pozycję** na `From` i naciśnij **Zapisz**. To węzły, od których zaczyna się połączenie.
-5. Naciśnij ponownie **Węzeł**, ustaw **Pozycję** na `To` i naciśnij **Zapisz**. To węzły, na których połączenie się kończy. Węzeł występujący w obu mapowaniach jest tworzony raz, ponieważ opcja **Użyj każdej pozycji tylko raz** jest włączona dla węzłów.
-6. Przejdź na kartę **SQL** i naciśnij **Uruchom SQL**. Wiersze pojawią się na karcie **Dane**, a graf zostanie narysowany.
+4. Naciśnij **Węzeł**. Pola zostają takie, jakie były, więc ustaw **Etykietę** na `(brak kolumny)`, bo inaczej węzły byłyby nazwane od relacji. Zostaw **Pozycję** jako `From` i naciśnij **Zapisz**. To węzły, od których zaczyna się połączenie.
+5. Naciśnij **+**, co rozpoczyna kolejne mapowanie węzłów. Ustaw **Pozycję** na `To` i naciśnij **Zapisz**. To węzły, na których połączenie się kończy. Węzeł występujący w obu mapowaniach jest tworzony raz, ponieważ opcja **Użyj każdej pozycji tylko raz** jest włączona dla węzłów.
+6. Naciśnij **Uruchom SQL** w lewym panelu. Wiersze pojawią się na karcie **Dane**, a graf zostanie narysowany.
 
-<img class="shot shot-light" src="/shots/mappings-light.png" alt="Karta Mapowania: lista mapowań, krawędzi i dwóch węzłów, po lewej, i edytor po prawej">
-<img class="shot shot-dark" src="/shots/mappings-dark.png" alt="Karta Mapowania w ciemnym motywie">
+<img class="shot shot-light" src="/shots/csv-mappings-light.png" alt="Karta Mapowania z trzema mapowaniami na liście po lewej, krawędzią i dwoma węzłami, oraz edytorem jednego z nich po prawej">
+<img class="shot shot-dark" src="/shots/csv-mappings-dark.png" alt="Karta Mapowania w ciemnym motywie">
 
 Trzy mapowania, jedno dla krawędzi i po jednym dla każdego końca, to sposób, w jaki powstaje większość grafów z tabeli. Strona Mapowania wyjaśnia to w części
 [Krawędzie i ich węzły](/pl/docs/mappings/#krawedzie-i-ich-wezły).
 
 ::: tip Zapisz nie uruchamia skryptu
-**Zapisz** tylko zapisuje mapowanie. Graf pojawia się po naciśnięciu **Uruchom SQL** na karcie SQL.
+**Zapisz** tylko zapisuje mapowanie. Graf pojawia się po naciśnięciu **Uruchom SQL**.
 :::
+
+Tak wygląda graf, który powstaje, z karty Diagram, opublikowany jako SVG:
+
+<ExampleDiagram image="/examples/csv-to-graph/service-calls.svg" alt="Siedem usług i magazynów danych połączonych strzałkami, z których każda ma etykietę mówiącą, co robi wywołanie, na przykład calls, reads lub publishes to" caption="Wywołania usług narysowane z pliku CSV." />
 
 ## Podgląd i zmiany
 
@@ -78,6 +82,6 @@ Zob. [Publikowanie](/pl/docs/publishing/).
 
 ## Dalej
 
-- Uruchom skrypt ponownie z nowym plikiem, a graf się zmieni: przy wyborze pliku wybierz **całego projektu**, a skrypt pozostanie taki sam z miesiąca na miesiąc.
+- Narysuj graf na nowy miesiąc: zastąp plik CSV nowym o tej samej nazwie i naciśnij **Uruchom SQL**. Mapowania pozostają takie same.
 - Wybierz, które wiersze rysować, albo posortuj je lub ogranicz, w części **Więcej opcji** na [karcie Mapowania](/pl/docs/mappings/#wiecej-opcji).
 - Grupuj wiersze w ramki za pomocą [klastrów](/pl/docs/sql-extensions/clusters/).

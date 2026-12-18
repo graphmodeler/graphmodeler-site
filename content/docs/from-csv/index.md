@@ -35,22 +35,26 @@ If your data is in Excel or LibreOffice, the steps are the same: the Mappings ta
 
 ## Make the graph
 
-1. Open Graph Modeler and go to the **Mappings** tab. Press **+**.
-2. Choose **Choose a file...** and pick the CSV file. The window shows the file and its first five rows, so you can see that it is the right one. Choose **This mapping only**.
+1. Open Graph Modeler and press **Save as** in the left pane. Save the project in the folder that holds the CSV file. A file next to the project file is remembered by its name alone, so the project keeps working if you move the folder.
+2. Go to the **Mappings** tab, choose **Choose a file...** and pick the CSV file. The window shows the file and its first five rows, so you can see that it is the right one. Press **OK**.
 3. Choose **Edge** at the top of the tab. Set **Item** to `From` and **Related item** to `To`. Set **Label** to `Relationship`, so the edges carry their text. Press **Save**.
-4. Press **Node**. The fields stay, and the name is cleared. Set **Item** to `From`, and press **Save**. These are the nodes that start a connection.
-5. Press **Node** again, set **Item** to `To`, and press **Save**. These are the nodes that end one. A node that appears in both is made once, because **Use each Item only once** is on for nodes.
-6. Go to the **SQL** tab and press **Run SQL**. The rows appear on the **Data** tab, and the graph is drawn.
+4. Press **Node**. The fields stay as they were, so set **Label** to `(no column)`, or the nodes would be named after the relationship. Keep **Item** as `From`, and press **Save**. These are the nodes that start a connection.
+5. Press **+**, which starts another node mapping. Set **Item** to `To`, and press **Save**. These are the nodes that end a connection. A node that appears in both is made once, because **Use each Item only once** is on for nodes.
+6. Press **Run SQL** in the left pane. The rows appear on the **Data** tab, and the graph is drawn.
 
-<img class="shot shot-light" src="/shots/mappings-light.png" alt="The Mappings tab: a list of three mappings on the left, an edge and two nodes, and the editor on the right">
-<img class="shot shot-dark" src="/shots/mappings-dark.png" alt="The Mappings tab in the dark theme">
+<img class="shot shot-light" src="/shots/csv-mappings-light.png" alt="The Mappings tab with three mappings listed on the left, an edge and two nodes, and the editor for one of them on the right">
+<img class="shot shot-dark" src="/shots/csv-mappings-dark.png" alt="The Mappings tab in the dark theme">
 
 Three mappings, one for the edges and one for each end, are how most graphs from a table are made. The Mappings page explains it in
 [Edges and the nodes they join](/docs/mappings/#edges-and-the-nodes-they-join).
 
 ::: tip Save does not run the script
-**Save** only writes the mapping. The graph appears after **Run SQL** on the SQL tab.
+**Save** only writes the mapping. The graph appears after **Run SQL**.
 :::
+
+This is the graph that comes out, from the Diagram tab, published as an SVG:
+
+<ExampleDiagram image="/examples/csv-to-graph/service-calls.svg" alt="Seven services and stores joined by arrows, each arrow labeled with what the call does, such as calls, reads or publishes to" caption="The service calls, drawn from the CSV file." />
 
 ## See it and change it
 
@@ -74,6 +78,6 @@ See [Publishing](/docs/publishing/).
 
 ## Next
 
-- Run the script again with a new file and the graph changes: choose **The whole project** when you pick the file, and the script stays the same from month to month.
+- Draw a new month's graph: replace the CSV file with the new one under the same name, and press **Run SQL**. The mappings stay the same.
 - Choose which rows to draw, or sort or limit them, under **More options** on [the Mappings tab](/docs/mappings/#more-options).
 - Group rows into boxes with [clusters](/docs/sql-extensions/clusters/).

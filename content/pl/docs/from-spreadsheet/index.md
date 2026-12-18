@@ -40,15 +40,15 @@ Arkusz musi tylko powiedzieć w każdym wierszu, na kogo lub co wiersz wskazuje.
 
 ## Tworzenie grafu
 
-1. Otwórz program Graph Modeler i przejdź na kartę **Mapowania**. Naciśnij **+**.
-2. Wybierz **Wybierz plik…** i wskaż skoroszyt. Okno wyświetla jego arkusze z liczbą wierszy każdego z nich i pokazuje pierwsze pięć wierszy wybranego arkusza. Wybierz `People` i wybierz **tylko tego mapowania**.
+1. Otwórz program Graph Modeler i naciśnij **Zapisz jako** w lewym panelu. Zapisz projekt w folderze, w którym leży skoroszyt. Plik obok pliku projektu jest zapamiętywany tylko z nazwy, więc projekt działa nadal po przeniesieniu folderu.
+2. Przejdź na kartę **Mapowania**, wybierz **Wybierz plik…** i wskaż skoroszyt. Okno podaje nazwę arkusza i liczbę jego wierszy, w skoroszycie z kilkoma arkuszami pozwala wybrać jeden z nich i pokazuje pierwsze pięć wierszy. Naciśnij **OK**.
 3. Wybierz u góry karty **Krawędź**. Ustaw **Pozycję** na `Manager`, a **Pozycję powiązaną** na `Employee`. Naciśnij **Zapisz**. Strzałka prowadzi od każdego przełożonego do osoby, która mu podlega.
-4. Naciśnij **Węzeł**. Pola zostają, a nazwa jest czyszczona. Ustaw **Pozycję** na `Employee`. Ustaw **Nazwę stylu** na `Department`. Naciśnij **Zapisz**.
-5. Jeśli program wyświetli listę stylów, które jeszcze nie istnieją, `Engineering`, `Executive` i `Finance`, naciśnij **Dodaj je i zapisz**. Zostaną dodane z pustym formatem, więc program narysuje je domyślnym wyglądem, dopóki nie nadasz im innego.
-6. Przejdź na kartę **SQL** i naciśnij **Uruchom SQL**. Wiersze pojawią się na karcie **Dane**, a graf zostanie narysowany.
+4. Naciśnij **Węzeł**. Pola zostają takie, jakie były. Ustaw **Pozycję** na `Employee` i **Nazwę stylu** na `Department`. Zostaw **Etykietę** jako `(brak kolumny)`: węzeł bez etykiety nosi nazwę swojej **Pozycji**. Naciśnij **Zapisz**.
+5. Program wyświetla listę stylów, które jeszcze nie istnieją, `Engineering`, `Executive` i `Finance`. Naciśnij **Dodaj je i zapisz**. Zostaną dodane z pustym formatem, więc program narysuje je domyślnym wyglądem, dopóki nie nadasz im innego.
+6. Naciśnij **Uruchom SQL** w lewym panelu. Wiersze pojawią się na karcie **Dane**, a graf zostanie narysowany.
 
-<img class="shot shot-light" src="/shots/mappings-light.png" alt="Karta Mapowania: lista mapowań po lewej i edytor mapowania krawędzi po prawej">
-<img class="shot shot-dark" src="/shots/mappings-dark.png" alt="Karta Mapowania w ciemnym motywie">
+<img class="shot shot-light" src="/shots/excel-mappings-light.png" alt="Karta Mapowania z dwoma mapowaniami na liście po lewej, krawędzią i węzłem, oraz edytorem węzła po prawej">
+<img class="shot shot-dark" src="/shots/excel-mappings-dark.png" alt="Karta Mapowania w ciemnym motywie">
 
 ::: tip Dlaczego tutaj wystarczy jedno mapowanie węzłów
 Każdy w tym arkuszu ma własny wiersz, także przełożeni. Arkusz, w którym przełożony pojawia się tylko w kolumnie **Manager**, bez własnego wiersza, potrzebuje drugiego mapowania węzłów z **Pozycją** ustawioną na `Manager`.
@@ -56,7 +56,7 @@ Zob. [Krawędzie i ich węzły](/pl/docs/mappings/#krawedzie-i-ich-wezły).
 :::
 
 ::: tip Zapisz nie uruchamia skryptu
-**Zapisz** tylko zapisuje mapowanie. Graf pojawia się po naciśnięciu **Uruchom SQL** na karcie SQL.
+**Zapisz** tylko zapisuje mapowanie. Graf pojawia się po naciśnięciu **Uruchom SQL**.
 :::
 
 ## Nadanie działom wyglądu
@@ -66,6 +66,11 @@ Trzy style działów istnieją, ale wyglądają tak samo. Aby je pokolorować:
 1. Otwórz kartę **Style** i kliknij komórkę **Format** stylu `Engineering`. Naciśnij ołówek, który otwiera styl w [Projektancie stylów](/pl/docs/designer/).
 2. Wybierz kolor wypełnienia i naciśnij **Zapisz w stylach**. To samo zrób dla `Finance` i `Executive`.
 3. Wróć na kartę **Diagram**. Każda osoba z działu podąża teraz za jego stylem, a zmiana stylu zmienia wszystkie naraz.
+
+<img class="shot shot-light" src="/shots/excel-styles-light.png" alt="Karta Style z listą trzech stylów działów, każdy z podglądem koloru">
+<img class="shot shot-dark" src="/shots/excel-styles-dark.png" alt="Karta Style w ciemnym motywie">
+
+<ExampleDiagram image="/examples/excel-to-graph/team.svg" alt="Schemat podległości siedmiu osób, z Daną Reyes na górze i osobami pod nią, pokolorowanymi według działu" caption="Schemat podległości pokolorowany według działu." />
 
 Zob. [Karta Style](/pl/docs/styles/).
 
@@ -82,7 +87,7 @@ W lewym panelu, w części **Publikuj**, wybierz, gdzie trafią pliki, i naciśn
 ## Gdy arkusz się zmienia
 
 Graf powstaje z pliku za każdym razem, gdy naciśniesz **Uruchom SQL**. Zmień arkusz w Excelu, zapisz go i uruchom ponownie. Aby użyć innego skoroszytu z tymi samymi
-kolumnami, przy wyborze pliku wybierz **całego projektu**, a skrypt pozostanie taki sam.
+kolumnami, nadaj mu nazwę pierwszego i umieść go w tym samym folderze, a mapowania pozostaną takie same.
 
 ## Ograniczenia
 

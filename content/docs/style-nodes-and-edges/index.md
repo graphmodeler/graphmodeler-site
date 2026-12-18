@@ -29,7 +29,12 @@ You make styles in the **Designer**. You do not have to type the format: the Des
 <img class="shot shot-light" src="/shots/designer-light.png" alt="The Designer building a node style, with a preview and the format string it writes">
 <img class="shot shot-dark" src="/shots/designer-dark.png" alt="The Designer in the dark theme">
 
-Repeat for `On Schedule`, `Planned` and `Behind Schedule`. For the one that needs attention, `Behind Schedule`, a heavier red border and a warm fill stand out.
+Repeat for `On Schedule`, `Planned` and `Behind Schedule`. For the one that needs attention, `Behind Schedule`, a heavier red border and a warm fill stand out. Here is that style, with a box shape, a pink fill, a red border three points wide, and a description:
+
+<img class="shot shot-light" src="/shots/designer-behind-light.png" alt="The Designer with the Behind Schedule style loaded: the box shape, the fill and border colors on the left, and the preview, description and format string on the right">
+<img class="shot shot-dark" src="/shots/designer-behind-dark.png" alt="The Designer in the dark theme with the Behind Schedule style">
+
+The format string below the preview reads `shape=box fillcolor="#f4c7c3" color="#c0392b" penwidth=3 style=filled`.
 
 ## Apply it to rows
 

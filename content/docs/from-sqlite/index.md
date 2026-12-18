@@ -30,8 +30,8 @@ Queries run on SQLite and cannot change the database file or any other file.
 ## Make the graph
 
 1. Open Graph Modeler and go to the **SQL** tab.
-2. On the toolbar, choose the database in the **Data source** list. The tables of the file are the tables a query can read.
-3. Write three lines, a `SELECT` each, one under the other. The buttons at the end of a line add a line below it.
+2. On the toolbar, press the folder button (**Choose the data folder**) and choose the folder that holds the database. Then choose the database in the **Data file** list. The tables of the file are the tables a query can read.
+3. Write three lines, a `SELECT` each, one under the other. To write a line, click its **SQL Statement** cell and press the pencil that appears at the end of the cell. A window opens for the statement. Type it and press **Save**. The buttons at the end of a line add a line below it.
 
 ```sql
 SELECT [name] AS [Item] FROM [authors]
@@ -69,8 +69,15 @@ Every node is drawn in the default style so far. To color the books by genre, na
 SELECT [title] AS [Item], [genre] AS [Style Name] FROM [books]
 ```
 
+Here it is on the SQL tab, with the database chosen in the **Data file** list and a green check mark on each line that ran:
+
+<img class="shot shot-light" src="/shots/sqlite-sql-light.png" alt="The SQL tab with three lines of SQL, each with a green check mark, and the database chosen in the Data file list">
+<img class="shot shot-dark" src="/shots/sqlite-sql-dark.png" alt="The SQL tab in the dark theme">
+
 Make a style named for each genre, `Fantasy`, `Mystery` and so on, in the [Designer](/docs/designer/), and every book of that genre follows it. A style name that has no style is marked on the Data tab.
 See [Getting started](/docs/getting-started/#_3-give-them-a-look) and [The Styles tab](/docs/styles/).
+
+<ExampleDiagram image="/examples/sqlite-to-graph/library.svg" alt="Authors with an arrow labeled wrote to each of their books, the books filled with a color for their genre" caption="Authors and their books, the books colored by genre." />
 
 ## Get the picture out
 

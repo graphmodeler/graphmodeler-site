@@ -15,9 +15,9 @@ oznacza utrzymywanie ich wszystkich w zgodzie, gdy dane się zmieniają. W progr
 Przykład metra londyńskiego jest zbudowany w ten sposób: jeden zbiór danych o stacjach i połączeniach, z diagramem dla każdej linii, dla kilku linii razem i dla całej mapy.
 Dwa z jego widoków widać poniżej. Oba pochodzą z tych samych wierszy.
 
-<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" interactive="/examples/london-underground-views/jubilee-interactive.svg" alt="Linia Jubilee od Stanmore do Stratford, narysowana osobno" caption="Widok Jubilee: jedna linia, z tych samych wierszy co każdy inny widok. Otwiera się w nowej karcie, gdzie można go powiększać i wskazywać." />
+<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" alt="Linia Jubilee od Stanmore do Stratford, narysowana osobno" caption="Widok Jubilee: jedna linia, z tych samych wierszy co każdy inny widok." />
 
-<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" interactive="/examples/london-underground-views/central-and-dlr-interactive.svg" alt="Linia Central i Docklands Light Railway narysowane razem" caption="Linia Central i DLR razem, we własnym widoku." />
+<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" alt="Linia Central i Docklands Light Railway narysowane razem" caption="Linia Central i DLR razem, we własnym widoku." />
 
 ## Jak działa widok
 

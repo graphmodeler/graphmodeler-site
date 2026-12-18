@@ -11,9 +11,9 @@ means keeping them all in step when the data changes. In Graph Modeler you keep 
 The London Underground example is built this way: one dataset of stations and connections, with a diagram for each line, for several lines together, and for the whole map.
 Two of its views are below. Both come from the same rows.
 
-<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" interactive="/examples/london-underground-views/jubilee-interactive.svg" alt="The Jubilee line from Stanmore to Stratford, drawn alone" caption="The Jubilee view: one line, from the same rows as every other view. It opens in a new tab, where it can be zoomed and hovered." />
+<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" alt="The Jubilee line from Stanmore to Stratford, drawn alone" caption="The Jubilee view: one line, from the same rows as every other view." />
 
-<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" interactive="/examples/london-underground-views/central-and-dlr-interactive.svg" alt="The Central line and the Docklands Light Railway drawn together" caption="The Central line and the DLR, together, in a view of their own." />
+<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" alt="The Central line and the Docklands Light Railway drawn together" caption="The Central line and the DLR, together, in a view of their own." />
 
 ## How a view works
 

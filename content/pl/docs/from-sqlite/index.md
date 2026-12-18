@@ -34,8 +34,8 @@ Zapytania działają w SQLite i nie mogą zmienić pliku bazy danych ani żadneg
 ## Tworzenie grafu
 
 1. Otwórz program Graph Modeler i przejdź na kartę **SQL**.
-2. Na pasku narzędzi wybierz bazę danych na liście **Źródło danych**. Tabele pliku są tabelami, które może czytać zapytanie.
-3. Napisz trzy wiersze, każdy to `SELECT`, jeden pod drugim. Przyciski na końcu wiersza dodają wiersz poniżej.
+2. Na pasku narzędzi naciśnij przycisk z folderem (**Wybierz katalog z danymi**) i wybierz folder z bazą danych. Potem wybierz bazę danych na liście **Plik z danymi**. Tabele pliku są tabelami, które może czytać zapytanie.
+3. Napisz trzy wiersze, każdy to `SELECT`, jeden pod drugim. Aby napisać wiersz, kliknij jego komórkę **Instrukcja SQL** i naciśnij ołówek, który pojawia się na końcu komórki. Otwiera się okno instrukcji. Wpisz ją i naciśnij **Zapisz**. Przyciski na końcu wiersza dodają wiersz poniżej.
 
 ```sql
 SELECT [name] AS [Item] FROM [authors]
@@ -73,8 +73,15 @@ Dotąd każdy węzeł jest rysowany stylem domyślnym. Aby pokolorować książk
 SELECT [title] AS [Item], [genre] AS [Style Name] FROM [books]
 ```
 
+Tak to wygląda na karcie SQL, z bazą danych wybraną na liście **Plik z danymi** i zielonym znacznikiem przy każdym wierszu, który się wykonał:
+
+<img class="shot shot-light" src="/shots/sqlite-sql-light.png" alt="Karta SQL z trzema wierszami SQL, każdy z zielonym znacznikiem, i bazą danych wybraną na liście Plik z danymi">
+<img class="shot shot-dark" src="/shots/sqlite-sql-dark.png" alt="Karta SQL w ciemnym motywie">
+
 Utwórz w [Projektancie stylów](/pl/docs/designer/) styl o nazwie każdego gatunku, `Fantasy`, `Mystery` i tak dalej, a każda książka tego gatunku będzie podążać za swoim stylem. Nazwa stylu, który nie istnieje, jest oznaczona na karcie Dane.
 Zob. [Pierwsze kroki](/pl/docs/getting-started/#_3-nadaj-im-wyglad) i [kartę Style](/pl/docs/styles/).
+
+<ExampleDiagram image="/examples/sqlite-to-graph/library.svg" alt="Autorzy ze strzałką z etykietą wrote do każdej z ich książek, książki wypełnione kolorem gatunku" caption="Autorzy i ich książki, książki pokolorowane według gatunku." />
 
 ## Wyprowadzenie obrazu
 

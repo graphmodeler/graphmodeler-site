@@ -33,7 +33,12 @@ Style tworzysz w **Projektancie stylów**. Nie musisz wpisywać formatu: Projekt
 <img class="shot shot-light" src="/shots/designer-light.png" alt="Projektant stylów tworzący styl węzła, z podglądem i zapisywanym przez niego ciągiem formatu">
 <img class="shot shot-dark" src="/shots/designer-dark.png" alt="Projektant stylów w ciemnym motywie">
 
-Powtórz to dla `On Schedule`, `Planned` i `Behind Schedule`. Dla tego, który wymaga uwagi, `Behind Schedule`, wyróżnia się grubsze czerwone obramowanie i ciepłe wypełnienie.
+Powtórz to dla `On Schedule`, `Planned` i `Behind Schedule`. Dla tego, który wymaga uwagi, `Behind Schedule`, wyróżnia się grubsze czerwone obramowanie i ciepłe wypełnienie. Oto ten styl: kształt prostokąta, różowe wypełnienie, czerwone obramowanie o szerokości trzech punktów i opis:
+
+<img class="shot shot-light" src="/shots/designer-behind-light.png" alt="Projektant stylów z załadowanym stylem Behind Schedule: kształt prostokąta oraz kolory wypełnienia i obramowania po lewej, a podgląd, opis i ciąg formatu po prawej">
+<img class="shot shot-dark" src="/shots/designer-behind-dark.png" alt="Projektant stylów w ciemnym motywie ze stylem Behind Schedule">
+
+Ciąg formatu pod podglądem brzmi `shape=box fillcolor="#f4c7c3" color="#c0392b" penwidth=3 style=filled`.
 
 ## Stosowanie stylu do wierszy
 

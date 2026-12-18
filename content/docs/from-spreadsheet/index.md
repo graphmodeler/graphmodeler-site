@@ -36,15 +36,15 @@ The sheet only has to say, on each row, who or what the row points at.
 
 ## Make the graph
 
-1. Open Graph Modeler and go to the **Mappings** tab. Press **+**.
-2. Choose **Choose a file...** and pick the workbook. The window lists its sheets with the number of rows of each, and shows the first five rows of the sheet you pick. Choose `People`, and choose **This mapping only**.
+1. Open Graph Modeler and press **Save as** in the left pane. Save the project in the folder that holds the workbook. A file next to the project file is remembered by its name alone, so the project keeps working if you move the folder.
+2. Go to the **Mappings** tab, choose **Choose a file...** and pick the workbook. The window names the sheet and its number of rows, a workbook with several sheets lets you choose one, and the first five rows are shown. Press **OK**.
 3. Choose **Edge** at the top of the tab. Set **Item** to `Manager` and **Related item** to `Employee`. Press **Save**. An arrow goes from each manager to the person who reports to them.
-4. Press **Node**. The fields stay, and the name is cleared. Set **Item** to `Employee`. Set **Style name** to `Department`. Press **Save**.
-5. If the program lists styles that do not exist yet, `Engineering`, `Executive` and `Finance`, press **Add them and save**. They are added with an empty format, so the program draws them with its default look until you give them one.
-6. Go to the **SQL** tab and press **Run SQL**. The rows appear on the **Data** tab, and the graph is drawn.
+4. Press **Node**. The fields stay as they were. Set **Item** to `Employee`, and set **Style name** to `Department`. Leave **Label** as `(no column)`: a node with no label is named by its **Item**. Press **Save**.
+5. The program lists the styles that do not exist yet, `Engineering`, `Executive` and `Finance`. Press **Add them and save**. They are added with an empty format, so the program draws them with its default look until you give them one.
+6. Press **Run SQL** in the left pane. The rows appear on the **Data** tab, and the graph is drawn.
 
-<img class="shot shot-light" src="/shots/mappings-light.png" alt="The Mappings tab: a list of mappings on the left, and the editor for an edge mapping on the right">
-<img class="shot shot-dark" src="/shots/mappings-dark.png" alt="The Mappings tab in the dark theme">
+<img class="shot shot-light" src="/shots/excel-mappings-light.png" alt="The Mappings tab with two mappings listed on the left, an edge and a node, and the editor for the node on the right">
+<img class="shot shot-dark" src="/shots/excel-mappings-dark.png" alt="The Mappings tab in the dark theme">
 
 ::: tip Why one node mapping is enough here
 Everyone in this sheet has a row of their own, managers included. A sheet in which a manager appears only in the **Manager** column, with no row of their own, needs a second node mapping with **Item** set to `Manager`.
@@ -52,7 +52,7 @@ See [Edges and the nodes they join](/docs/mappings/#edges-and-the-nodes-they-joi
 :::
 
 ::: tip Save does not run the script
-**Save** only writes the mapping. The graph appears after **Run SQL** on the SQL tab.
+**Save** only writes the mapping. The graph appears after **Run SQL**.
 :::
 
 ## Give the departments a look
@@ -62,6 +62,11 @@ The three department styles exist but look alike. To color them:
 1. Open the **Styles** tab and click the **Format** cell of `Engineering`. Press the pencil, which opens the style in the [Designer](/docs/designer/).
 2. Choose a fill color and press **Save to styles**. Do the same for `Finance` and `Executive`.
 3. Go back to the **Diagram** tab. Every person of a department now follows its style, and changing a style changes them all at once.
+
+<img class="shot shot-light" src="/shots/excel-styles-light.png" alt="The Styles tab listing the three department styles, each with a preview of its color">
+<img class="shot shot-dark" src="/shots/excel-styles-dark.png" alt="The Styles tab in the dark theme">
+
+<ExampleDiagram image="/examples/excel-to-graph/team.svg" alt="A reporting chart of seven people, with Dana Reyes at the top and the people below her, colored by department" caption="The reporting chart, colored by department." />
 
 See [The Styles tab](/docs/styles/).
 
@@ -78,7 +83,7 @@ written as a JSON [Knowledge Graph](/docs/knowledge-graph/). See [Publishing](/d
 ## When the sheet changes
 
 The graph is made from the file each time you press **Run SQL**. Change the sheet in Excel, save it, and run again. To use a different workbook with the same
-columns, choose **The whole project** when you pick the file, and the script stays the same.
+columns, give it the name of the first one and put it in the same folder, and the mappings stay the same.
 
 ## Limits
 

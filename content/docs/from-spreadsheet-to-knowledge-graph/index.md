@@ -42,13 +42,16 @@ Two sheets. `Applications` has one row for each application:
 
 ## Make the rows
 
-1. Open Graph Modeler and go to the **Mappings** tab. Press **+**, choose the workbook and the `Applications` sheet, and choose **This mapping only**.
+1. Open Graph Modeler and press **Save as** in the left pane. Save the project in the folder that holds the workbook, so that the workbook is remembered by its name alone. Go to the **Mappings** tab, choose **Choose a file...**, pick the workbook, choose the `Applications` sheet, and press **OK**.
 2. Choose **Node**. Set **Item** to `Application` and **Style name** to `Kind`.
 3. Open **More options**, then **Properties**. Add a line with the name `team` and the column `Team`, and another with the name `criticality` and the column `Criticality`.
    A column of numbers is written as a number, and a column of text as text.
 4. Press **Save**. If the program lists styles that do not exist yet, `Service` and `Store`, press **Add them and save**.
 5. Press **Edge**. Press **Change...** and choose the `Dependencies` sheet. Set **Item** to `From` and **Related item** to `To`. Press **Save**.
-6. Go to the **SQL** tab and press **Run SQL**. The rows appear on the **Data** tab, and the diagram is drawn.
+6. Press **Run SQL** in the left pane. The rows appear on the **Data** tab, and the diagram is drawn.
+
+<img class="shot shot-light" src="/shots/kg-mappings-light.png" alt="The Mappings tab with the node mapping for the applications open: Item and Label are Application, Style name is Kind, and two properties are set">
+<img class="shot shot-dark" src="/shots/kg-mappings-dark.png" alt="The Mappings tab in the dark theme">
 
 See [The Mappings tab](/docs/mappings/) for the fields of a mapping, including [Properties](/docs/mappings/#properties).
 
@@ -65,31 +68,55 @@ The description goes into the file with the style, once, and not on every node o
 ## Read the Knowledge Graph
 
 Open the **Knowledge Graph** tab. The file is made by the program, so Graphviz is not needed. The viewer shows the JSON as text or as a tree you can open and close, and a line at the bottom shows
-how many characters, tokens, nodes and edges it holds. Here is the beginning of the file for this workbook, shortened:
+how many characters, tokens, nodes and edges it holds.
+
+<img class="shot shot-light" src="/shots/kg-viewer-light.png" alt="The Knowledge Graph tab showing the JSON text: the format, the version, the styles, and the first node with its properties">
+<img class="shot shot-dark" src="/shots/kg-viewer-dark.png" alt="The Knowledge Graph tab in the dark theme">
+
+Here is the file for this workbook, shortened to the styles, one node and one edge:
 
 ```json
 {
   "format": "RV-KGF",
   "version": "1.1",
   "directed": true,
+  "source_workbook": "applications.json",
   "view": "All Styles",
+  "export_datetime": "2026-12-18T15:38:46",
   "styles": {
     "Service": {
-      "description": "An application that does work for other applications or for people.",
+      "description": "An application that does work for other applications or for people",
       "type": "node"
     },
     "Store": {
-      "description": "A database or a cache that holds data for the applications.",
+      "description": "A database or a cache that holds data for the applications",
       "type": "node"
     },
-    "edge": { "type": "edge" }
+    "edge": {
+      "type": "edge"
+    }
   },
   "nodes": [
-    { "id": "Web app", "style": "Service", "properties": { "team": "Frontend", "criticality": 2 } },
-    { "id": "API", "style": "Service", "properties": { "team": "Platform", "criticality": 3 } }
+    {
+      "id": "API",
+      "style": "Service",
+      "label": {
+        "value": "API",
+        "type": "text"
+      },
+      "properties": {
+        "team": "Platform",
+        "criticality": 3
+      }
+    }
   ],
   "edges": [
-    { "id": "Web app->API", "source": "Web app", "target": "API", "style": "edge" }
+    {
+      "id": "Web app->API",
+      "source": "Web app",
+      "target": "API",
+      "style": "edge"
+    }
   ]
 }
 ```
