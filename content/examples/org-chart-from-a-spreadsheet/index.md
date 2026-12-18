@@ -56,7 +56,7 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="103 KB">
+<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="108 KB">
 The project, the spreadsheet and the Knowledge Graph.
 </ExampleDownload>
 

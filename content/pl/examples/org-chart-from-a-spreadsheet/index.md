@@ -56,7 +56,7 @@ Zob. [kartę Graf wiedzy](/pl/docs/knowledge-graph/).
 
 ## Pobieranie
 
-<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="103 KB">
+<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="108 KB">
 Projekt, arkusz kalkulacyjny i graf wiedzy.
 </ExampleDownload>
 
