@@ -64,7 +64,9 @@ Okno ma trzy części, a każda ma własne strony.
 - [Graf z pliku CSV](/pl/docs/from-csv/): narysuj graf z pliku z połączeniami bez pisania kodu i opublikuj go.
 - [Graf z arkusza Excel](/pl/docs/from-spreadsheet/): zamień arkusz z osobami i ich przełożonymi, albo wiersze wskazujące na siebie nawzajem, w graf.
 - [Graf z bazy danych SQLite](/pl/docs/from-sqlite/): połącz tabele bazy danych albo uruchom dowolne zapytanie SQL i narysuj wynik jako graf.
+- [Diagram z bazy danych Access](/pl/docs/from-access/): połącz tabele pliku Access za pomocą SQL i narysuj wynik, bez zainstalowanego oprogramowania Microsoft.
 - [Graf wiedzy z arkusza](/pl/docs/from-spreadsheet-to-knowledge-graph/): zamień wiersze skoroszytu w graf wiedzy JSON ze stylami i właściwościami.
+- [Stylowanie węzłów i krawędzi](/pl/docs/style-nodes-and-edges/): wybieraj kształty, kolory, czcionki i groty strzałek z menu z podglądem na żywo i stosuj wygląd po nazwie stylu.
 - [Kilka widoków z jednego zbioru](/pl/docs/views-from-one-dataset/): przegląd, diagram szczegółowy i diagram dla każdej części, z tych samych wierszy, publikowane jednym kliknięciem.
 
 ### Skrypty: dalsze możliwości SQL

@@ -64,7 +64,9 @@ The window has three parts, and each has its own pages.
 - [Graph from a CSV file](/docs/from-csv/): draw a graph from a file of connections without writing code, and publish it.
 - [Graph from an Excel sheet](/docs/from-spreadsheet/): turn a sheet of people and their managers, or any rows that point at each other, into a graph.
 - [Graph from a SQLite database](/docs/from-sqlite/): join the tables of a database, or run any SQL query, and draw the result as a graph.
+- [Diagram from an Access database](/docs/from-access/): join the tables of an Access file with SQL and draw the result, with no Microsoft software installed.
 - [Knowledge Graph from a spreadsheet](/docs/from-spreadsheet-to-knowledge-graph/): turn the rows of a workbook into a JSON Knowledge Graph with styles and properties.
+- [Style nodes and edges](/docs/style-nodes-and-edges/): choose shapes, colors, fonts and arrowheads from menus with a live preview, and apply the look by style name.
 - [Several views from one dataset](/docs/views-from-one-dataset/): an overview, a detail diagram and a diagram for each part, from the same rows, published with one click.
 
 ### Scripting: going further with SQL
