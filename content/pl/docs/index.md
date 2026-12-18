@@ -59,12 +59,34 @@ Okno ma trzy części, a każda ma własne strony.
 
 ## Tematy
 
-- [Przejście z narzędzia Excel](/pl/docs/from-excel/): dla osób, które znają Relationship Visualizer, zwany też Excel to Graphviz.
-- [Publikowanie](/pl/docs/publishing/): jak nazwa pliku powstaje z prefiksu, szablonu, licznika i stylu oraz czego Publikuj nie nadpisze.
+### Przewodniki: jak zrobić jedną rzecz
+
+- [Graf z pliku CSV](/pl/docs/from-csv/): narysuj graf z pliku z połączeniami bez pisania kodu i opublikuj go.
+- [Graf z arkusza Excel](/pl/docs/from-spreadsheet/): zamień arkusz z osobami i ich przełożonymi, albo wiersze wskazujące na siebie nawzajem, w graf.
+- [Graf z bazy danych SQLite](/pl/docs/from-sqlite/): połącz tabele bazy danych albo uruchom dowolne zapytanie SQL i narysuj wynik jako graf.
+- [Diagram z bazy danych Access](/pl/docs/from-access/): połącz tabele pliku Access za pomocą SQL i narysuj wynik, bez zainstalowanego oprogramowania Microsoft.
+- [Graf wiedzy z arkusza](/pl/docs/from-spreadsheet-to-knowledge-graph/): zamień wiersze skoroszytu w graf wiedzy JSON ze stylami i właściwościami.
+- [Stylowanie węzłów i krawędzi](/pl/docs/style-nodes-and-edges/): wybieraj kształty, kolory, czcionki i groty strzałek z menu z podglądem na żywo i stosuj wygląd po nazwie stylu.
+- [Kilka widoków z jednego zbioru](/pl/docs/views-from-one-dataset/): przegląd, diagram szczegółowy i diagram dla każdej części, z tych samych wierszy, publikowane jednym kliknięciem.
+
+### Skrypty: dalsze możliwości SQL
+
 - [Symbole zastępcze](/pl/docs/placeholders/): słowa w nawiasach klamrowych, takie jak `{label}` i `{rsc}`, zastępowane w etykietach i w SQL, oraz jak tworzyć własne.
 - [Rozszerzenia SQL](/pl/docs/sql-extensions/): kolumny specjalne, które może zwrócić `SELECT`, dla klastrów, długich etykiet dzielonych na wiersze, liczników, łańcuchów krawędzi, drzew, pętli i łączonych wartości.
+
+### Wyniki i wygląd
+
+- [Publikowanie](/pl/docs/publishing/): jak nazwa pliku powstaje z prefiksu, szablonu, licznika i stylu oraz czego Publikuj nie nadpisze.
 - [Jednostki i pakowanie](/pl/docs/units-and-packing/): cale lub milimetry dla wpisywanych długości oraz jak pakowane są oddzielne części grafu.
 - [Czcionki](/pl/docs/fonts/): jak aplikacja znajduje czcionki na Twoim komputerze, co zrobić po zainstalowaniu nowej i co dzieje się z nią na udostępnionym obrazie.
+- [Dołączony Graphviz](/pl/docs/builtin-graphviz/): kopia Graphviz dołączona do programu, dzięki której obrazy można rysować bez instalowania czegokolwiek, i to, czego nie robi.
+
+### Praca z aplikacją
+
 - [Znajdź i zamień](/pl/docs/find-and-replace/): jeden pasek wyszukiwania dla kart Dane, Style, SQL, DOT i Graf wiedzy oraz Zamień na kartach, na których piszesz.
 - [Języki](/pl/docs/languages/): wybieranie języka programu i używanie własnego pliku językowego.
+
+### Informacje
+
+- [Przejście z narzędzia Excel](/pl/docs/from-excel/): dla osób, które znają Relationship Visualizer, zwany też Excel to Graphviz.
 - [Historia zmian](/pl/docs/changelog/): co zmieniła każda wersja.
