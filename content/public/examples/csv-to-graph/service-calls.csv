@@ -1,0 +1,9 @@
+From,To,Relationship
+Web app,API,calls
+API,Auth,calls
+API,Database,reads and writes
+API,Cache,reads
+API,Queue,publishes to
+Auth,Database,reads
+Worker,Queue,consumes
+Worker,Database,writes
