@@ -5,7 +5,7 @@ title: "Application landscape from a LeanIX-style export"
 tagline: "Recursive queries walk the interfaces; boxes show the capabilities."
 description: "An application landscape centered on one application, drawn from a LeanIX-style spreadsheet with a recursive WITH query: the applications upstream and downstream, the data objects on their interfaces, and boxes for the business capabilities, with its Knowledge Graph."
 thumbnail: /examples/application-landscape-from-leanix/thumbnail.webp
-order: 9
+order: 6
 facts:
   - "10 applications, 10 data objects, 20 edges"
   - "16 boxes in two levels"

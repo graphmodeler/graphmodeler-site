@@ -5,7 +5,7 @@ title: "Krajobraz aplikacji z eksportu w stylu LeanIX"
 tagline: "Zapytania rekurencyjne przechodzą po interfejsach, a ramki pokazują zdolności biznesowe."
 description: "Krajobraz aplikacji skupiony na jednej aplikacji, narysowany z arkusza kalkulacyjnego w stylu LeanIX rekurencyjnym zapytaniem WITH: aplikacje powyżej i poniżej, obiekty danych na ich interfejsach i ramki dla zdolności biznesowych, z jego grafem wiedzy."
 thumbnail: /examples/application-landscape-from-leanix/thumbnail.webp
-order: 9
+order: 6
 facts:
   - "10 aplikacji, 10 obiektów danych, 20 krawędzi"
   - "16 ramek na dwóch poziomach"

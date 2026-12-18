@@ -5,7 +5,7 @@ title: "Tablica kanban z arkusza kalkulacyjnego"
 tagline: "Karteczki Post-it® w kolumnach, z wierszy zadań."
 description: "Tablica kanban z 49 zadaniami w kolumnach To Do, Doing i Done, narysowana układem osage z arkusza kalkulacyjnego, z jej grafem wiedzy."
 thumbnail: /examples/kanban-board/thumbnail.webp
-order: 6
+order: 9
 facts:
   - "49 zadań, 3 kolumny"
   - "5 rodzajów pracy"

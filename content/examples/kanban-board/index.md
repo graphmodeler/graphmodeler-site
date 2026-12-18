@@ -5,7 +5,7 @@ title: "A kanban board from a spreadsheet"
 tagline: "Post-it Notes® in columns, from rows of tasks."
 description: "A kanban board of 49 tasks in To Do, Doing and Done columns, drawn with the osage layout from a spreadsheet, with its Knowledge Graph."
 thumbnail: /examples/kanban-board/thumbnail.webp
-order: 6
+order: 9
 facts:
   - "49 tasks, 3 columns"
   - "5 kinds of work"
