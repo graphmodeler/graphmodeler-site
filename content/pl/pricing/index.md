@@ -1,6 +1,6 @@
 ---
-title: "Ceny i licencje"
-description: "Program Graph Modeler jest bezpłatny do użytku osobistego. Licencja komercyjna kosztuje 99 USD (opłata jednorazowa) i obejmuje 30-dniowy okres zwrotu pieniędzy. Dowiedz się, kto jej potrzebuje i jak działa licencjonowanie zbiorowe."
+title: "Ceny i licencje: 99 USD jednorazowo, bez subskrypcji"
+description: "Oprogramowanie do tworzenia diagramów grafów dla systemów Windows, macOS i Linux. Bezpłatne do użytku osobistego. Licencja komercyjna: 99 USD jednorazowo, bez subskrypcji, zwrot w 30 dni."
 ---
 
 # Ceny
@@ -9,16 +9,17 @@ description: "Program Graph Modeler jest bezpłatny do użytku osobistego. Licen
 To tłumaczenie udostępniamy dla wygody. Wiążąca jest [wersja angielska](/pricing/). W razie rozbieżności pierwszeństwo ma wersja angielska, w zakresie, w jakim pozwala na to prawo.
 :::
 
-Program Graph Modeler™ jest **bezpłatny do użytku osobistego, edukacyjnego, badawczego oraz innych celów niekomercyjnych**. Jeśli korzystasz z niego w celach zawodowych, potrzebujesz licencji komercyjnej. Na [stronie poświęconej licencji](/pl/license/) wyjaśniono, co uznaje się za działalność komercyjną, oraz zamieszczono pełny tekst licencji.
+Program Graph Modeler™ to oprogramowanie do tworzenia diagramów grafów dla systemów Windows, macOS i Linux. Jest **bezpłatny do użytku osobistego, edukacyjnego, badawczego oraz innych celów niekomercyjnych**. Jeśli korzystasz z niego w celach zawodowych, potrzebujesz licencji komercyjnej: **99 USD, opłata jednorazowa, bez subskrypcji**. Na [stronie poświęconej licencji](/pl/license/) wyjaśniono, co uznaje się za działalność komercyjną, oraz zamieszczono pełny tekst licencji.
 
 | | Użytek osobisty | Licencja komercyjna |
 | --- | --- | --- |
-| **Cena** | Bezpłatnie | **99 USD**, opłata jednorazowa |
+| **Cena** | Bezpłatnie | **99 USD**, zakup jednorazowy |
 | **Dla kogo** | Projekty osobiste, nauka, badania, oprogramowanie open source, samokształcenie | Firma, organizacja, konsultant lub wykonawca, projekty dla klientów, wszelkie działania przynoszące dochód |
 | **Ile osób** | Ty | Jedna osoba |
 | **Komputery** | Ile chcesz | Własne komputery tej osoby |
+| **Systemy** | Windows, macOS, Linux | Windows, macOS, Linux |
 | **Funkcje** | Wszystkie | Wszystkie |
-| **Limit czasowy** | Brak | Brak, bez opłaty rocznej |
+| **Limit czasowy** | Brak | Brak: licencja bezterminowa, bez subskrypcji i bez opłaty rocznej |
 | **Zwrot kosztów** | Nie jest potrzebny | Pełny zwrot kosztów w ciągu 30 dni, bez zadawania pytań |
 
 <p><a class="buy-button" href="https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0">Kup licencję komercyjną za 99 USD</a></p>
@@ -31,6 +32,10 @@ Podaj, ile licencji potrzebujesz.
 ## Pytania
 
 **Czy muszę zapłacić, żeby wypróbować program?** Nie. Pobierz go, wypróbuj i zdecyduj później. Pełna wersja jest dostępna od razu, bez zakupu. Na [stronie pobierania](/pl/download/) znajdują się pliki instalacyjne.
+
+**Czy to subskrypcja?** Nie. Licencja komercyjna to jednorazowy zakup za 99 USD. Nie ma opłat miesięcznych ani rocznych i nic się nie odnawia.
+
+**Na jakich komputerach działa program?** W systemach Windows, macOS i Linux. Jedna licencja obejmuje wszystkie własne komputery licencjonowanej osoby, niezależnie od systemu. Na [stronie pobierania](/pl/download/) znajdują się pliki instalacyjne.
 
 **Czy licencja wygasa?** Nie. Płacisz tylko raz, a klucz nie ma daty wygaśnięcia.
 

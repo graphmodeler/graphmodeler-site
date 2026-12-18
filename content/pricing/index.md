@@ -1,20 +1,21 @@
 ---
-title: "Pricing and licenses"
-description: "Graph Modeler is free for personal use. A commercial license is US$99, paid once, with a 30-day refund. See who needs one and how volume licensing works."
+title: "Pricing and licenses: US$99 one-time, no subscription"
+description: "Graph diagramming software for Windows, macOS and Linux. Free for personal use. Commercial license: US$99 one-time, no subscription, 30-day refund."
 ---
 
 # Pricing
 
-Graph Modeler™ is **free for personal, educational, research and other non-commercial use**. If you use it for work, you need a commercial license. The [License page](/license/) says what counts as commercial, and has the full text.
+Graph Modeler™ is graph diagramming software for Windows, macOS and Linux. It is **free for personal, educational, research and other non-commercial use**. If you use it for work, you need a commercial license: **US$99, paid once, with no subscription**. The [License page](/license/) says what counts as commercial, and has the full text.
 
 | | Personal use | Commercial license |
 | --- | --- | --- |
-| **Price** | Free | **US$99**, paid once |
+| **Price** | Free | **US$99**, a one-time purchase |
 | **Who it is for** | Personal projects, study, research, open source, learning | A business, an organization, a consultant or contractor, customer projects, anything that earns money |
 | **How many people** | You | One person |
 | **Computers** | As many as you like | That person's own computers |
+| **Systems** | Windows, macOS, Linux | Windows, macOS, Linux |
 | **Features** | All of them | All of them |
-| **Time limit** | None | None, and no yearly fee |
+| **Time limit** | None | None: a perpetual license, with no subscription and no yearly fee |
 | **Refund** | Not needed | Full refund within 30 days, no questions asked |
 
 <p><a class="buy-button" href="https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0">Buy a commercial license, US$99</a></p>
@@ -28,6 +29,10 @@ Say how many licenses you need.
 
 **Do I have to pay to try it?** No. Download it, use it, and decide later. Nothing is held back until you buy. The [Download page](/download/) has
 the installers.
+
+**Is it a subscription?** No. A commercial license is a one-time purchase of US$99. There is no monthly or yearly fee, and nothing renews.
+
+**Which computers does it run on?** Windows, macOS and Linux. One license covers all of the licensed person's own computers, whatever system each one runs. The [Download page](/download/) has the installers.
 
 **Does the license end?** No. You pay once, and the key has no end date.
 

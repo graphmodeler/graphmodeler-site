@@ -291,6 +291,41 @@ export default defineConfig({
         }),
       ]);
     }
+    // The pricing page states the product, its systems and its two prices in a form a search engine or an AI can read without guessing.
+    // It repeats what the page says, and must change with it.
+    if (pageData.relativePath === 'pricing/index.md' || pageData.relativePath === 'pl/pricing/index.md') {
+      head.push([
+        'script',
+        { type: 'application/ld+json' },
+        JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'SoftwareApplication',
+          name: 'Graph Modeler',
+          url: `${SITE}/`,
+          description: isPolish
+            ? 'Oprogramowanie do tworzenia diagramów grafów i grafów wiedzy ze skoroszytu, pliku CSV lub bazy danych, rysowanych przez Graphviz.'
+            : 'Graph diagramming software that turns a spreadsheet, CSV file or database into Graphviz diagrams and Knowledge Graphs.',
+          applicationCategory: 'DeveloperApplication',
+          operatingSystem: 'Windows, macOS, Linux',
+          offers: [
+            {
+              '@type': 'Offer',
+              name: isPolish ? 'Użytek osobisty i niekomercyjny' : 'Personal and non-commercial use',
+              price: '0',
+              priceCurrency: 'USD',
+              url: `${SITE}${isPolish ? '/pl' : ''}/pricing/`,
+            },
+            {
+              '@type': 'Offer',
+              name: isPolish ? 'Licencja komercyjna, jednorazowo, bez subskrypcji' : 'Commercial license, one-time, no subscription',
+              price: '99',
+              priceCurrency: 'USD',
+              url: `${SITE}${isPolish ? '/pl' : ''}/pricing/`,
+            },
+          ],
+        }),
+      ]);
+    }
     return head;
   },
 
