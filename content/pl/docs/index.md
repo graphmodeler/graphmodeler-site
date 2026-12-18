@@ -62,6 +62,7 @@ Okno ma trzy części, a każda ma własne strony.
 - [Graf z pliku CSV](/pl/docs/from-csv/): narysuj graf z pliku z połączeniami bez pisania kodu i opublikuj go.
 - [Graf z arkusza Excel](/pl/docs/from-spreadsheet/): zamień arkusz z osobami i ich przełożonymi, albo wiersze wskazujące na siebie nawzajem, w graf.
 - [Graf z bazy danych SQLite](/pl/docs/from-sqlite/): połącz tabele bazy danych albo uruchom dowolne zapytanie SQL i narysuj wynik jako graf.
+- [Graf wiedzy z arkusza](/pl/docs/from-spreadsheet-to-knowledge-graph/): zamień wiersze skoroszytu w graf wiedzy JSON ze stylami i właściwościami.
 - [Przejście z narzędzia Excel](/pl/docs/from-excel/): dla osób, które znają Relationship Visualizer, zwany też Excel to Graphviz.
 - [Publikowanie](/pl/docs/publishing/): jak nazwa pliku powstaje z prefiksu, szablonu, licznika i stylu oraz czego Publikuj nie nadpisze.
 - [Symbole zastępcze](/pl/docs/placeholders/): słowa w nawiasach klamrowych, takie jak `{label}` i `{rsc}`, zastępowane w etykietach i w SQL, oraz jak tworzyć własne.

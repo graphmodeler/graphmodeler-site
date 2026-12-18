@@ -62,6 +62,7 @@ The window has three parts, and each has its own pages.
 - [Graph from a CSV file](/docs/from-csv/): draw a graph from a file of connections without writing code, and publish it.
 - [Graph from an Excel sheet](/docs/from-spreadsheet/): turn a sheet of people and their managers, or any rows that point at each other, into a graph.
 - [Graph from a SQLite database](/docs/from-sqlite/): join the tables of a database, or run any SQL query, and draw the result as a graph.
+- [Knowledge Graph from a spreadsheet](/docs/from-spreadsheet-to-knowledge-graph/): turn the rows of a workbook into a JSON Knowledge Graph with styles and properties.
 - [Coming from the Excel tool](/docs/from-excel/): for people who know Relationship Visualizer, also called Excel to Graphviz.
 - [Publishing](/docs/publishing/): how a file name is built from the prefix, the template, the counter and the style, and what Publish will not write over.
 - [Placeholders](/docs/placeholders/): the words in braces, such as `{label}` and `{rsc}`, that are replaced in labels and in SQL, and how to make your own.
