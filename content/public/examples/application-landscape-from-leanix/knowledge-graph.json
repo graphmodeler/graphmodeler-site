@@ -1,0 +1,728 @@
+{
+  "format": "RV-KGF",
+  "version": "1.1",
+  "directed": true,
+  "source_workbook": "leanix-example-recursive.json",
+  "view": "All Styles",
+  "export_datetime": "2026-12-17T19:44:11",
+  "styles": {
+    "Data Object Restricted": {
+      "description": "A data object carried by an interface, shown as a cylinder, one per interface. Restricted data, drawn with a red outline.",
+      "type": "node"
+    },
+    "Data Object Internal": {
+      "description": "A data object carried by an interface, shown as a cylinder, one per interface. Internal data, drawn with a gray outline.",
+      "type": "node"
+    },
+    "Data Object Confidential": {
+      "description": "A data object carried by an interface, shown as a cylinder, one per interface. Confidential data, drawn with an orange outline.",
+      "type": "node"
+    },
+    "Data Flow Bidirectional": {
+      "description": "One leg of a two-way interface, to or from its data object node, with a head at each end",
+      "type": "edge"
+    },
+    "Data Flow Unidirectional": {
+      "description": "One leg of a one-way interface, to or from its data object node",
+      "type": "edge"
+    },
+    "subgraph-open": {
+      "description": "Default style for the box that opens a cluster. Here it draws a capability group around its business capabilities",
+      "type": "cluster"
+    },
+    "Capability High": {
+      "description": "A business capability box around the applications that support it. The capability has high maturity, shown by the border color.",
+      "type": "cluster"
+    },
+    "Downstream Application Active": {
+      "description": "An application that receives data from the selected application, directly or through other applications. Lifecycle: Active, in service, drawn with the normal border.",
+      "type": "node"
+    },
+    "Upstream and Downstream Application Active": {
+      "description": "An application that is both upstream and downstream of the selected application, because the interfaces form a loop or run both ways. Lifecycle: Active, in service, drawn with the normal border.",
+      "type": "node"
+    },
+    "Capability Medium": {
+      "description": "A business capability box around the applications that support it. The capability has medium maturity, shown by the border color.",
+      "type": "cluster"
+    },
+    "Selected Application Active": {
+      "description": "The application you chose to walk from. Lifecycle: Active, in service, drawn with the normal border.",
+      "type": "node"
+    }
+  },
+  "graph": {
+    "label": {
+      "value": "<b>Application Landscape with focus on Okta Identity Cloud</b><br/><i>Upstream levels = 2, Downstream levels = 2</i><br/><br/>",
+      "type": "html"
+    }
+  },
+  "nodes": [
+    {
+      "id": "INT-102",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Auth Token INT-102, HTTPS REST Restricted, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Short-lived cryptographic access and identity verification token Master source: Okta Identity Cloud.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-106",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Customer Profile INT-106, HTTPS REST Restricted, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Core customer contact details, preferences, and account details Master source: Salesforce CRM.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-109",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Employee Identity INT-109, SAML 2.0 Restricted, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Enterprise directory credentials, roles, and SSO group memberships Master source: Okta Identity Cloud.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-110",
+      "style": "Data Object Internal",
+      "label": {
+        "value": "User Session INT-110, OIDC Internal, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Authenticated session metadata and device login telemetry Master source: Okta Identity Cloud.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-111",
+      "style": "Data Object Confidential",
+      "label": {
+        "value": "Marketing Lead INT-111, HTTPS REST Confidential, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Prospective customer contact record and campaign attribution score Master source: HubSpot Marketing.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-112",
+      "style": "Data Object Confidential",
+      "label": {
+        "value": "Customer Master INT-112, HTTPS REST Confidential, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Golden billing, shipping, and credit terms record for enterprise accounts Master source: SAP S4HANA.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-113",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Employee Record INT-113, HTTPS REST Restricted, GDPR/CPRA",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Employee job title, department, manager hierarchy, and employment status Master source: Workday HCM.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-114",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Payroll Batch INT-114, SFTP File Restricted, SOX",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Encrypted employee compensation, tax witholding, and direct deposit file Master source: Workday HCM.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-121",
+      "style": "Data Object Confidential",
+      "label": {
+        "value": "Opportunity Metrics INT-121, HTTPS Get Confidential, SOX",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Sales stage progression, deal value, and quarterly revenue forecast Master source: Salesforce CRM.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-130",
+      "style": "Data Object Restricted",
+      "label": {
+        "value": "Audit Log INT-130, Syslog TLS Restricted, SOX",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Immutable authentication, privilege escalation, and API access trail Master source: Splunk Enterprise.",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Customer Mobile App",
+      "cluster": "cluster_3",
+      "style": "Upstream and Downstream Application Active",
+      "label": {
+        "value": "Customer Mobile App Tier 1, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Consumer-facing mobile shopping and loyalty application",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 1",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "Elena Rostova"
+      }
+    },
+    {
+      "id": "MuleSoft Anypoint",
+      "cluster": "cluster_16",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "MuleSoft Anypoint Tier 2, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Enterprise API management and integration middleware bus",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 2",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "David Kim"
+      }
+    },
+    {
+      "id": "Okta Identity Cloud",
+      "cluster": "cluster_13",
+      "style": "Selected Application Active",
+      "label": {
+        "value": "Okta Identity Cloud Tier 2, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Single sign-on federation and identity access management",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 2",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "Sarah Jenkins"
+      }
+    },
+    {
+      "id": "Salesforce CRM",
+      "cluster": "cluster_2",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "Salesforce CRM Tier 3, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Core customer relationship management and pipeline platform",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 3",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "Jane Doe"
+      }
+    },
+    {
+      "id": "Workday HCM",
+      "cluster": "cluster_10",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "Workday HCM Tier 3, Active Business Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Enterprise human resources and employee roster suite",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 3",
+        "lifecycle": "Active",
+        "criticality": "Business Critical",
+        "owner": "Emily Chen"
+      }
+    },
+    {
+      "id": "HubSpot Marketing",
+      "cluster": "cluster_4",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "HubSpot Marketing Tier 3, Active Business Operational",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Inbound marketing automation and campaign nurture platform",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 3",
+        "lifecycle": "Active",
+        "criticality": "Business Operational",
+        "owner": "Jane Doe"
+      }
+    },
+    {
+      "id": "SAP S4HANA",
+      "cluster": "cluster_8",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "SAP S4HANA Tier 3, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Central enterprise resource planning and financial core",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 3",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "John Smith"
+      }
+    },
+    {
+      "id": "ADP GlobalView",
+      "cluster": "cluster_11",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "ADP GlobalView Tier 3, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Multi-country payroll processing and tax disbursement engine",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 3",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "Emily Chen"
+      }
+    },
+    {
+      "id": "Snowflake DW",
+      "cluster": "cluster_6",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "Snowflake DW Tier 4, Active Business Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Enterprise cloud analytical data warehouse and BI serving layer",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 4",
+        "lifecycle": "Active",
+        "criticality": "Business Critical",
+        "owner": "Priya Patel"
+      }
+    },
+    {
+      "id": "Splunk Enterprise",
+      "cluster": "cluster_14",
+      "style": "Downstream Application Active",
+      "label": {
+        "value": "Splunk Enterprise Tier 5, Active Mission Critical",
+        "type": "text"
+      },
+      "tooltip": {
+        "value": "Security information, event management, and audit log analytics",
+        "type": "text"
+      },
+      "properties": {
+        "tier": "Tier 5",
+        "lifecycle": "Active",
+        "criticality": "Mission Critical",
+        "owner": "Sarah Jenkins"
+      }
+    },
+    {
+      "id": "cluster_1",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Customer & Channel Management",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_2",
+      "type": "cluster",
+      "cluster": "cluster_1",
+      "style": "Capability High",
+      "label": {
+        "value": "Customer Management High maturity, Differentiating",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_3",
+      "type": "cluster",
+      "cluster": "cluster_1",
+      "style": "Capability High",
+      "label": {
+        "value": "Digital Commerce High maturity, Differentiating",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_4",
+      "type": "cluster",
+      "cluster": "cluster_1",
+      "style": "Capability Medium",
+      "label": {
+        "value": "Marketing Operations Medium maturity, Core",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_5",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Data & Analytics",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_6",
+      "type": "cluster",
+      "cluster": "cluster_5",
+      "style": "Capability High",
+      "label": {
+        "value": "Business Intelligence High maturity, Differentiating",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_7",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Finance & Accounting",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_8",
+      "type": "cluster",
+      "cluster": "cluster_7",
+      "style": "Capability High",
+      "label": {
+        "value": "Financial Accounting High maturity, Core",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_9",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Human Capital Management",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_10",
+      "type": "cluster",
+      "cluster": "cluster_9",
+      "style": "Capability Medium",
+      "label": {
+        "value": "Human Resources Medium maturity, Core",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_11",
+      "type": "cluster",
+      "cluster": "cluster_9",
+      "style": "Capability Medium",
+      "label": {
+        "value": "Payroll Management Medium maturity, Commodity",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_12",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Information Security & Risk",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_13",
+      "type": "cluster",
+      "cluster": "cluster_12",
+      "style": "Capability High",
+      "label": {
+        "value": "Identity and Access High maturity, Core",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_14",
+      "type": "cluster",
+      "cluster": "cluster_12",
+      "style": "Capability High",
+      "label": {
+        "value": "Security Operations High maturity, Core",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_15",
+      "type": "cluster",
+      "style": "subgraph-open",
+      "label": {
+        "value": "Integration & Platform Services",
+        "type": "text"
+      }
+    },
+    {
+      "id": "cluster_16",
+      "type": "cluster",
+      "cluster": "cluster_15",
+      "style": "Capability High",
+      "label": {
+        "value": "Integration Services High maturity, Differentiating",
+        "type": "text"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "Customer Mobile App->INT-102",
+      "source": "Customer Mobile App",
+      "target": "INT-102",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "Mobile App Customer Auth",
+        "type": "text"
+      }
+    },
+    {
+      "id": "MuleSoft Anypoint->INT-106",
+      "source": "MuleSoft Anypoint",
+      "target": "INT-106",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "API Gateway to CRM Lead Sync",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Okta Identity Cloud->INT-109",
+      "source": "Okta Identity Cloud",
+      "target": "INT-109",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SSO Federation to Workday",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Okta Identity Cloud->INT-110",
+      "source": "Okta Identity Cloud",
+      "target": "INT-110",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SSO Federation to Salesforce",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Salesforce CRM->INT-111",
+      "source": "Salesforce CRM",
+      "target": "INT-111",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "CRM to Marketing Automation Sync",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Salesforce CRM->INT-112",
+      "source": "Salesforce CRM",
+      "target": "INT-112",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "CRM Account to ERP Customer Master",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Workday HCM->INT-113",
+      "source": "Workday HCM",
+      "target": "INT-113",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "Workday Employee Roster to ERP",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Workday HCM->INT-114",
+      "source": "Workday HCM",
+      "target": "INT-114",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "Workday Payroll to ADP GlobalView",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Salesforce CRM->INT-121",
+      "source": "Salesforce CRM",
+      "target": "INT-121",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "CRM Pipeline Events to Data Warehouse",
+        "type": "text"
+      }
+    },
+    {
+      "id": "Okta Identity Cloud->INT-130",
+      "source": "Okta Identity Cloud",
+      "target": "INT-130",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SIEM Security Log Aggregation",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-102->Okta Identity Cloud",
+      "source": "INT-102",
+      "target": "Okta Identity Cloud",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "Mobile App Customer Auth",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-106->Salesforce CRM",
+      "source": "INT-106",
+      "target": "Salesforce CRM",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "API Gateway to CRM Lead Sync",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-109->Workday HCM",
+      "source": "INT-109",
+      "target": "Workday HCM",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SSO Federation to Workday",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-110->Salesforce CRM",
+      "source": "INT-110",
+      "target": "Salesforce CRM",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SSO Federation to Salesforce",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-111->HubSpot Marketing",
+      "source": "INT-111",
+      "target": "HubSpot Marketing",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "CRM to Marketing Automation Sync",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-112->SAP S4HANA",
+      "source": "INT-112",
+      "target": "SAP S4HANA",
+      "style": "Data Flow Bidirectional",
+      "tooltip": {
+        "value": "CRM Account to ERP Customer Master",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-113->SAP S4HANA",
+      "source": "INT-113",
+      "target": "SAP S4HANA",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "Workday Employee Roster to ERP",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-114->ADP GlobalView",
+      "source": "INT-114",
+      "target": "ADP GlobalView",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "Workday Payroll to ADP GlobalView",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-121->Snowflake DW",
+      "source": "INT-121",
+      "target": "Snowflake DW",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "CRM Pipeline Events to Data Warehouse",
+        "type": "text"
+      }
+    },
+    {
+      "id": "INT-130->Splunk Enterprise",
+      "source": "INT-130",
+      "target": "Splunk Enterprise",
+      "style": "Data Flow Unidirectional",
+      "tooltip": {
+        "value": "SIEM Security Log Aggregation",
+        "type": "text"
+      }
+    }
+  ]
+}
