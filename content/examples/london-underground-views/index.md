@@ -45,6 +45,7 @@ This is a model of the **London Underground** subway network: its stations, the 
   <img class="shot shot-dark" src="/shots/styles-views-dark.png" alt="The Styles tab in the dark theme: a row for each tube line, with a picture of its colored line, and a column for each view with a tick where the view uses that line">
 
   *The Styles tab: each style is a row and each view is a column. The ticks form a diagonal, because each line's view uses that line.*
+- **Choose the lines from a list.** The second project, `london-underground-using-query-parameters.json`, has no views. Its `{tubelines}` placeholder points to a list of the tube lines read from the spreadsheet, and the [left pane](/docs/left-pane/) shows it as a list where one line, several lines or (All) can be ticked. The choice is written as a comma list such as `DLR,Bakerloo`, which the edge mapping reads with "is one of". This project needs Graph Modeler 1.10.0 or later; the one with views opens in any version.
 - **A title for every view.** The `{view}` placeholder puts the name of the view being drawn on each diagram. See [Placeholders](/docs/placeholders/#the-view-and-the-project).
 - **Clusters.** The stations are grouped by district and by postcode area, in boxes inside boxes. See [Group rows into clusters](/docs/sql-extensions/clusters/).
 - **Short queries.** Three short SQL queries make the model from the spreadsheet: one for the connections, one for the stations and one for the title. See [The SQL tab](/docs/sql/).
@@ -76,8 +77,8 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="94 KB">
-The project, the spreadsheet and the Knowledge Graph of the Jubilee view.
+<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="126 KB">
+Two projects (one with a view for each line, one where lines are chosen from a list), the spreadsheet and the Knowledge Graph of the Jubilee view.
 </ExampleDownload>
 
 If you use Graph Modeler for client work, a [commercial license](/pricing/) is needed; for learning and your own projects it is free.

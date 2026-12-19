@@ -28,7 +28,7 @@ z arkusza. Osoby w pliku są zmyślone.
 ## Najważniejsze cechy
 
 - **Zapytania rekurencyjne.** Zapytanie `WITH RECURSIVE` zaczyna od jednego pracownika i podąża za kolumną przełożonego, do ustawionej głębokości: jedno zapytanie idzie w dół linii podległości, a drugie w górę, i każde tworzy krawędzie i węzły w jednej instrukcji. Narzędzie Excel musiało do tego samego przejścia używać `TREE QUERY`, które nadal tu działa. Zob. [Przechodzenie po drzewie](/pl/docs/sql-extensions/tree-query/).
-- **Symbole zastępcze wybierają, czyj to schemat.** Pracownik oraz to, ile poziomów przejść w górę i w dół, to trzy wartości na początku karty SQL. Zmień je i uruchom SQL ponownie, a schemat będzie schematem innej osoby. Zob. [Symbole zastępcze](/pl/docs/placeholders/).
+- **Symbole zastępcze wybierają, czyj to schemat, z list.** Pracownik, liczba poziomów w górę i w dół oraz to, czy uwzględnić pracowników niebędących liderami (associates), to symbole zastępcze na początku karty SQL. W [lewym panelu](/pl/docs/left-pane/) pracownik to lista liderów zespołów odczytana z arkusza kalkulacyjnego: pokazuje imię i nazwisko ze stanowiskiem, a do zapytania przekazuje identyfikator pracownika. Poziomy oraz TRUE lub FALSE to listy wpisane. Wybierz, naciśnij **Uruchom SQL**, a schemat będzie schematem innej osoby. Zob. [Symbole zastępcze](/pl/docs/placeholders/).
 - **Zespół to jeden węzeł.** Zespół każdego kierownika to jedna ramka, której etykieta wymienia osoby, i tak rysuje go diagram. Zob. [Łączenie wartości](/pl/docs/sql-extensions/concatenate/). W grafie wiedzy to jeden węzeł z długą etykietą, więc program, który pyta, kto podlega kierownikowi, znajduje jeden tekst, a nie węzeł dla każdej osoby.
 
 ```sql
@@ -56,10 +56,10 @@ Zob. [kartę Graf wiedzy](/pl/docs/knowledge-graph/).
 
 ## Pobieranie
 
-<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="108 KB">
+<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="109 KB">
 Projekt, arkusz kalkulacyjny i graf wiedzy.
 </ExampleDownload>
 
-Projekt używa `WITH RECURSIVE`, które wymaga Graph Modeler 1.1.0 lub nowszego.
+Projekt używa `WITH RECURSIVE` i list dla symboli zastępczych, co wymaga Graph Modeler 1.10.0 lub nowszego.
 
 Jeśli używasz Graph Modeler do pracy dla klientów, potrzebna jest [licencja komercyjna](/pl/pricing/); do nauki i własnych projektów jest bezpłatny.

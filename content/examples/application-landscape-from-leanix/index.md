@@ -19,7 +19,7 @@ facts:
 
 <!--
 NOTE FOR THE AUTHOR: the numbers were checked in the Knowledge Graph of the download (Okta Identity Cloud, 2 levels up and 2 down, data objects shown): 36 nodes (10 applications, 10 data objects and 16 boxes: 6 capability groups and 10 capabilities), 20 edges,
-14,837 characters compact (about 4,000 tokens), 6 data objects in style "Data Object Restricted". It needs Graph Modeler 1.9.0 or later.
+14,837 characters compact (about 4,000 tokens), 6 data objects in style "Data Object Restricted". It needs Graph Modeler 1.10.0 or later.
 -->
 
 This is an application landscape centered on one application: the applications that send data to it, the applications that receive data from it, and, for each interface, the data object it carries. Each application sits in a box for the business capability it supports, inside a box for the group of that capability. It is drawn from a spreadsheet laid out like a LeanIX export, with a sheet each for the interfaces, applications, data objects and business capabilities, and any application in the spreadsheet could be the center. The data is made up.
@@ -29,7 +29,7 @@ This is an application landscape centered on one application: the applications t
 ## Key aspects
 
 - **Recursive queries.** One `WITH RECURSIVE` statement starts from the chosen application and follows the provider and consumer columns of the interface sheet, up and down, to levels that are set. An interface that runs both ways counts in both directions, and a loop between applications does not make it run on. See [Walk a tree](/docs/sql-extensions/tree-query/).
-- **Placeholders choose the center.** The application, the levels up and down, and whether the data objects are drawn are four values at the top of the SQL tab. Change them and run the SQL again, and the picture is another application's. See [Placeholders](/docs/placeholders/).
+- **Placeholders choose the center, from lists.** The application, the levels up and down, and whether the data objects are drawn are four placeholders at the top of the SQL tab. In the [left pane](/docs/left-pane/) each one is a list to pick from: the applications are read from the Application sheet of the workbook, and the levels and TRUE or FALSE are typed lists. Choose, press **Run SQL**, and the picture is another application's. The lists are in the Lists section of the Mappings tab. See [Placeholders](/docs/placeholders/) and [The Mappings tab](/docs/mappings/).
 - **The SQL names the style; it does not draw it.** Each row's Style Name is built from its columns, such as `Upstream Application Phase Out` or `Data Object Restricted`, and the colors, borders and shapes belong to those styles in the Styles tab and the Designer. Changing the look never means changing the SQL. See [The Styles tab](/docs/styles/) and [The Designer tab](/docs/designer/).
 - **Boxes from columns.** Two cluster columns put each application in the box of its capability, inside the box of its capability group, with no extra rows to write. See [Group rows into clusters](/docs/sql-extensions/clusters/).
 - **A title from a mapping.** The title above the diagram is a graph mapping that uses the same placeholders. See [The Mappings tab](/docs/mappings/).
@@ -56,11 +56,11 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="49 KB">
+<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="50 KB">
 The project, the spreadsheet, the diagram and the Knowledge Graph.
 </ExampleDownload>
 
-The project needs Graph Modeler 1.9.0 or later.
+The project needs Graph Modeler 1.10.0 or later, because its placeholders pick from lists.
 
 All of the data is synthetic and AI-generated, not copied from any customer system or sample file, and free to use, change and share. Its columns follow the publicly documented SAP LeanIX meta model. The product and vendor names in it, such as SAP, LeanIX, Salesforce and Snowflake, are trademarks of their owners and appear only as illustrative values.
 

@@ -45,6 +45,7 @@ To model sieci **londyńskiego metra** (London Underground): jego stacji, połą
   <img class="shot shot-dark" src="/shots/styles-views-dark.png" alt="Karta Style w ciemnym motywie: wiersz dla każdej linii metra, z obrazkiem jej kolorowej linii, i kolumna dla każdego widoku ze znacznikiem tam, gdzie widok używa danej linii">
 
   *Karta Style: każdy styl to wiersz, a każdy widok to kolumna. Znaczniki tworzą przekątną, bo widok każdej linii używa tej linii.*
+- **Wybór linii z listy.** Drugi projekt, `london-underground-using-query-parameters.json`, nie ma widoków. Jego symbol zastępczy `{tubelines}` wskazuje listę linii metra odczytaną z arkusza kalkulacyjnego, a [lewy panel](/pl/docs/left-pane/) pokazuje ją jako listę, na której można zaznaczyć jedną linię, kilka linii lub (All). Wybór jest zapisywany jako lista rozdzielona przecinkami, na przykład `DLR,Bakerloo`, którą mapowanie krawędzi czyta warunkiem „jest jednym z”. Ten projekt wymaga Graph Modeler 1.10.0 lub nowszego; projekt z widokami otworzy się w każdej wersji.
 - **Tytuł dla każdego widoku.** Symbol zastępczy `{view}` umieszcza na każdym diagramie nazwę rysowanego widoku. Zob. [Symbole zastępcze](/pl/docs/placeholders/#widok-i-projekt).
 - **Klastry.** Stacje są pogrupowane według dzielnicy i obszaru kodu pocztowego, w ramkach wewnątrz ramek. Zob. [Grupowanie wierszy w klastry](/pl/docs/sql-extensions/clusters/).
 - **Krótkie zapytania.** Trzy krótkie zapytania SQL tworzą model z arkusza kalkulacyjnego: jedno dla połączeń, jedno dla stacji i jedno dla tytułu. Zob. [kartę SQL](/pl/docs/sql/).
@@ -76,8 +77,8 @@ Zob. [kartę Graf wiedzy](/pl/docs/knowledge-graph/).
 
 ## Pobieranie
 
-<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="94 KB">
-Projekt, arkusz kalkulacyjny i graf wiedzy widoku Jubilee.
+<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="126 KB">
+Dwa projekty (jeden z widokiem dla każdej linii, drugi z wyborem linii z listy), arkusz kalkulacyjny i graf wiedzy widoku Jubilee.
 </ExampleDownload>
 
 Jeśli używasz Graph Modeler do pracy dla klientów, potrzebna jest [licencja komercyjna](/pl/pricing/); do nauki i własnych projektów jest bezpłatny.

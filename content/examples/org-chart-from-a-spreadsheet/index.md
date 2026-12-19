@@ -28,7 +28,7 @@ spreadsheet could be the center. The people in the file are made up.
 ## Key aspects
 
 - **Recursive queries.** A `WITH RECURSIVE` query starts from one employee and follows the supervisor column, to a depth that is set: one query goes down the reporting lines and one goes up, and each makes the edges and the nodes in one statement. The Excel tool had to use `TREE QUERY` for the same walk, which still works here. See [Walk a tree](/docs/sql-extensions/tree-query/).
-- **Placeholders choose whose chart it is.** The employee, and how many levels to go up and down, are three values at the top of the SQL tab. Change them and run the SQL again, and the chart is another person's. See [Placeholders](/docs/placeholders/).
+- **Placeholders choose whose chart it is, from lists.** The employee, how many levels to go up and down, and whether associates are included are placeholders at the top of the SQL tab. In the [left pane](/docs/left-pane/) the employee is a list of the people leaders, read from the spreadsheet: it shows each name with the job title and passes the employee ID to the query. The levels and TRUE or FALSE are typed lists. Choose, press **Run SQL**, and the chart is another person's. See [Placeholders](/docs/placeholders/).
 - **A team is one node.** Each manager's team is a single box whose label lists the people, which is how the diagram draws it. See [Concatenate values](/docs/sql-extensions/concatenate/). In the Knowledge Graph it is one node with a long label, so a program asking who reports to a manager finds one text and not a node for each person.
 
 ```sql
@@ -56,10 +56,10 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="108 KB">
+<ExampleDownload file="/examples/org-chart-from-a-spreadsheet/org-chart-example.zip" size="109 KB">
 The project, the spreadsheet and the Knowledge Graph.
 </ExampleDownload>
 
-The project uses `WITH RECURSIVE`, which needs Graph Modeler 1.1.0 or later.
+The project uses `WITH RECURSIVE` and lists for its placeholders, which need Graph Modeler 1.10.0 or later.
 
 If you use Graph Modeler for client work, a [commercial license](/pricing/) is needed; for learning and your own projects it is free.
