@@ -7,6 +7,29 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+<!--
+NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link: the Lists and Open Recent
+topics are not written yet, so those items link to the pages that will hold them. A project with a list is a version 2 file that 1.9.0 refuses.
+
+## Wersja 1.10.0 (data do ustalenia w dniu wydania)
+
+**Nowe**
+
+- **Kliknij węzeł, aby zobaczyć model od niego.** Oznacz symbol zastępczy jako ten, który wybiera kliknięcie, na karcie Mapowania albo wierszem komentarza `@click`, a kliknięcie węzła na diagramie ustawia go na nazwę węzła i uruchamia skrypt ponownie, więc możesz poruszać się w górę i w dół schematu organizacyjnego albo od aplikacji do jej sąsiadów. **Wstecz** i **Naprzód** nad diagramem prowadzą z powrotem tą samą drogą. Można klikać wszystkie węzły albo tylko węzły wybranych stylów. Zob. [Klikanie węzłów](/pl/docs/diagram/#klikanie-wezłow) i [Symbole zastępcze](/pl/docs/placeholders/#niech-klikniecie-wybiera-wartosc).
+- **Wybieraj wartość symbolu zastępczego z listy.** Nowe mapowanie **Lista** daje symbolowi zastępczemu jego wybory, odczytane z kolumny pliku danych albo wpisane, na przykład `TRUE, FALSE`. W lewym panelu i w trybie prostym symbol zastępczy pokazuje wtedy listę do wyboru, z polem wyszukiwania, a lista, która pozwala na kilka wartości, ma **Wybierz wszystkie** i **Wyczyść**. Używają jej przykłady: krajobraz aplikacji, schemat organizacyjny i London Underground. Zob. [Symbole zastępcze](/pl/docs/placeholders/) i [Mapowania](/pl/docs/mappings/).
+- **Podpowiedzi są widoczne na karcie Diagram, a łącze w rysunku otwiera się w przeglądarce.** Diagram jest teraz częścią strony programu, rysowaną z oczyszczonej kopii tego, co napisał Graphviz, a nie obrazem. Podpowiedź ustawiona na węźle, krawędzi lub klastrze pojawia się, gdy wskaźnik na niej zatrzyma się, bez potrzeby przetwarzania końcowego SVG. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi) i [Jak pokazywany jest obraz](/pl/docs/diagram/#jak-pokazywany-jest-obraz).
+- **Otwórz ostatnie.** Strzałka obok **Otwórz** i **Plik > Otwórz ostatnie** pokazują dziesięć ostatnio otwartych lub zapisanych projektów. Projekt, którego plik został przeniesiony lub usunięty, jest przekreślony, a **Usuń z listy** go usuwa. **Wyczyść listę ostatnich** opróżnia listę. Zob. [Lewy panel](/pl/docs/left-pane/).
+
+**Zmienione**
+
+- **Tryb prosty pokazuje, gdzie szuka plików z danymi.** Gdy nie wybrano katalogu z danymi, wiersz **Katalog z danymi** pokazuje katalog pliku projektu, a plik, którego nie można znaleźć, jest wymieniony z nazwą i katalogiem. Zob. [Tryb prosty](/pl/docs/simple-mode/).
+- **Tryb prosty pamięta wybory projektu według ścieżki jego pliku,** a nie według nazwy, więc kopia przykładu w innym katalogu ma własne wybory. Wybory zapamiętane w wersji 1.9.0 nie są przenoszone.
+
+**Poprawione**
+
+- **`{name}` napisane w komentarzu wiersza SQL** nie jest już zgłaszane jako niezastąpione, gdy uruchamiasz z wartością wpisaną w lewym panelu.
+-->
+
 ## Wersja 1.9.0 (15 grudnia 2026 r.)
 
 **Nowe**
