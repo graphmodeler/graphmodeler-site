@@ -118,11 +118,7 @@ Three groups, with the same shape. Each says which of the parts of a node, an ed
 | **Force xlabel placement** | Makes sure external labels are drawn. |
 
 - A new project includes the external label of nodes; a saved project keeps its own choice.
-- A tooltip is written to the DOT and to every published SVG, and a browser shows it when the pointer rests on the node.
-
-::: info The Diagram tab cannot show tooltips
-The picture on the Diagram tab is shown as an image, which never shows tooltips. See [Tooltips](/docs/diagram/#tooltips).
-:::
+- A tooltip is written to the DOT and to every published SVG. The Diagram tab shows it, and a browser shows it in a published SVG, when the pointer rests on the item. See [Tooltips](/docs/diagram/#tooltips).
 
 ## Publishing
 

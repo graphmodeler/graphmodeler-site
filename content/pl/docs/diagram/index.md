@@ -111,6 +111,16 @@ pliku obrazu w innym programie.
 
 Obraz leży na szarym tle tak, jak narysował go Graphviz, bez niczego dodanego wokół.
 
+### Jak pokazywany jest obraz
+
+Obraz jest częścią strony programu, a nie grafiką, dlatego widać na nim [podpowiedzi](#podpowiedzi), a [kliknięcie](#klikanie-wezłow) może wybrać węzeł. Jest pokazywany z oczyszczonej kopii tego, co napisał Graphviz:
+
+- Skrypty oraz style, które sięgają poza obraz, są usuwane.
+- Łącze zostaje tylko wtedy, gdy prowadzi do strony internetowej lub adresu e-mail, a kliknięcie go otwiera je w przeglądarce.
+- Obraz wewnątrz zostaje tylko wtedy, gdy program umieścił go tam jako dane, tak jak robi to dla plików obrazów Twojego projektu.
+- Nic się nie zmienia w kodzie DOT, w publikowanych plikach ani w projekcie. Oczyszczanie dotyczy tylko tego, co jest na ekranie.
+- Gdy włączone jest [przetwarzanie końcowe SVG](/pl/docs/svg/), diagram jest pokazywany jako strona utworzona przez reguły, we własnej ramce, aby ich skrypty mogły działać.
+
 Pasek u dołu karty podaje, który Graphviz narysował obraz, chyba że wyłączono to na karcie [Ustawienia](/pl/docs/settings/#na-tym-komputerze).
 
 Gdy rysowanie trwa dłużej niż sekundę, pasek podaje też, który silnik układu rysuje i od ilu sekund, oraz ma przycisk **Zatrzymaj**. Układ tysięcy węzłów może trwać minuty w niektórych silnikach. **Zatrzymaj** kończy rysowanie, pasek podaje **Rysowanie zatrzymane**, a poprzedni obraz zostaje, przyciemniony, aż następna zmiana narysuje nowy.
@@ -144,19 +154,10 @@ Węzła nie można jeszcze wybrać klawiaturą. Wpisz zamiast tego wartość w l
 
 ## Podpowiedzi
 
-Podpowiedź nadana węzłowi, krawędzi lub klastrowi jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Otwórz opublikowany plik w przeglądarce, a
-podpowiedź pojawi się, gdy wskaźnik zatrzyma się na elemencie.
+Podpowiedź nadana węzłowi, krawędzi lub klastrowi jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Na tej karcie pojawia się, gdy wskaźnik
+zatrzyma się na elemencie, więc możesz ją czytać podczas pracy. W opublikowanym pliku pojawia się po otwarciu go w przeglądarce.
 
-Obraz na tej karcie ich nie pokazuje. Jest wyświetlany jako obraz, co jest sposobem na pokazanie SVG z gwarancją, że żaden skrypt
-w nim nie zostanie uruchomiony, a przeglądarka nigdy nie pokazuje podpowiedzi dla zawartości obrazu.
-
-::: tip Aby widzieć podpowiedzi podczas pracy
-Włącz [przetwarzanie końcowe SVG](/pl/docs/svg/). Diagram jest wtedy pokazywany jako aktywna strona, więc jego podpowiedzi się pojawiają.
-:::
-
-::: warning Tylko dla reguł, którym ufasz
-Włączaj przetwarzanie końcowe SVG tylko dla reguł, którym ufasz; [strona SVG](/pl/docs/svg/) wyjaśnia dlaczego.
-:::
+- Pokazywane są tu tylko podpowiedzi, które ustawiłeś. Zwykła nazwa, którą przeglądarka pokazuje dla elementu bez podpowiedzi, na przykład `Baker Street--Bond Street` dla krawędzi, jest w opublikowanym pliku SVG, a nie na tej karcie.
 
 Pola **Uwzględniaj podpowiedź** na karcie [Ustawienia](/pl/docs/settings/) decydują, czy podpowiedzi są w ogóle zapisywane.
 

@@ -29,8 +29,9 @@ A project file carries its own rules, and a project that someone else gave you c
 That is why the box starts off every time a project is opened.
 :::
 
-Turning it on also changes how the Diagram tab shows the picture. Without it the picture is an image, and an image cannot show tooltips; with it the
-diagram is a live page, so a tooltip appears when the pointer rests on an item. See [Tooltips](/docs/diagram/#tooltips).
+Turning it on also changes how the Diagram tab shows the picture. Without it the picture is part of the program's page, cleaned of scripts, and
+tooltips and clicks work. With it the diagram is shown as the page the rules made, in a frame of its own, so that the scripts they add can run. See
+[How the picture is shown](/docs/diagram/#how-the-picture-is-shown).
 
 ## The rules
 

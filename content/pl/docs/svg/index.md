@@ -29,8 +29,9 @@ Plik projektu zawiera własne reguły, a projekt, który dał Ci ktoś inny, mo�
 Dlatego pole jest wyłączone za każdym razem, gdy projekt jest otwierany.
 :::
 
-Włączenie go zmienia też sposób, w jaki karta Diagram pokazuje obraz. Bez niego obraz jest wyświetlany jako obraz, a obraz nie może pokazywać podpowiedzi; z nim
-diagram jest aktywną stroną, więc podpowiedź pojawia się, gdy wskaźnik zatrzyma się na elemencie. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi).
+Włączenie go zmienia też sposób, w jaki karta Diagram pokazuje obraz. Bez niego obraz jest częścią strony programu, oczyszczoną ze skryptów, a podpowiedzi i kliknięcia
+działają. Z nim diagram jest pokazywany jako strona utworzona przez reguły, we własnej ramce, aby dodane przez nie skrypty mogły działać. Zob.
+[Jak pokazywany jest obraz](/pl/docs/diagram/#jak-pokazywany-jest-obraz).
 
 ## Reguły
 

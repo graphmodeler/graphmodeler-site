@@ -118,11 +118,7 @@ Trzy grupy o tym samym kształcie. Każda mówi, które części węzła, krawę
 | **Wymuś umieszczenie xlabel** | Sprawia, że etykiety zewnętrzne są rysowane. |
 
 - Nowy projekt uwzględnia etykietę zewnętrzną węzłów; zapisany projekt zachowuje własny wybór.
-- Podpowiedź jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG, a przeglądarka pokazuje ją, gdy wskaźnik zatrzyma się na węźle.
-
-::: info Karta Diagram nie pokazuje podpowiedzi
-Obraz na karcie Diagram jest wyświetlany jako obraz, który nigdy nie pokazuje podpowiedzi. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi).
-:::
+- Podpowiedź jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Pokazuje ją karta Diagram, a w opublikowanym pliku SVG przeglądarka, gdy wskaźnik zatrzyma się na elemencie. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi).
 
 ## Publikowanie
 

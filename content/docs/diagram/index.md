@@ -112,6 +112,16 @@ edited in another program.
 
 The picture lies on a gray canvas as Graphviz drew it, with nothing added around it.
 
+### How the picture is shown
+
+The picture is part of the program's page, not an image, which is why [tooltips](#tooltips) show on it and a [click](#clicking-a-node) can choose a node. It is shown from a cleaned copy of what Graphviz wrote:
+
+- Scripts, and styles that reach outside the picture, are taken out.
+- A link stays only if it goes to a web page or a mail address, and clicking it opens it in your web browser.
+- A picture inside it stays only if the program put it there as data, as it does for the image files of your project.
+- Nothing changes in the DOT, in the files you publish or in the project. The cleaning is only for what is on the screen.
+- With [SVG post-processing](/docs/svg/) on, the diagram is shown as the page the rules made, in a frame of its own, so that their scripts can run.
+
 A strip along the bottom of the tab says which Graphviz drew it, unless that is turned off in [Settings](/docs/settings/#on-this-computer).
 
 When a drawing takes longer than a second, the strip also says which layout engine is drawing and for how many seconds, and it has a **Stop** button. A layout of
@@ -147,19 +157,10 @@ A node cannot be chosen with the keyboard yet. Type a value in the left pane ins
 
 ## Tooltips
 
-A tooltip you give a node, an edge or a cluster is written into the DOT, and into every SVG you publish. Open the published file in a browser and
-the tooltip appears when the pointer rests on the item.
+A tooltip you give a node, an edge or a cluster is written into the DOT, and into every SVG you publish. On this tab it appears when the pointer
+rests on the item, so you can read it while you work. In a published file it appears when you open the file in a browser.
 
-The picture on this tab does not show them. It is displayed as an image, which is the way to show an SVG with a guarantee that no script
-in it can run, and a browser never shows tooltips for what is inside an image.
-
-::: tip To see tooltips while you work
-Turn on [SVG post-processing](/docs/svg/). The diagram is then shown as a live page, so its tooltips appear.
-:::
-
-::: warning Only for rules you trust
-Turn SVG post-processing on only for rules you trust; the [SVG page](/docs/svg/) says why.
-:::
+- Only the tooltips you set are shown here. The plain name that a browser shows for an item that has none, such as `Baker Street--Bond Street` for an edge, is in a published SVG and not on this tab.
 
 The **Include Tooltip** boxes in [Settings](/docs/settings/) decide whether tooltips are written at all.
 

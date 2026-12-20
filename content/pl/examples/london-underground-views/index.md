@@ -61,7 +61,7 @@ To model sieci **londyńskiego metra** (London Underground): jego stacji, połą
   - Podpowiedzi **linii** pokazują `from station` i `to station`.
   - Podpowiedzi **klastrów** pokazują region geograficzny użyty do grupowania.
 
-  Podpowiedzi pojawiają się tylko wtedy, gdy graf jest publikowany jako **SVG**. Aby zobaczyć podpowiedzi, wybierz `svg` jako **Format** w [Ustawieniach](/pl/docs/settings/#publikowanie), zanim naciśniesz **Publikuj** w lewym panelu.
+  Zatrzymaj wskaźnik na stacji, przesiadce lub dzielnicy na karcie **Diagram**, aby przeczytać jej podpowiedź. Są też w opublikowanym pliku: wybierz `svg` jako **Format** w [Ustawieniach](/pl/docs/settings/#publikowanie), zanim naciśniesz **Publikuj** w lewym panelu, i otwórz plik w przeglądarce.
 
   > [!NOTE] Dlaczego podpowiedzi mają znaczenie
   > Duże diagramy sieci mogą być wizualnie gęste, zwłaszcza gdy wiele linii i stacji na siebie zachodzi. Podpowiedzi to lekki sposób na pokazanie najważniejszych szczegółów bez zaśmiecania mapy. Pozwalają odkrywać stacje, przesiadki, linie i regiony pocztowe bezpośrednio w pliku SVG, dając kontekst na żądanie, a diagram pozostaje przejrzysty i czytelny.
