@@ -372,6 +372,7 @@ The name can then be used in braces, such as `{year}`, in a filter value and in 
 | **Value** | Used when the script runs. |
 | **Prompt** | A sentence that says what the value is, such as "Start from employee ID". It is written as a `--` comment above the line, and leaving it empty shows the name. |
 
+- **Clicking a node in the diagram chooses this** lets a click on a node of the diagram set the value and run the script again. Choose **All nodes**, or **Only nodes of these styles** and tick the styles. Only one placeholder can have it. See [Let a click choose the value](/docs/placeholders/#let-a-click-choose-the-value).
 - A new placeholder goes at the **top** of the script, because only the lines after it see the value. Move it with the buttons if you want it elsewhere.
 - A placeholder written by hand on the SQL tab is in the list too, and can be edited here.
 

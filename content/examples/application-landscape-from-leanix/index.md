@@ -30,6 +30,7 @@ This is an application landscape centered on one application: the applications t
 
 - **Recursive queries.** One `WITH RECURSIVE` statement starts from the chosen application and follows the provider and consumer columns of the interface sheet, up and down, to levels that are set. An interface that runs both ways counts in both directions, and a loop between applications does not make it run on. See [Walk a tree](/docs/sql-extensions/tree-query/).
 - **Placeholders choose the center, from lists.** The application, the levels up and down, and whether the data objects are drawn are four placeholders at the top of the SQL tab. In the [left pane](/docs/left-pane/) each one is a list to pick from: the applications are read from the Application sheet of the workbook, and the levels and TRUE or FALSE are typed lists. Choose, press **Run SQL**, and the picture is another application's. The lists are in the Lists section of the Mappings tab. See [Placeholders](/docs/placeholders/) and [The Mappings tab](/docs/mappings/).
+- **Click to move around.** On the Diagram tab, click an application and the landscape is drawn again from it, with **Back** and **Forward** to retrace your steps. The application placeholder is marked with a `-- @click` line for the styles of the applications, so a click on a data object does nothing. See [Clicking a node](/docs/diagram/#clicking-a-node).
 - **The SQL names the style; it does not draw it.** Each row's Style Name is built from its columns, such as `Upstream Application Phase Out` or `Data Object Restricted`, and the colors, borders and shapes belong to those styles in the Styles tab and the Designer. Changing the look never means changing the SQL. See [The Styles tab](/docs/styles/) and [The Designer tab](/docs/designer/).
 - **Boxes from columns.** Two cluster columns put each application in the box of its capability, inside the box of its capability group, with no extra rows to write. See [Group rows into clusters](/docs/sql-extensions/clusters/).
 - **A title from a mapping.** The title above the diagram is a graph mapping that uses the same placeholders. See [The Mappings tab](/docs/mappings/).
@@ -56,7 +57,7 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="50 KB">
+<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="51 KB">
 The project, the spreadsheet, the diagram and the Knowledge Graph.
 </ExampleDownload>
 

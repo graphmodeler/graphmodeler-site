@@ -45,6 +45,7 @@ without opening the pane. See [Narrowing the pane](/docs/left-pane/#narrowing-th
 
 - A model whose script ends with `PREVIEW AS KNOWLEDGE GRAPH` shows the **Knowledge Graph** tab instead.
 - Press **Enter** in a parameter box to run it from the keyboard.
+- If the author made it possible, click a node of the diagram to see the model from that node, and use **Back** and **Forward** above the diagram to return. See [Clicking a node](/docs/diagram/#clicking-a-node).
 
 ::: info A run does not change the project
 A run replaces the rows of the graph, and the project does not count as changed: nothing is saved or marked as unsaved, so closing the program asks nothing.

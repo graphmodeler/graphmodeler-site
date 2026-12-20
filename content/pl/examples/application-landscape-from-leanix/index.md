@@ -29,6 +29,7 @@ To krajobraz aplikacji skupiony na jednej aplikacji: aplikacje, które wysyłaj�
 ## Najważniejsze cechy
 
 - **Zapytania rekurencyjne.** Jedna instrukcja `WITH RECURSIVE` zaczyna od wybranej aplikacji i podąża za kolumnami dostawcy i odbiorcy w arkuszu interfejsów, w górę i w dół, do ustawionych poziomów. Interfejs, który działa w obie strony, liczy się w obu kierunkach, a pętla między aplikacjami nie sprawia, że przejście trwa bez końca. Zob. [Przechodzenie po drzewie](/pl/docs/sql-extensions/tree-query/).
+- **Kliknij, aby się przemieszczać.** Na karcie Diagram kliknij aplikację, a obraz zostanie narysowany od nowa, od niej, a przyciski **Wstecz** i **Naprzód** pozwolą wrócić tą samą drogą. Symbol zastępczy z aplikacją ma wiersz `-- @click` dla stylów aplikacji, więc kliknięcie obiektu danych nic nie robi. Zob. [Klikanie węzłów](/pl/docs/diagram/#klikanie-wezłow).
 - **Symbole zastępcze wybierają środek, z list.** Aplikacja, liczba poziomów w górę i w dół oraz to, czy rysować obiekty danych, to cztery symbole zastępcze na początku karty SQL. W [lewym panelu](/pl/docs/left-pane/) każdy z nich jest listą do wyboru: aplikacje są odczytywane z arkusza Application pliku z danymi, a poziomy oraz TRUE lub FALSE to listy wpisane. Wybierz, naciśnij **Uruchom SQL**, a obraz będzie obrazem innej aplikacji. Listy są w sekcji Listy karty Mapowania. Zob. [Symbole zastępcze](/pl/docs/placeholders/) i [kartę Mapowania](/pl/docs/mappings/).
 - **SQL nazywa styl, ale go nie rysuje.** Nazwa stylu każdego wiersza jest składana z jego kolumn, na przykład `Upstream Application Phase Out` albo `Data Object Restricted`, a kolory, obramowania i kształty należą do tych stylów na karcie Style i na karcie Projektant stylów. Zmiana wyglądu nigdy nie oznacza zmiany SQL. Zob. [kartę Style](/pl/docs/styles/) i [kartę Projektant stylów](/pl/docs/designer/).
 - **Ramki z kolumn.** Dwie kolumny klastrów umieszczają każdą aplikację w ramce jej zdolności, wewnątrz ramki grupy zdolności, bez dodatkowych wierszy do napisania. Zob. [Grupowanie wierszy w klastry](/pl/docs/sql-extensions/clusters/).
@@ -56,7 +57,7 @@ Zob. [kartę Graf wiedzy](/pl/docs/knowledge-graph/).
 
 ## Pobieranie
 
-<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="50 KB">
+<ExampleDownload file="/examples/application-landscape-from-leanix/leanix-example.zip" size="51 KB">
 Projekt, arkusz kalkulacyjny, diagram i graf wiedzy.
 </ExampleDownload>
 

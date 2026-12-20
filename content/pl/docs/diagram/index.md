@@ -124,6 +124,24 @@ Gdy rysowanie trwa dłużej niż sekundę, pasek podaje też, który silnik ukł
 W każdym przypadku pełne komunikaty są w lewym panelu. Gdy w grupie **Rozwiązywanie problemów** na karcie Ustawienia włączone są **Szczegółowe komunikaty Graphviz**, Graphviz
 opisuje wszystko, co robi, co może oznaczać setki wierszy, więc lista się przewija.
 
+## Klikanie węzłów
+
+Po modelu można się poruszać, klikając. Gdy jego skrypt ma symbol zastępczy, który wybiera kliknięcie, kliknięcie węzła ustawia ten symbol zastępczy na nazwę węzła i uruchamia skrypt ponownie, więc diagram jest rysowany od klikniętego węzła. Na schemacie organizacyjnym kliknięcie przesuwa się w górę i w dół linii podległości, a w krajobrazie aplikacji przechodzi do aplikacji powyżej i poniżej klikniętej.
+
+- Węzeł, który można kliknąć, pokazuje wskaźnik, a gdy wskaźnik myszy jest na nim, delikatną poświatę. Jeśli model wybrał tylko niektóre style, węzły pozostałych stylów tego nie mają.
+- Skrypt jest uruchamiany tak samo jak przez **Uruchom SQL**. Jeśli część wierszy wpisałeś sam, program najpierw pyta, tak jak przy **Uruchom SQL**, a **Cofnij** je przywraca. W [trybie prostym](/pl/docs/simple-mode/) nic w projekcie się nie zmienia.
+- **Wstecz** i **Naprzód**, w grupie **Przeglądaj** za powiększeniem, przechodzą do węzła klikniętego wcześniej i do następnego. Pokazują się tylko wtedy, gdy model ma symbol zastępczy wybierany kliknięciem.
+- Wartość wpisana w lewym panelu albo inny projekt zaczyna ścieżkę od nowa.
+- Kliknięcie, które nie znajduje wierszy, mówi o tym pod diagramem: **Brak wierszy dla** nazwy węzła.
+- Kliknięcie w trakcie uruchomienia jest pomijane, tak samo jak kliknięcie węzła, od którego diagram jest już narysowany.
+- Węzeł, który ma łącze, przechodzi do swojego łącza i nie jest wybierany.
+
+Kliknięcie zmienia wartość symbolu zastępczego, tego samego, który pokazuje lewy panel, i nic więcej. Kod DOT i publikowane pliki są takie same, jakbyś wpisał wartość. Autor modelu ustawia to według strony [Symbole zastępcze](/pl/docs/placeholders/#niech-klikniecie-wybiera-wartosc).
+
+::: info Tylko myszą
+Węzła nie można jeszcze wybrać klawiaturą. Wpisz zamiast tego wartość w lewym panelu.
+:::
+
 ## Podpowiedzi
 
 Podpowiedź nadana węzłowi, krawędzi lub klastrowi jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Otwórz opublikowany plik w przeglądarce, a

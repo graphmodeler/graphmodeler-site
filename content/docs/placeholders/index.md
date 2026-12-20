@@ -160,6 +160,25 @@ Write the value as the query needs it: `'West'` with its quotes for a text value
 - A later `SET PLACEHOLDER` with the same name replaces the value for the lines that follow it.
 - Placeholders you define work in queries, not in the values the queries return.
 
+### Let a click choose the value
+
+A placeholder can be marked so that a click on a node of the diagram chooses its value. The click sets the placeholder to the node's name, the text in the **Item** column of its row, and runs the script again. This is how a person walks along an organization chart, or from one application to its neighbors, without typing anything.
+
+On the [Mappings](/docs/mappings/#placeholders) tab, tick **Clicking a node in the diagram chooses this**, and choose **All nodes**, or **Only nodes of these styles** and tick the styles. The form writes one more comment line above the placeholder:
+
+```sql
+-- Employee:
+-- @click Department,Department Above,Department Below
+SET PLACEHOLDER id_number = EID-0589
+```
+
+`-- @click` alone means every node. After it, the styles are separated by commas, and a style name that has a comma in it is written in double quotes.
+
+- Only one placeholder in a script can be chosen by a click. A second one is refused when it is saved.
+- The value is the node's name, the same text that is typed in the left pane for it, so a query that looks the name up in the data finds the node again.
+- A script that finds nothing for a name makes no rows, and the diagram says so. Choose only the styles whose names the script can look up, so that a click on anything else does nothing.
+- See [the Diagram tab](/docs/diagram/#clicking-a-node) for what the person who clicks sees.
+
 ### Other places that use them
 
 | Where | What it does |
@@ -167,3 +186,4 @@ Write the value as the query needs it: `'West'` with its quotes for a text value
 | The [Mappings](/docs/mappings/#placeholders) tab | Writes a `SET PLACEHOLDER` line from a form, with a prompt in a comment above it. A filter there can use a placeholder as its value. |
 | The [left pane](/docs/left-pane/#parameters) | Shows a box for each of your own placeholders, so you can try a value and run the script without leaving the tab you are on. |
 | [Simple mode](/docs/simple-mode/) | The same boxes are how a person who only runs the model gives its values. |
+| The [Diagram](/docs/diagram/#clicking-a-node) tab | A click on a node can choose the value, with Back and Forward to walk along the nodes. See [Let a click choose the value](#let-a-click-choose-the-value). |

@@ -373,6 +373,7 @@ Nazwy można potem używać w nawiasach klamrowych, na przykład `{year}`, w war
 | **Wartość** | Używana podczas uruchamiania skryptu. |
 | **Pytanie** | Zdanie, które mówi, czym jest wartość, na przykład „Zacznij od identyfikatora pracownika”. Jest zapisywane jako komentarz `--` nad wierszem, a gdy jest puste, pokazywana jest nazwa. |
 
+- **Kliknięcie węzła na diagramie wybiera tę wartość** pozwala, aby kliknięcie węzła na diagramie ustawiło wartość i uruchomiło skrypt ponownie. Wybierz **Wszystkie węzły** albo **Tylko węzły tych stylów** i zaznacz style. Tylko jeden symbol zastępczy może to mieć. Zob. [Niech kliknięcie wybiera wartość](/pl/docs/placeholders/#niech-klikniecie-wybiera-wartosc).
 - Nowy symbol zastępczy trafia na **początek** skryptu, ponieważ wartość widzą tylko wiersze po nim. Przesuń go przyciskami, jeśli ma być gdzie indziej.
 - Symbol zastępczy napisany ręcznie na karcie SQL też jest na liście i można go tutaj edytować.
 

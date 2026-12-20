@@ -127,6 +127,24 @@ the next change draws a new one.
 Either way, the full messages are in the left pane. With **Graphviz verbose messages** on in the Troubleshooting part of Settings, Graphviz
 describes everything it does, which can be hundreds of lines, so the list scrolls.
 
+## Clicking a node
+
+A model can be walked by clicking. When its script has a placeholder that a click chooses, a click on a node sets that placeholder to the node's name and runs the script again, so the diagram is drawn from the node you clicked. On an organization chart a click moves up and down the reporting lines, and on an application landscape it moves to the applications upstream and downstream of the one you clicked.
+
+- A node that can be clicked shows a pointer, and a faint glow when the mouse pointer is on it. If the model chose only some styles, the nodes of the other styles do not.
+- The script runs just as **Run SQL** does. If you typed some of the rows yourself, the program asks first, as it does for **Run SQL**, and **Undo** brings them back. In [Simple mode](/docs/simple-mode/) nothing in the project changes.
+- **Back** and **Forward**, in the group **Explore** after the zoom, go to the node you clicked before and to the next one. They show only when the model has a placeholder that a click chooses.
+- A value typed in the left pane, or another project, starts the trail again.
+- A click that finds no rows says so under the diagram: **No rows were produced for** the name of the node.
+- A click during a run is ignored, and so is a click on the node the diagram is already centered on.
+- A node that has a link goes to its link, and is not chosen.
+
+The click changes the value of the placeholder, the same one the left pane shows, and nothing else. The DOT, and the files you publish, are the same as if you had typed the value. The author of a model sets this up on the [Placeholders](/docs/placeholders/#let-a-click-choose-the-value) page.
+
+::: info Only with the mouse
+A node cannot be chosen with the keyboard yet. Type a value in the left pane instead.
+:::
+
 ## Tooltips
 
 A tooltip you give a node, an edge or a cluster is written into the DOT, and into every SVG you publish. Open the published file in a browser and

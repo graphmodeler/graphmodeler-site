@@ -45,6 +45,7 @@ skoroszytu, bez rozwijania panelu. Zob. [Zwężanie panelu](/pl/docs/left-pane/#
 
 - Model, którego skrypt kończy się wierszem `PREVIEW AS KNOWLEDGE GRAPH`, pokazuje zamiast tego kartę **Graf wiedzy**.
 - Naciśnij **Enter** w polu parametru, aby uruchomić model z klawiatury.
+- Jeśli autor to umożliwił, kliknij węzeł diagramu, aby zobaczyć model od tego węzła, a przyciskami **Wstecz** i **Naprzód** nad diagramem wróć. Zob. [Klikanie węzłów](/pl/docs/diagram/#klikanie-wezłow).
 
 ::: info Uruchomienie nie zmienia projektu
 Uruchomienie zastępuje wiersze grafu, ale projekt nie jest uznawany za zmieniony: nic nie jest zapisywane ani oznaczane jako niezapisane, więc zamknięcie programu o nic nie pyta.

@@ -160,6 +160,25 @@ Zapisz wartość tak, jak potrzebuje jej zapytanie: `'West'` z cudzysłowami dla
 - Późniejszy wiersz `SET PLACEHOLDER` z tą samą nazwą zastępuje wartość dla wierszy, które po nim następują.
 - Zdefiniowane przez Ciebie symbole zastępcze działają w zapytaniach, a nie w wartościach, które zapytania zwracają.
 
+### Niech kliknięcie wybiera wartość
+
+Symbol zastępczy można oznaczyć tak, aby kliknięcie węzła na diagramie wybierało jego wartość. Kliknięcie ustawia symbol zastępczy na nazwę węzła, czyli tekst w kolumnie **Item** jego wiersza, i uruchamia skrypt ponownie. W ten sposób można poruszać się po schemacie organizacyjnym albo przechodzić od aplikacji do jej sąsiadów, nic nie wpisując.
+
+Na karcie [Mapowania](/pl/docs/mappings/#symbole-zastepcze) zaznacz **Kliknięcie węzła na diagramie wybiera tę wartość** i wybierz **Wszystkie węzły** albo **Tylko węzły tych stylów** i zaznacz style. Formularz zapisuje jeszcze jeden wiersz komentarza nad symbolem zastępczym:
+
+```sql
+-- Employee:
+-- @click Department,Department Above,Department Below
+SET PLACEHOLDER id_number = EID-0589
+```
+
+Samo `-- @click` oznacza każdy węzeł. Po nim style są oddzielone przecinkami, a nazwę stylu, która ma w sobie przecinek, zapisuje się w cudzysłowie.
+
+- Kliknięciem może być wybierany tylko jeden symbol zastępczy skryptu. Drugi zostanie odrzucony przy zapisie.
+- Wartością jest nazwa węzła, ten sam tekst, który wpisuje się dla niego w lewym panelu, więc zapytanie, które wyszukuje nazwę w danych, znajduje węzeł ponownie.
+- Skrypt, który nie znajduje niczego dla nazwy, nie tworzy wierszy, a diagram o tym mówi. Wybierz tylko style, których nazwy skrypt potrafi wyszukać, aby kliknięcie czegokolwiek innego nic nie robiło.
+- Zob. [kartę Diagram](/pl/docs/diagram/#klikanie-wezłow), aby dowiedzieć się, co widzi osoba, która klika.
+
 ### Inne miejsca, które ich używają
 
 | Gdzie | Co robi |
@@ -167,3 +186,4 @@ Zapisz wartość tak, jak potrzebuje jej zapytanie: `'West'` z cudzysłowami dla
 | Karta [Mapowania](/pl/docs/mappings/#symbole-zastepcze) | Zapisuje wiersz `SET PLACEHOLDER` z formularza, z pytaniem w komentarzu nad nim. Filtr może tam używać symbolu zastępczego jako wartości. |
 | [Lewy panel](/pl/docs/left-pane/#parametry) | Pokazuje pole dla każdego z Twoich symboli zastępczych, więc możesz wypróbować wartość i uruchomić skrypt bez opuszczania bieżącej karty. |
 | [Tryb prosty](/pl/docs/simple-mode/) | Te same pola są sposobem, w jaki osoba, która tylko uruchamia model, podaje jego wartości. |
+| Karta [Diagram](/pl/docs/diagram/#klikanie-wezłow) | Kliknięcie węzła może wybierać wartość, a przyciski Wstecz i Naprzód prowadzą po klikniętych węzłach. Zob. [Niech kliknięcie wybiera wartość](#niech-klikniecie-wybiera-wartosc). |
