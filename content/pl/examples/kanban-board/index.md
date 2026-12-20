@@ -29,6 +29,7 @@ Zadania to zmyślone dane w arkuszu kalkulacyjnym, jeden wiersz dla każdego zad
 - **Układ osage.** Silnik `osage` Graphviz układa klastry jako ramki i pakuje ich zawartość w wiersze i kolumny, bez rysowania jakichkolwiek krawędzi. Tablica to ramka z trzema ramkami, a każda ramka pakuje swoje karteczki po dwie obok siebie. Zob. [Jednostki i pakowanie](/pl/docs/units-and-packing/#układ-osage-i-klastry).
 - **Klastry z danych.** Każde zadanie ma status, a status jest klastrem, do którego trafia, więc zadanie, które przechodzi z Doing do Done, przenosi się do innej kolumny, gdy tablica zostanie narysowana ponownie. Zob. [Grupowanie wierszy w klastry](/pl/docs/sql-extensions/clusters/).
 - **Kolory ze stylów.** Każdy rodzaj pracy to styl z kolorem wypełnienia i obramowania, a zapytanie wpisuje rodzaj pracy w nazwę stylu każdej karteczki. Zob. [Style](/pl/docs/styles/).
+- **Rodzaje pracy wybierane z listy.** Symbol zastępczy `{worktype}` na początku karty SQL wskazuje listę rodzajów pracy, odczytaną z arkusza kalkulacyjnego, a [lewy panel](/pl/docs/left-pane/) pokazuje ją jako listę, na której można zaznaczyć jeden rodzaj, kilka rodzajów albo (All). Wybór jest zapisywany jako lista rozdzielona przecinkami, na przykład `Bug Fix,Feature Work`, którą odczytuje zapytanie tworzące karteczki, więc tablica pokazuje tylko te karteczki. Wybierz, naciśnij **Uruchom SQL**, a tablica zostanie narysowana ponownie. Zob. [Symbole zastępcze](/pl/docs/placeholders/).
 - **Tekst z kilku kolumn.** Etykieta karteczki powstaje z nazwy, opisu, ważności i identyfikatora zadania, z pogrubieniem, kursywą i podziałami wierszy, a SQL dzieli długie wiersze, aby zmieściły się na karteczce. Zob. [Dzielenie długich etykiet](/pl/docs/sql-extensions/split-labels/).
 
 ## Graf wiedzy
@@ -41,8 +42,10 @@ Zob. [kartę Graf wiedzy](/pl/docs/knowledge-graph/).
 
 ## Pobieranie
 
-<ExampleDownload file="/examples/kanban-board/kanban-example.zip" size="24 KB">
+<ExampleDownload file="/examples/kanban-board/kanban-example.zip" size="31 KB">
 Projekt, arkusz kalkulacyjny i graf wiedzy.
 </ExampleDownload>
+
+Projekt wymaga Graph Modeler 1.10.0 lub nowszego, ponieważ jego symbol zastępczy wybiera z listy.
 
 Zadania to zmyślone dane testowe. Jeśli używasz Graph Modeler do pracy dla klientów, potrzebna jest [licencja komercyjna](/pl/pricing/); do nauki i własnych projektów jest bezpłatny.

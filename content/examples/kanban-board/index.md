@@ -29,6 +29,7 @@ The tasks are made-up data in a spreadsheet, one row for each task.
 - **The osage layout.** Graphviz's `osage` engine lays out clusters as boxes and packs what is inside them into rows and columns, without any edges to draw. The board is a box of three boxes, and each box packs its notes two across. See [Units and packing](/docs/units-and-packing/#the-osage-layout-and-clusters).
 - **Clusters from the data.** Each task has a status, and the status is the cluster it goes into, so a task that moves from Doing to Done moves to another column when the board is drawn again. See [Group rows into clusters](/docs/sql-extensions/clusters/).
 - **Colors from styles.** Every kind of work is a style with a fill and a border color, and the query puts the kind of work in the style name of each note. See [Styles](/docs/styles/).
+- **Choose the kinds of work from a list.** The `{worktype}` placeholder at the top of the SQL tab points to a list of the kinds of work, read from the spreadsheet, and the [left pane](/docs/left-pane/) shows it as a list where one kind, several kinds or (All) can be ticked. The choice is written as a comma list such as `Bug Fix,Feature Work`, which the query on the notes reads, so the board shows only those notes. Choose, press **Run SQL**, and the board is drawn again. See [Placeholders](/docs/placeholders/).
 - **Text made from several columns.** The label of a note is made from the task's name, description, importance and ID, with bold and italic text and line breaks, and the SQL cuts long lines to fit the note. See [Split long labels](/docs/sql-extensions/split-labels/).
 
 ## Knowledge Graph
@@ -41,8 +42,10 @@ See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/kanban-board/kanban-example.zip" size="24 KB">
+<ExampleDownload file="/examples/kanban-board/kanban-example.zip" size="31 KB">
 The project, the spreadsheet and the Knowledge Graph.
 </ExampleDownload>
+
+The project needs Graph Modeler 1.10.0 or later, because its placeholder picks from a list.
 
 The tasks are made-up test data. If you use Graph Modeler for client work, a [commercial license](/pricing/) is needed; for learning and your own projects it is free.
