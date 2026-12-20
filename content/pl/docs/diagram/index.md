@@ -138,6 +138,9 @@ opisuje wszystko, co robi, co może oznaczać setki wierszy, więc lista się pr
 
 Po modelu można się poruszać, klikając. Gdy jego skrypt ma symbol zastępczy, który wybiera kliknięcie, kliknięcie węzła ustawia ten symbol zastępczy na nazwę węzła i uruchamia skrypt ponownie, więc diagram jest rysowany od klikniętego węzła. Na schemacie organizacyjnym kliknięcie przesuwa się w górę i w dół linii podległości, a w krajobrazie aplikacji przechodzi do aplikacji powyżej i poniżej klikniętej.
 
+<img class="shot shot-light" src="/shots/diagram-explore-light.png" alt="Karta Diagram po kliknięciu pracownika schematu organizacyjnego: schemat jest narysowany od tej osoby, a przycisk Wstecz w grupie Przeglądaj jest włączony">
+<img class="shot shot-dark" src="/shots/diagram-explore-dark.png" alt="Karta Diagram po kliknięciu pracownika schematu organizacyjnego, w ciemnym motywie">
+
 - Węzeł, który można kliknąć, pokazuje wskaźnik, a gdy wskaźnik myszy jest na nim, delikatną poświatę. Jeśli model wybrał tylko niektóre style, węzły pozostałych stylów tego nie mają.
 - Skrypt jest uruchamiany tak samo jak przez **Uruchom SQL**. Jeśli część wierszy wpisałeś sam, program najpierw pyta, tak jak przy **Uruchom SQL**, a **Cofnij** je przywraca. W [trybie prostym](/pl/docs/simple-mode/) nic w projekcie się nie zmienia.
 - **Wstecz** i **Naprzód**, w grupie **Przeglądaj** za powiększeniem, przechodzą do węzła klikniętego wcześniej i do następnego. Pokazują się tylko wtedy, gdy model ma symbol zastępczy wybierany kliknięciem.

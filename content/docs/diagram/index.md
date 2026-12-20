@@ -141,6 +141,9 @@ describes everything it does, which can be hundreds of lines, so the list scroll
 
 A model can be walked by clicking. When its script has a placeholder that a click chooses, a click on a node sets that placeholder to the node's name and runs the script again, so the diagram is drawn from the node you clicked. On an organization chart a click moves up and down the reporting lines, and on an application landscape it moves to the applications upstream and downstream of the one you clicked.
 
+<img class="shot shot-light" src="/shots/diagram-explore-light.png" alt="The Diagram tab after a click on an employee of an organization chart: the chart is drawn from that person, and the Back button in the Explore group is on">
+<img class="shot shot-dark" src="/shots/diagram-explore-dark.png" alt="The Diagram tab after a click on an employee of an organization chart, in the dark theme">
+
 - A node that can be clicked shows a pointer, and a faint glow when the mouse pointer is on it. If the model chose only some styles, the nodes of the other styles do not.
 - The script runs just as **Run SQL** does. If you typed some of the rows yourself, the program asks first, as it does for **Run SQL**, and **Undo** brings them back. In [Simple mode](/docs/simple-mode/) nothing in the project changes.
 - **Back** and **Forward**, in the group **Explore** after the zoom, go to the node you clicked before and to the next one. They show only when the model has a placeholder that a click chooses.
