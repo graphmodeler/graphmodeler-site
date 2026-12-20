@@ -160,6 +160,25 @@ Zapisz wartość tak, jak potrzebuje jej zapytanie: `'West'` z cudzysłowami dla
 - Późniejszy wiersz `SET PLACEHOLDER` z tą samą nazwą zastępuje wartość dla wierszy, które po nim następują.
 - Zdefiniowane przez Ciebie symbole zastępcze działają w zapytaniach, a nie w wartościach, które zapytania zwracają.
 
+### Wybór z listy
+
+Symbol zastępczy może wskazywać **listę** opcji, tak że panel po lewej pokazuje je do wyboru zamiast pola do wpisywania. Listę tworzy się na karcie [Mapowania](/pl/docs/mappings/#listy), z kolumny pliku z danymi albo wpisując, a pole **Lista** formularza symbolu zastępczego ją wskazuje. Formularz zapisuje wiersze komentarza nad symbolem zastępczym:
+
+```sql
+-- Aplikacja:
+-- @list Applications
+-- @several
+SET PLACEHOLDER application = Okta Identity Cloud
+```
+
+`@list` podaje nazwę listy, a `@several`, które jest opcjonalne, pozwala wybrać więcej niż jedną opcję. Te dwa wiersze nigdy nie są częścią pytania, które zadaje pole, a dla skryptu są zwykłymi komentarzami, więc symbol zastępczy napisany ręcznie i utworzony w formularzu to to samo.
+
+- Przy jednej wartości wartością jest to, co wybrała osoba.
+- Przy kilku wartością jest lista rozdzielona przecinkami, na przykład `Bakerloo,DLR`, którą czyta filtr ustawiony na „jest jednym z”. Opcja z przecinkiem jest umieszczana w cudzysłowie.
+- Opcja **(All)**, z wpisu `*=(All)`, to wartość `*`, która zostawia każdy wiersz.
+- Wpisana wartość jest przechowywana na komputerze, a wartość, której nie ma już na liście, zostaje, oznaczona **(nie ma na liście)**, i można ją zastąpić.
+- To, co widzi osoba, opisuje [Pole z listą](/pl/docs/left-pane/#pole-z-lista).
+
 ### Niech kliknięcie wybiera wartość
 
 Symbol zastępczy można oznaczyć tak, aby kliknięcie węzła na diagramie wybierało jego wartość. Kliknięcie ustawia symbol zastępczy na nazwę węzła, czyli tekst w kolumnie **Item** jego wiersza, i uruchamia skrypt ponownie. W ten sposób można poruszać się po schemacie organizacyjnym albo przechodzić od aplikacji do jej sąsiadów, nic nie wpisując.

@@ -27,6 +27,12 @@ z ustawieniem **źródła danych**, czyli nazwą pliku i jego katalogu.
 
 Dlatego projekt, który został już uruchomiony, zawiera swój graf bez arkusza kalkulacyjnego.
 
+Projekt zawiera też [listy](/pl/docs/mappings/#listy), które dają symbolowi zastępczemu jego opcje.
+
+::: info Projekt z listą otworzy tylko nowszy program
+Projekt, który ma listę, jest zapisywany w nowszej postaci pliku, a starszy Graph Modeler odmawia jego otwarcia, aby nie zgubić listy. Projekt bez list otwiera się w każdej wersji.
+:::
+
 ::: warning Co nadal może coś zdradzić
 Treść grafu, czyli jego etykiety, podpowiedzi i właściwości, oraz treść SQL: nazwy arkuszy i kolumn, Twoje filtry oraz
 nazwa i ścieżka pliku z danymi.
@@ -73,6 +79,7 @@ Program wymienia je, każdy z jego wierszem na karcie SQL:
 | Plik z katalogiem, na przykład `data\sales.csv` | Katalog wybrany przez odbiorcę go nie dotyczy. |
 | Pełna ścieżka, na przykład `C:\data\sales.csv` | Plik znajdzie się tylko na Twoim komputerze. |
 | Wiersz `SET DATA FILE` | Wiersze po nim czytają jego plik, niezależnie od pliku wybranego przez odbiorcę. |
+| [Lista](/pl/docs/mappings/#listy), która czyta plik z katalogiem lub pełną ścieżką | Osoba, która wybiera plik, jej nie zmienia. Są wypisane pod własnym nagłówkiem, z nazwami list. |
 
 <img class="shot shot-light" src="/shots/sharing-check-light.png" alt="Sprawdzenie przed udostępnieniem z listą wiersza z katalogiem i wiersza z pełną ścieżką">
 <img class="shot shot-dark" src="/shots/sharing-check-dark.png" alt="Sprawdzenie przed udostępnieniem w ciemnym motywie">

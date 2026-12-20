@@ -60,6 +60,7 @@ pokazuje, dopóki nie wpiszesz innej, oraz pytanie, które jest etykietą pola.
 
 Bez pytania etykietą pola jest nazwa symbolu zastępczego, ze spacjami w miejscu podkreśleń.
 
+- Parametr, któremu autor dał [listę](/pl/docs/mappings/#listy), pokazuje opcje do wyboru, tak jak [panel po lewej](/pl/docs/left-pane/#pole-z-lista), zamiast pola do wpisywania.
 - Wpisana przez Ciebie wartość zastępuje wartość autora we wszystkich wierszach skryptu, które ustawiają ten symbol zastępczy.
 - Wartość może zawierać apostrof lub znak &, na przykład `O'Connell` lub `Asia & Europe`, a model nadal się uruchomi. Gdy skrypt umieszcza wartość w cudzysłowie, program zabezpiecza ją.
 - Pole z wartością inną niż wartość modelu ma obok mały przycisk, który przywraca wartość modelu.
@@ -74,6 +75,8 @@ To, o co prosi panel, zależy od tego, jak autor napisał skrypt.
 | **Plik z danymi** | Wiersz skryptu czyta plik wybrany na [karcie SQL](/pl/docs/sql/#jak-wybierany-jest-plik-dla-wiersza). | Wybierz własną kopię przyciskiem katalogu. |
 | **Katalog z danymi** i lista nazw plików | Skrypt podaje nazwy swoich plików, na przykład `sales.csv` i `orders.csv`, bez katalogu. | Wybierz katalog, w którym się znajdują. Każda nazwa jest na liście, a nazwa, której nie ma w katalogu, jest czerwona. |
 | **Pliki stałe** | Wiersz podaje plik z katalogiem lub pełną ścieżką, na przykład `C:\data\sales.csv`. | Nic: są czytane tam, gdzie wskazują. Nazwa, której nie znaleziono, jest czerwona, a jej podpowiedź pokazuje ścieżkę. |
+
+Lista, która czyta plik z danymi, liczy się jak wiersz, który go czyta. Gdy nie podano pliku, czyta wybrany przez Ciebie **Plik z danymi**, a sama nazwa jest szukana w **Katalogu z danymi**, więc panel prosi o nie, zanim opcje będą mogły być pokazane.
 
 ::: warning Uruchom czeka, aż wszystkie pliki zostaną znalezione
 Czerwona nazwa wskazuje brakujący plik. Program nie mówi nic więcej, ponieważ osobą, która może to naprawić, jest autor modelu.

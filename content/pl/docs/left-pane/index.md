@@ -64,7 +64,7 @@ Kropka obok słów **Nazwa projektu** i czerwona kropka na **Zapisz** oznaczają
 | Przycisk | Co robi | Klawisze |
 | --- | --- | --- |
 | **Nowy** | Zaczyna pusty projekt ze stylami, które ma każdy projekt. Jeśli są niezapisane zmiany, aplikacja pyta, zanim je odrzuci. | |
-| **Otwórz** | Otwiera plik projektu. Otwiera też pliki wymiany [narzędzia Excel](/pl/docs/from-excel/). | Ctrl+O |
+| **Otwórz** | Otwiera plik projektu. Otwiera też pliki wymiany [narzędzia Excel](/pl/docs/from-excel/). Strzałka obok niego pokazuje ostatnio otwierane projekty. Zob. [Otwórz ostatnie](#otworz-ostatnie). | Ctrl+O |
 | **Zapisz** | Zapisuje projekt do jego pliku. Za pierwszym razem, a także dla pliku wymiany narzędzia Excel, pyta o nazwę. | Ctrl+S |
 | **Zapisz jako** | Zapisuje projekt do nowego pliku. | Ctrl+Shift+S |
 | **Zapisz kopię do udostępnienia** | Zapisuje kopię dla kogoś innego i pyta, co przekazać. Projekt i jego plik się nie zmieniają. Zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/). | |
@@ -77,6 +77,21 @@ jak przez **Otwórz**, łącznie z wcześniejszym pytaniem o niezapisane zmiany.
 :::
 
 Naraz można upuścić tylko jeden plik i tylko taki, którego nazwa kończy się na `.json`. Pliki wymiany narzędzia Excel też kończą się na `.json` i otwierają się tak samo.
+
+### Otwórz ostatnie
+
+Strzałka obok **Otwórz**, w pełnym panelu i na wąskim pasku, pokazuje listę ostatnich dziesięciu projektów, które otwarto lub zapisano, od najnowszego. Każdy pokazuje nazwę pliku, a pod nią jego katalog, a po zatrzymaniu wskaźnika całą ścieżkę.
+
+<img class="shot shot-light" src="/shots/open-recent-light.png" alt="Lista pod strzałką obok Otwórz: sześć projektów, każdy z katalogiem, jeden z nich przekreślony z napisem Nie znaleziono pliku, a na dole Wyczyść listę ostatnich">
+<img class="shot shot-dark" src="/shots/open-recent-dark.png" alt="Lista ostatnich projektów, w ciemnym motywie">
+
+- Kliknij projekt, aby go otworzyć. Program zadaje to samo pytanie o niezapisane zmiany co **Otwórz**.
+- **Wyczyść listę ostatnich**, na dole, opróżnia listę. Żaden plik projektu nie jest ruszany.
+- Każdy plik jest sprawdzany przy otwieraniu listy. Projekt, którego plik przeniesiono lub usunięto, jest przekreślony i przygaszony, zamiast katalogu ma napis **Nie znaleziono pliku** i się nie otwiera. Zostaje, dopóki go nie usuniesz: kliknij go prawym przyciskiem albo naciśnij **Delete** i wybierz **Usuń z listy**.
+- **Plik > Otwórz ostatnie**, pierwsza pozycja menu Plik, pokazuje tę samą listę, z poleceniem **Wyczyść listę ostatnich**. Bez projektów jest tam napis **Brak ostatnich projektów**. Dwa projekty o tej samej nazwie pliku pokazują swoje katalogi, a projekt, którego pliku już nie ma, jest wyszarzony, bo menu nie może przekreślić nazwy.
+- Działa też w [trybie prostym](/pl/docs/simple-mode/).
+
+Lista jest przechowywana na tym komputerze, w katalogu danych programu, w pliku `recent-projects.json`, który zawiera same ścieżki i nic więcej. Nie jest częścią projektu i nie jest z nim udostępniana.
 
 ### Gdy pliku nie można otworzyć ani zapisać
 
@@ -123,6 +138,20 @@ Projekt bez symboli zastępczych nie ma takiej sekcji.
 - **Aby zmienić wartość podawaną przez skrypt**, zmień sam symbol zastępczy, na [karcie Mapowania](/pl/docs/mappings/#symbole-zastepcze) lub w jego wierszu `SET PLACEHOLDER`. Zapisanie go tam usuwa wpisaną dla niego wartość.
 
 W [trybie prostym](/pl/docs/simple-mode/) te same pola mają za etykiety swoje pytania, a sekcja ma przycisk **Uruchom** tego okna.
+
+### Pole z listą
+
+Symbol zastępczy, który wskazuje [listę](/pl/docs/mappings/#listy), pokazuje jej opcje zamiast pola do wpisywania.
+
+<img class="shot shot-light" src="/shots/list-pick-light.png" alt="Sekcja Parametry z symbolem zastępczym tubelines: na liście opcji zaznaczono Central i DLR, pod polem wyszukiwania z przyciskami Wybierz wszystkie i Wyczyść">
+<img class="shot shot-dark" src="/shots/list-pick-dark.png" alt="Sekcja Parametry z otwartą listą linii metra, w ciemnym motywie">
+
+- **Jedna wartość.** Wpisz coś w polu, aby zawęzić opcje, albo naciśnij strzałkę, aby je zobaczyć. Pole pokazuje to, co widzi osoba, a skrypt dostaje wartość, która za tym stoi.
+- **Kilka wartości.** Przycisk mówi, co wybrano, na przykład `Central, DLR` albo `Wybrano: 3`, i otwiera listę pól do zaznaczenia, z polem **Wyszukaj**, poleceniami **Wybierz wszystkie** i **Wyczyść**. **(All)**, jeśli lista go ma, czyści pozostałe.
+- **Okrągła strzałka** obok listy czytanej z pliku z danymi czyta ją ponownie, gdy plik się zmienił. Lista jest czytana, gdy panel jest pokazany, i ponownie, gdy plik zmieni się na dysku albo wybrano inny plik, nigdy podczas pisania.
+- **Wartość, której nie ma już na liście,** zostaje, oznaczona **(nie ma na liście)**, i można ją zastąpić.
+- **Gdy listy nie można pokazać,** pole do wpisywania zostaje, a pod nim jest wiersz, który mówi dlaczego: listy nie ma w projekcie, brakuje jej pliku lub arkusza albo nie można go przeczytać, nie ma opcji albo pokazano tylko pierwsze 5000 opcji. Lista nigdy nie wstrzymuje uruchomienia.
+- Wybór jest przechowywany na tym komputerze, dla tego pliku, tak jak wpisana wartość.
 
 ## Edycja
 

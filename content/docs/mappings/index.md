@@ -55,6 +55,8 @@ Each row has a handle and three buttons, the same as on the SQL tab:
 - A small link mark after the name of a row means that it clusters together with the mapping above. It is red, with the reason when you rest the pointer on it, when it cannot. See [Cluster together with the mapping above](#cluster-together-with-the-mapping-above).
 - Under the list, a row named **The SQL you are editing** opens a read-only area that shows, in color, the SQL of what the editor holds. It is closed the first time you use the tab, and the app remembers whether you left it open. To read the SQL of another mapping, open it, or look at the [SQL](/docs/sql/) tab, which shows every line.
 
+The lists that give a placeholder its choices are not in it. They have a section of their own under it. See [Lists](#lists).
+
 The list does not show the commands or the lines you wrote by hand. They are on the SQL tab, which also decides which lines run, and which are
 switched off or left out by a filter.
 
@@ -371,12 +373,49 @@ The name can then be used in braces, such as `{year}`, in a filter value and in 
 | --- | --- |
 | **Value** | Used when the script runs. |
 | **Prompt** | A sentence that says what the value is, such as "Start from employee ID". It is written as a `--` comment above the line, and leaving it empty shows the name. |
+| **List** | A list that gives the choices of the placeholder, to pick from in the left pane in place of a box to type in. See [Lists](#lists). |
+| **Allow several values** | Lets the person choose more than one choice from the list. The value is then a comma list, such as `Bakerloo,DLR`, which a filter set to "is one of" reads. |
 
 - **Clicking a node in the diagram chooses this** lets a click on a node of the diagram set the value and run the script again. Choose **All nodes**, or **Only nodes of these styles** and tick the styles. Only one placeholder can have it. See [Let a click choose the value](/docs/placeholders/#let-a-click-choose-the-value).
 - A new placeholder goes at the **top** of the script, because only the lines after it see the value. Move it with the buttons if you want it elsewhere.
 - A placeholder written by hand on the SQL tab is in the list too, and can be edited here.
 
 See [Placeholders](/docs/placeholders/) for how they work.
+
+## Lists
+
+A **list** gives a placeholder its choices. In the [left pane](/docs/left-pane/#a-box-that-has-a-list) and in [Simple mode](/docs/simple-mode/), a placeholder that points to a list shows
+its choices to pick from, in place of a box to type in, so nobody has to type an employee ID or an application name exactly. The person sees a name, and the script gets its value: a list
+can show `Aaden Barber · Service Manager` and pass `EID-0620`.
+
+<img class="shot shot-light" src="/shots/mappings-list-light.png" alt="The Mappings tab with the list People leaders open in the editor: its choices come from the employees sheet, the value is the employee ID, and the display is the name and the job title. The Lists section is under the mappings">
+<img class="shot shot-dark" src="/shots/mappings-list-dark.png" alt="The Mappings tab with the list People leaders open, in the dark theme">
+
+**List**, the last button of the row after **Make:**, makes one. A list has a **Name**, and its choices are either **From data** or **Typed**.
+
+| Choices | Fields | Use it for |
+| --- | --- | --- |
+| **From data** | The file and sheet, with **Change file...**. **Value** is what the script gets, and **Display** is what the person sees; each is made of columns and text, as the fields of a [mapping](#fields-made-of-several-columns) are, and a blank **Display** shows the value. | The employees, the applications or the tube lines of a spreadsheet. |
+| **Typed** | **Entries**, separated by commas, as a validation list in Excel is typed. `TRUE, FALSE` makes two. `1=High, 2=Low` shows **High** and passes `1`. An entry with a comma in it goes in double quotes. | A few fixed choices, such as the levels to go up, or TRUE and FALSE. A typed list needs no data file. |
+
+A list from data has three sections that open, as the editor of a mapping does:
+
+- **Only use some rows** keeps the rows that meet a condition, such as only the people leaders. A list cannot use a placeholder in its filter.
+- **Sort the choices** puts them in the order of a column. With none chosen, they are in the order of their display.
+- **Add entries** puts typed entries **Before** and **After** the choices from the data. `*=(All)` adds a choice that shows **(All)** and passes `*`, which a filter set to "is one of" reads as every row.
+- **The query that reads the choices** shows the SQL, read-only.
+
+Each choice is shown once, however many rows hold it, and a blank one is left out. A very long list shows its first 5,000 choices, and says so.
+
+::: info A list is not part of the script
+A list does not appear on the [SQL](/docs/sql/) tab and does not run with the script. It is kept in a section of its own in the project, and read when the left pane needs its choices.
+:::
+
+- **The Lists section**, under the mappings, holds every list, with the sheet it reads or the number of its entries. Click a row to open it. It is not in the order of the script.
+- **A list has its own file.** With none named, it reads the file the project reads, the one chosen in the **Data source** list, or in Simple mode the one the person chooses. A bare file name is looked for in the data folder, and a full path is read where it says.
+- **To rename a list,** change its **Name** and save. The placeholders that point to it follow, in one step that **Undo** takes back. Two lists cannot have the same name.
+- **To delete a list,** press the minus on its row. If placeholders use it, the program asks first, and they go back to a box to type in.
+- A list is used by a placeholder: choose it in the **List** box of the [placeholder form](#placeholders). See [Choose from a list](/docs/placeholders/#choose-from-a-list).
 
 ## Unsaved changes
 

@@ -64,7 +64,7 @@ A dot beside the words **Project name**, and the red dot on **Save**, mean there
 | Button | What it does | Keys |
 | --- | --- | --- |
 | **New** | Starts an empty project with the styles every project has. If there are unsaved changes, the app asks before it discards them. | |
-| **Open** | Opens a project file. It also opens the exchange files of the [Excel tool](/docs/from-excel/). | Ctrl+O |
+| **Open** | Opens a project file. It also opens the exchange files of the [Excel tool](/docs/from-excel/). The arrow beside it lists the projects you opened lately. See [Open Recent](#open-recent). | Ctrl+O |
 | **Save** | Writes the project to its file. The first time, and for an exchange file of the Excel tool, it asks for a name. | Ctrl+S |
 | **Save as** | Writes the project to a new file. | Ctrl+Shift+S |
 | **Save a copy for sharing** | Writes a copy for someone else, and asks what to give away. The project and its file are not changed. See [Save a copy for sharing](/docs/sharing/). | |
@@ -77,6 +77,21 @@ would with **Open**, including the question about unsaved changes first.
 :::
 
 Only one file at a time can be dropped, and only a file that ends in `.json`. The exchange files of the Excel tool also end in `.json` and open the same way.
+
+### Open Recent
+
+The arrow beside **Open**, in the full pane and in the narrow strip, lists the last ten projects you opened or saved, the newest first. Each shows its file name, with its folder under it, and the whole path when you rest the pointer on it.
+
+<img class="shot shot-light" src="/shots/open-recent-light.png" alt="The list under the arrow beside Open: six projects, each with its folder, one of them struck through with File not found, and Clear Recent at the foot">
+<img class="shot shot-dark" src="/shots/open-recent-dark.png" alt="The list of recent projects, in the dark theme">
+
+- Click a project to open it. The program asks the same question about unsaved changes as **Open** does.
+- **Clear Recent**, at the foot, empties the list. No project file is touched.
+- Each file is looked for when the list opens. A project whose file has been moved or deleted is struck through and softened, says **File not found** in place of its folder, and does not open. It stays until you remove it: right-click it, or press **Delete**, and choose **Remove from list**.
+- **File > Open Recent**, the first item of the File menu, shows the same list, with **Clear Recent**. With no projects it says **No recent projects**. Two projects with the same file name show their folders, and one whose file is gone is grayed out, because a menu cannot strike a name through.
+- It works in [Simple mode](/docs/simple-mode/) too.
+
+The list is kept on this computer, in the program's data folder, in a file called `recent-projects.json` that holds the paths and nothing else. It is not part of a project and is not shared with it.
 
 ### When a file cannot be opened or saved
 
@@ -123,6 +138,20 @@ A project with no placeholders has no such section.
 - **To change the value the script gives**, change the placeholder itself, on the [Mappings tab](/docs/mappings/#placeholders) or in its `SET PLACEHOLDER` line. Saving it there clears the value typed for it.
 
 In [Simple mode](/docs/simple-mode/) the same boxes are labelled with their questions, and the section has the **Run** button of that window.
+
+### A box that has a list
+
+A placeholder that points to a [list](/docs/mappings/#lists) shows its choices in place of a box to type in.
+
+<img class="shot shot-light" src="/shots/list-pick-light.png" alt="The Parameters section with the tube lines placeholder: Central and DLR are ticked in the list of choices, under a search box with Choose all and Clear buttons">
+<img class="shot shot-dark" src="/shots/list-pick-dark.png" alt="The Parameters section with the list of tube lines open, in the dark theme">
+
+- **One value.** Type in the box to narrow the choices, or press the arrow to see them. The box shows what the person sees, and the script gets the value behind it.
+- **Several values.** A button says what is chosen, such as `Central, DLR` or `3 chosen`, and opens a list of boxes to tick, with a **Search** box, **Choose all** and **Clear**. **(All)**, where the list has it, clears the others.
+- **The circular arrow** beside a list read from a data file reads it again, after the file has changed. The list is read when the pane is shown, and again when the file changes on disk or another file is chosen, never as you type.
+- **A value that is no longer in the list** stays, marked **(not in the list)**, and can be replaced.
+- **When the list cannot be shown,** the box to type in stays, with a line under it that says why: the list is not in the project, its file or sheet is missing or cannot be read, it has no choices, or only its first 5,000 choices are shown. A run is never held up by a list.
+- The choice is kept on this computer for this file, as a typed value is.
 
 ## Edit
 

@@ -8,17 +8,16 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
 <!--
-NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link: the Lists and Open Recent
-topics are not written yet, so those items link to the pages that will hold them. A project with a list is a version 2 file that 1.9.0 refuses.
+NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link. A project with a list is a version 2 file that 1.9.0 refuses.
 
 ## Wersja 1.10.0 (data do ustalenia w dniu wydania)
 
 **Nowe**
 
 - **Kliknij węzeł, aby zobaczyć model od niego.** Oznacz symbol zastępczy jako ten, który wybiera kliknięcie, na karcie Mapowania albo wierszem komentarza `@click`, a kliknięcie węzła na diagramie ustawia go na nazwę węzła i uruchamia skrypt ponownie, więc możesz poruszać się w górę i w dół schematu organizacyjnego albo od aplikacji do jej sąsiadów. **Wstecz** i **Naprzód** nad diagramem prowadzą z powrotem tą samą drogą. Można klikać wszystkie węzły albo tylko węzły wybranych stylów. Zob. [Klikanie węzłów](/pl/docs/diagram/#klikanie-wezłow) i [Symbole zastępcze](/pl/docs/placeholders/#niech-klikniecie-wybiera-wartosc).
-- **Wybieraj wartość symbolu zastępczego z listy.** Nowe mapowanie **Lista** daje symbolowi zastępczemu jego wybory, odczytane z kolumny pliku danych albo wpisane, na przykład `TRUE, FALSE`. W lewym panelu i w trybie prostym symbol zastępczy pokazuje wtedy listę do wyboru, z polem wyszukiwania, a lista, która pozwala na kilka wartości, ma **Wybierz wszystkie** i **Wyczyść**. Używają jej przykłady: krajobraz aplikacji, schemat organizacyjny i London Underground. Zob. [Symbole zastępcze](/pl/docs/placeholders/) i [Mapowania](/pl/docs/mappings/).
+- **Wybieraj wartość symbolu zastępczego z listy.** Nowe mapowanie **Lista** daje symbolowi zastępczemu jego wybory, odczytane z kolumny pliku danych albo wpisane, na przykład `TRUE, FALSE`. W lewym panelu i w trybie prostym symbol zastępczy pokazuje wtedy listę do wyboru, z polem wyszukiwania, a lista, która pozwala na kilka wartości, ma **Wybierz wszystkie** i **Wyczyść**. Używają jej przykłady: krajobraz aplikacji, schemat organizacyjny i London Underground. Zob. [Listy](/pl/docs/mappings/#listy), [Wybór z listy](/pl/docs/placeholders/#wybor-z-listy) i [Pole z listą](/pl/docs/left-pane/#pole-z-lista).
 - **Podpowiedzi są widoczne na karcie Diagram, a łącze w rysunku otwiera się w przeglądarce.** Diagram jest teraz częścią strony programu, rysowaną z oczyszczonej kopii tego, co napisał Graphviz, a nie obrazem. Podpowiedź ustawiona na węźle, krawędzi lub klastrze pojawia się, gdy wskaźnik na niej zatrzyma się, bez potrzeby przetwarzania końcowego SVG. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi) i [Jak pokazywany jest obraz](/pl/docs/diagram/#jak-pokazywany-jest-obraz).
-- **Otwórz ostatnie.** Strzałka obok **Otwórz** i **Plik > Otwórz ostatnie** pokazują dziesięć ostatnio otwartych lub zapisanych projektów. Projekt, którego plik został przeniesiony lub usunięty, jest przekreślony, a **Usuń z listy** go usuwa. **Wyczyść listę ostatnich** opróżnia listę. Zob. [Lewy panel](/pl/docs/left-pane/).
+- **Otwórz ostatnie.** Strzałka obok **Otwórz** i **Plik > Otwórz ostatnie** pokazują dziesięć ostatnio otwartych lub zapisanych projektów. Projekt, którego plik został przeniesiony lub usunięty, jest przekreślony, a **Usuń z listy** go usuwa. **Wyczyść listę ostatnich** opróżnia listę. Zob. [Otwórz ostatnie](/pl/docs/left-pane/#otworz-ostatnie).
 
 **Zmienione**
 

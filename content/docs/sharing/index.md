@@ -23,9 +23,13 @@ It makes a separate file, and it never changes the project you have open or the 
 ## What a project file holds
 
 A project file does not hold your spreadsheet. It holds the **rows of the graph**, the **styles**, the **settings**, and the **SQL** of the
-script with the **data source** setting, which is the name of the file and its folder.
+script with the **data source** setting, which is the name of the file and its folder. It also holds the [lists](/docs/mappings/#lists) that give a placeholder its choices.
 
 So a project that has been run already carries its graph without the spreadsheet.
+
+::: info A project with a list is opened by the newer program only
+A project that has a list is written in a newer form of the file, and an older Graph Modeler refuses to open it, so that it cannot lose the list. A project with no lists opens in every version.
+:::
 
 ::: warning What can still give something away
 What the graph says, in its labels, tooltips and properties, and what the SQL says: the names of sheets and columns, your filters, and the
@@ -73,6 +77,7 @@ It lists them, each with its row on the SQL tab:
 | A file with a folder, such as `data\sales.csv` | The folder a person chooses does not apply to it. |
 | A full path, such as `C:\data\sales.csv` | It is found only on your computer. |
 | A `SET DATA FILE` line | The lines after it read its file, whatever file the person chooses. |
+| A [list](/docs/mappings/#lists) that reads a file with a folder or a full path | A person who chooses a file does not change it. These are listed under their own heading, with the lists' names. |
 
 <img class="shot shot-light" src="/shots/sharing-check-light.png" alt="The check before sharing, listing a line with a folder and a line with a full path">
 <img class="shot shot-dark" src="/shots/sharing-check-dark.png" alt="The check before sharing, in the dark theme">

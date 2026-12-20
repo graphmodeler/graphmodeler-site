@@ -55,6 +55,8 @@ Każdy wiersz ma uchwyt i trzy przyciski, takie same jak na karcie SQL:
 - Mała ikona łącza za nazwą wiersza oznacza, że mapowanie tworzy klastry razem z mapowaniem powyżej. Jest czerwona, a po zatrzymaniu na niej wskaźnika pokazuje powód, gdy się nie da. Zob. [Grupuj w jednym klastrze z mapowaniem powyżej](#grupuj-w-jednym-klastrze-z-mapowaniem-powyzej).
 - Pod listą wiersz o nazwie **SQL, który edytujesz** otwiera obszar tylko do odczytu, który pokazuje w kolorze SQL tego, co trzyma edytor. Przy pierwszym użyciu karty jest zamknięty, a program pamięta, czy zostawiono go otwartym. Aby przeczytać SQL innego mapowania, otwórz je albo zajrzyj na kartę [SQL](/pl/docs/sql/), która pokazuje każdy wiersz.
 
+Nie ma w niej list, które dają symbolowi zastępczemu jego opcje. Mają one własną sekcję pod nią. Zob. [Listy](#listy).
+
 Lista nie pokazuje poleceń ani wierszy napisanych ręcznie. Są one na karcie SQL, która decyduje też, które wiersze są uruchamiane, a które
 są wyłączone lub pominięte przez filtr.
 
@@ -372,12 +374,49 @@ Nazwy można potem używać w nawiasach klamrowych, na przykład `{year}`, w war
 | --- | --- |
 | **Wartość** | Używana podczas uruchamiania skryptu. |
 | **Pytanie** | Zdanie, które mówi, czym jest wartość, na przykład „Zacznij od identyfikatora pracownika”. Jest zapisywane jako komentarz `--` nad wierszem, a gdy jest puste, pokazywana jest nazwa. |
+| **Lista** | Lista, która daje opcje symbolu zastępczego do wyboru w panelu po lewej zamiast pola do wpisywania. Zob. [Listy](#listy). |
+| **Zezwalaj na kilka wartości** | Pozwala osobie wybrać więcej niż jedną opcję z listy. Wartością jest wtedy lista rozdzielona przecinkami, na przykład `Bakerloo,DLR`, którą czyta filtr ustawiony na „jest jednym z”. |
 
 - **Kliknięcie węzła na diagramie wybiera tę wartość** pozwala, aby kliknięcie węzła na diagramie ustawiło wartość i uruchomiło skrypt ponownie. Wybierz **Wszystkie węzły** albo **Tylko węzły tych stylów** i zaznacz style. Tylko jeden symbol zastępczy może to mieć. Zob. [Niech kliknięcie wybiera wartość](/pl/docs/placeholders/#niech-klikniecie-wybiera-wartosc).
 - Nowy symbol zastępczy trafia na **początek** skryptu, ponieważ wartość widzą tylko wiersze po nim. Przesuń go przyciskami, jeśli ma być gdzie indziej.
 - Symbol zastępczy napisany ręcznie na karcie SQL też jest na liście i można go tutaj edytować.
 
 Zob. [Symbole zastępcze](/pl/docs/placeholders/), aby dowiedzieć się, jak działają.
+
+## Listy
+
+**Lista** daje symbolowi zastępczemu jego opcje. W [panelu po lewej](/pl/docs/left-pane/#pole-z-lista) i w [trybie prostym](/pl/docs/simple-mode/) symbol zastępczy, który wskazuje listę, pokazuje
+opcje do wyboru zamiast pola do wpisywania, więc nikt nie musi dokładnie wpisywać identyfikatora pracownika ani nazwy aplikacji. Osoba widzi nazwę, a skrypt dostaje wartość: lista
+może pokazywać `Aaden Barber · Service Manager` i przekazywać `EID-0620`.
+
+<img class="shot shot-light" src="/shots/mappings-list-light.png" alt="Karta Mapowania z listą People leaders otwartą w edytorze: jej opcje pochodzą z arkusza employees, wartością jest identyfikator pracownika, a wyświetlaną nazwą imię i nazwisko oraz stanowisko. Sekcja Listy jest pod mapowaniami">
+<img class="shot shot-dark" src="/shots/mappings-list-dark.png" alt="Karta Mapowania z otwartą listą People leaders, w ciemnym motywie">
+
+**Lista**, ostatni przycisk w rzędzie po **Utwórz:**, tworzy listę. Lista ma **Nazwę**, a jej opcje są **Z danych** albo **Wpisane**.
+
+| Opcje | Pola | Do czego |
+| --- | --- | --- |
+| **Z danych** | Plik i arkusz, z przyciskiem **Zmień plik…**. **Wartość** to to, co dostaje skrypt, a **Wyświetlanie** to to, co widzi osoba; każde składa się z kolumn i tekstu, tak jak pola [mapowania](#pola-złozone-z-kilku-kolumn), a puste **Wyświetlanie** pokazuje wartość. | Pracownicy, aplikacje lub linie metra z arkusza kalkulacyjnego. |
+| **Wpisana** | **Wpisy**, rozdzielone przecinkami, tak jak wpisuje się listę walidacji w Excelu. `TRUE, FALSE` tworzy dwie. `1=High, 2=Low` pokazuje **High** i przekazuje `1`. Wpis z przecinkiem umieszcza się w cudzysłowie. | Kilka stałych opcji, na przykład poziomy w górę albo TRUE i FALSE. Lista wpisana nie potrzebuje pliku z danymi. |
+
+Lista z danych ma trzy sekcje, które się rozwijają, tak jak w edytorze mapowania:
+
+- **Użyj tylko niektórych wierszy** zostawia wiersze spełniające warunek, na przykład tylko osoby kierujące zespołami. Lista nie może używać symbolu zastępczego w swoim filtrze.
+- **Sortuj opcje** układa je według kolumny. Gdy nie wybrano żadnej, są w kolejności swoich wyświetlanych nazw.
+- **Dodaj wpisy** umieszcza wpisane wpisy **Przed** opcjami z danych i **Po** nich. `*=(All)` dodaje opcję, która pokazuje **(All)** i przekazuje `*`, co filtr ustawiony na „jest jednym z” czyta jako wszystkie wiersze.
+- **Zapytanie, które czyta opcje** pokazuje SQL, tylko do odczytu.
+
+Każda opcja jest pokazywana raz, bez względu na to, ile wierszy ją zawiera, a pusta jest pomijana. Bardzo długa lista pokazuje pierwsze 5000 opcji i o tym mówi.
+
+::: info Lista nie jest częścią skryptu
+Lista nie pojawia się na karcie [SQL](/pl/docs/sql/) i nie jest uruchamiana ze skryptem. Jest przechowywana w osobnej sekcji projektu i czytana, gdy panel po lewej potrzebuje jej opcji.
+:::
+
+- **Sekcja Listy**, pod mapowaniami, zawiera wszystkie listy, z arkuszem, który czytają, albo liczbą wpisów. Kliknij wiersz, aby ją otworzyć. Nie jest w kolejności skryptu.
+- **Lista ma własny plik.** Gdy żadnego nie podano, czyta plik, który czyta projekt: wybrany na liście **Źródło danych**, a w trybie prostym ten, który wybierze osoba. Sama nazwa pliku jest szukana w katalogu z danymi, a pełna ścieżka jest czytana tam, gdzie wskazuje.
+- **Aby zmienić nazwę listy,** zmień jej **Nazwę** i zapisz. Symbole zastępcze, które ją wskazują, podążają za nią, jedną zmianą, którą **Cofnij** przywraca. Dwie listy nie mogą mieć tej samej nazwy.
+- **Aby usunąć listę,** naciśnij minus w jej wierszu. Jeśli używają jej symbole zastępcze, program najpierw pyta, a one wracają do pola do wpisywania.
+- Listy używa symbol zastępczy: wybierz ją w polu **Lista** [formularza symbolu zastępczego](#symbole-zastepcze). Zob. [Wybór z listy](/pl/docs/placeholders/#wybor-z-listy).
 
 ## Niezapisane zmiany
 

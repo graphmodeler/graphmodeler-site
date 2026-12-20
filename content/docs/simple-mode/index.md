@@ -60,6 +60,7 @@ the box shows until you type another, and a question, which is the box's label.
 
 Without a question, the box is labelled with the placeholder's name, with spaces in place of underscores.
 
+- A parameter whose author gave it a [list](/docs/mappings/#lists) shows the choices to pick from, as [the left pane](/docs/left-pane/#a-box-that-has-a-list) does, in place of a box to type in.
 - A value you type is used in place of the author's, for every line of the script that sets that placeholder.
 - A value can hold an apostrophe or an ampersand, such as `O'Connell` or `Asia & Europe`, and the model still runs. Where the script puts the value inside quotes, the program makes it safe.
 - A box that holds a value other than the model's has a small button beside it, which puts the model's value back.
@@ -74,6 +75,8 @@ What the pane asks for depends on how the author wrote the script.
 | **Data file** | A line of the script reads the file chosen on the [SQL tab](/docs/sql/#which-file-a-line-uses). | Choose your own copy with the folder button. |
 | **Data folder**, and a list of file names | The script names its files, such as `sales.csv` and `orders.csv`, with no folder. | Choose the folder that holds them. Each name is listed, and a name that is not in the folder is red. |
 | **Fixed files** | A line names a file with a folder or a full path, such as `C:\data\sales.csv`. | Nothing: they are read where they say. A name that is not found is red, and its hover text shows the path. |
+
+A list that reads a data file counts as a line that reads one. With no file named, it reads the **Data file** you choose, and a bare name is looked for in the **Data folder**, so the pane asks for them before the choices can be shown.
 
 ::: warning Run waits until every file is found
 A name in red says which one is missing. The program does not say more, because the person who can fix it is the one who made the model.

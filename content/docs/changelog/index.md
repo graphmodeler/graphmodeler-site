@@ -8,17 +8,16 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
 <!--
-NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link: the Lists and Open Recent
-topics are not written yet, so those items link to the pages that will hold them. A project with a list is a version 2 file that 1.9.0 refuses.
+NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link. A project with a list is a version 2 file that 1.9.0 refuses.
 
 ## Version 1.10.0 (date to be set on release day)
 
 **New**
 
 - **Click a node to see the model from there.** Mark a placeholder as the one a click chooses, on the Mappings tab or with a `@click` comment line, and a click on a node of the diagram sets it to the node's name and runs the script again, so you can walk up and down an organization chart or from one application to its neighbors. **Back** and **Forward** above the diagram retrace your steps. All nodes can be clicked, or only the nodes of the styles you choose. See [Clicking a node](/docs/diagram/#clicking-a-node) and [Placeholders](/docs/placeholders/#let-a-click-choose-the-value).
-- **Choose a placeholder's value from a list.** A new **List** mapping gives a placeholder its choices, read from a column of a data file or typed, such as `TRUE, FALSE`. In the left pane, and in Simple mode, the placeholder then shows a list to pick from, with a search box, and a list that allows several values has **Choose all** and **Clear**. The application landscape, organization chart and London Underground examples use them. See [Placeholders](/docs/placeholders/) and [Mappings](/docs/mappings/).
+- **Choose a placeholder's value from a list.** A new **List** mapping gives a placeholder its choices, read from a column of a data file or typed, such as `TRUE, FALSE`. In the left pane, and in Simple mode, the placeholder then shows a list to pick from, with a search box, and a list that allows several values has **Choose all** and **Clear**. The application landscape, organization chart and London Underground examples use them. See [Lists](/docs/mappings/#lists), [Choose from a list](/docs/placeholders/#choose-from-a-list) and [A box that has a list](/docs/left-pane/#a-box-that-has-a-list).
 - **Tooltips show on the Diagram tab, and a link in a drawing opens in your browser.** The diagram is now part of the program's page, drawn from a cleaned copy of what Graphviz wrote, and not an image. A tooltip you set on a node, an edge or a cluster appears when the pointer rests on it, with no need for SVG post-processing. See [Tooltips](/docs/diagram/#tooltips) and [How the picture is shown](/docs/diagram/#how-the-picture-is-shown).
-- **Open Recent.** An arrow beside **Open**, and **File > Open Recent**, list the last ten projects you opened or saved. A project whose file has moved or been deleted is struck through, and **Remove from list** takes it away. **Clear Recent** empties the list. See [The left pane](/docs/left-pane/).
+- **Open Recent.** An arrow beside **Open**, and **File > Open Recent**, list the last ten projects you opened or saved. A project whose file has moved or been deleted is struck through, and **Remove from list** takes it away. **Clear Recent** empties the list. See [Open Recent](/docs/left-pane/#open-recent).
 
 **Changed**
 

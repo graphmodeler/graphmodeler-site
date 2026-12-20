@@ -160,6 +160,25 @@ Write the value as the query needs it: `'West'` with its quotes for a text value
 - A later `SET PLACEHOLDER` with the same name replaces the value for the lines that follow it.
 - Placeholders you define work in queries, not in the values the queries return.
 
+### Choose from a list
+
+A placeholder can point to a **list** of choices, so that the left pane shows them to pick from in place of a box to type in. A list is made on the [Mappings](/docs/mappings/#lists) tab, from a column of a data file or typed, and the **List** box of the placeholder form points to it. The form writes comment lines above the placeholder:
+
+```sql
+-- Application:
+-- @list Applications
+-- @several
+SET PLACEHOLDER application = Okta Identity Cloud
+```
+
+`@list` names the list, and `@several`, which is optional, lets more than one choice be made. These two lines are never part of the question the box asks, and to the script they are plain comments, so a placeholder written by hand and one made in the form are the same thing.
+
+- With one value, the value is what the person chose.
+- With several, the value is a comma list such as `Bakerloo,DLR`, which a filter set to "is one of" reads. A choice that has a comma in it is put in double quotes.
+- A choice **(All)**, from a typed entry `*=(All)`, is the value `*`, which keeps every row.
+- A typed value is kept on the computer, and a value that is no longer in the list is kept, marked **(not in the list)**, and can be replaced.
+- See [A box that has a list](/docs/left-pane/#a-box-that-has-a-list) for what the person sees.
+
 ### Let a click choose the value
 
 A placeholder can be marked so that a click on a node of the diagram chooses its value. The click sets the placeholder to the node's name, the text in the **Item** column of its row, and runs the script again. This is how a person walks along an organization chart, or from one application to its neighbors, without typing anything.
