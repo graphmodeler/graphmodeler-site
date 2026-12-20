@@ -58,7 +58,7 @@ To model sieci **londyńskiego metra** (London Underground): jego stacji, połą
   W tym przykładzie każda podpowiedź pokazuje najważniejsze szczegóły bezpośrednio w wyjściu SVG:
 
   - Podpowiedzi **stacji** i **przesiadek** pokazują nazwę, okolicę, obszar pocztowy, kod pocztowy, szerokość i długość geograficzną.
-  - Podpowiedzi **linii** pokazują `from station` i `to station`.
+  - Podpowiedzi **linii**, w drugim projekcie (`london-underground-using-query-parameters.json`), podają nazwę linii metra, na przykład `Central`. Pierwszy projekt nie daje swoim liniom podpowiedzi, więc opublikowany plik SVG pokazuje tylko dwie stacje, które linia łączy, na przykład `Baker Street--Bond Street`, co Graphviz zapisuje sam.
   - Podpowiedzi **klastrów** pokazują region geograficzny użyty do grupowania.
 
   Zatrzymaj wskaźnik na stacji, przesiadce lub dzielnicy na karcie **Diagram**, aby przeczytać jej podpowiedź. Są też w opublikowanym pliku: wybierz `svg` jako **Format** w [Ustawieniach](/pl/docs/settings/#publikowanie), zanim naciśniesz **Publikuj** w lewym panelu, i otwórz plik w przeglądarce.

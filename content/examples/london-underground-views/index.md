@@ -58,7 +58,7 @@ This is a model of the **London Underground** subway network: its stations, the 
   In this example each tooltip surfaces key details directly in the SVG output:
 
   - **Stations** and **Interchanges** tooltips show name, neighborhood, postal area, postal code, latitude and longitude.  
-  - **Line** tooltips display the `from station` and `to station`
+  - **Line** tooltips, in the second project (`london-underground-using-query-parameters.json`), name the tube line, such as `Central`. The first project gives its lines no tooltip, so a published SVG shows only the two stations a line joins, such as `Baker Street--Bond Street`, which Graphviz writes by itself.
   - **Cluster** tooltips show the geographic region used for grouping.
 
   Rest the pointer on a station, interchange or district on the **Diagram** tab to read its tooltip. They are in the published file too: choose `svg` as the **Format** under [Settings](/docs/settings/#publishing) before pressing **Publish** in the left pane, and open the file in a browser.
