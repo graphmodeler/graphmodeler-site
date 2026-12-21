@@ -7,10 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!--
-NOT YET RELEASED. Take this comment out on release day, and give the entry its version and date (the version is a guess: 1.9.0 is out). Check every link. A project with a list is a version 2 file that 1.9.0 refuses.
-
-## Version 1.10.0 (date to be set on release day)
+## Version 1.10.0 (December 21, 2026)
 
 **New**
 
@@ -27,7 +24,6 @@ NOT YET RELEASED. Take this comment out on release day, and give the entry its v
 **Fixed**
 
 - **A `{name}` written in a comment of a SQL line** is no longer reported as not replaced when you run with a value typed in the left pane.
--->
 
 ## Version 1.9.0 (December 15, 2026)
 
