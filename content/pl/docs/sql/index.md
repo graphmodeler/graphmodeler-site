@@ -77,6 +77,9 @@ Pierwsza z tych możliwości, która ma zastosowanie:
 Podawanie pliku w każdym wierszu pozwala jednemu skryptowi łączyć kilka plików. Uruchom to samo zapytanie na `Jan.xlsx`, a potem na `Feb.xlsx`, albo
 weź część kolumn z jednego pliku, a część z innego.
 
+Zanim aplikacja połączy się z plikiem lub katalogiem na serwerze sieciowym (`\\serwer\udział`), który wskazuje projekt,
+[zapyta o to](/pl/docs/sharing/#projekt-od-innej-osoby).
+
 ## Pisanie zapytania
 
 Nazwij kolumny wyniku tak jak kolumny karty Dane, dowolną wielkością liter, ze spacjami lub bez. Kolumna o każdej innej nazwie jest

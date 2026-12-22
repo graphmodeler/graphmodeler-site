@@ -117,3 +117,23 @@ A copy that does not ask for Simple mode opens in Full mode, as any project does
 ::: tip For someone without Graph Modeler
 To share a picture with someone who does not have Graph Modeler, use [Publish](/docs/publishing/).
 :::
+
+## A project from someone else
+
+A project can name files on a network server, written `\\server\share\...`: as its data folder, as a data file, or as a picture that a style
+shows. On Windows, connecting to a server can send it your Windows sign-in, so before it connects Graph Modeler asks **This project reads
+from the server**, with the server's name. Allow it only if you know that server.
+
+| Button | What happens |
+| --- | --- |
+| **Allow** | The app connects, and does not ask about that server again on this computer. |
+| **Cancel** | The app does not connect. The data and pictures there are not read, a diagram that needs one of them is not drawn, and a message says **Not allowed to read from the server**. The app asks again after a project is next opened. |
+
+There is no question for:
+
+- the server your project file is on,
+- a file or folder that you chose yourself with one of the app's buttons,
+- a mapped drive, such as `Z:`.
+
+To be asked again about a server you allowed, close the app and delete `network-servers.json` in the app's data folder. The **Data folder**
+line of the support information on the [About](/docs/about/) page shows where that is.

@@ -7,6 +7,21 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
+## Version 1.10.1 (December 22, 2026)
+
+A security release. These changes come from a security review of Graph Modeler using the latest AI models, not from any incident in the wild.
+They close ways in which a project made by someone else could act on your computer. **If you open projects that other people send you, please update.**
+
+**Fixed**
+
+- **A program lying beside a project is no longer run (Windows).** A file named `dot.exe` in the folder of a project ran in place of the installed Graphviz, as soon as the project was opened.
+- **The app asks before it connects to a network server that a project names (Windows).** Opening a project could connect to any server, which can send that server your Windows sign-in. This also stops a SQL script from sending what it reads to a server without your knowing, in the path of a picture. See [A project from someone else](/docs/sharing/#a-project-from-someone-else).
+- **The warning that an SVG file contains script** now also sees a link written in an encoded form.
+
+**Changed**
+
+- **A publish folder you chose is not carried to the next project.** Opening or starting another project goes back to that project's own folder, so its script cannot overwrite files in the folder you chose for another. See [Where the files go](/docs/left-pane/#where-the-files-go).
+
 ## Version 1.10.0 (December 21, 2026)
 
 **New**

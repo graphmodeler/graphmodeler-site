@@ -7,6 +7,21 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+## Wersja 1.10.1 (22 grudnia 2026 r.)
+
+Wydanie poprawiające bezpieczeństwo. Te zmiany wynikają z przeglądu bezpieczeństwa Graph Modeler przeprowadzonego z użyciem najnowszych modeli AI,
+a nie z rzeczywistych incydentów. Zamykają sposoby, w jakie projekt przygotowany przez inną osobę mógł działać na Twoim komputerze. **Jeśli otwierasz projekty, które przysyłają Ci inni, zaktualizuj program.**
+
+**Poprawione**
+
+- **Program leżący obok projektu nie jest już uruchamiany (Windows).** Plik o nazwie `dot.exe` w katalogu projektu był uruchamiany zamiast zainstalowanego Graphviz, gdy tylko projekt został otwarty.
+- **Aplikacja pyta, zanim połączy się z serwerem sieciowym wskazanym przez projekt (Windows).** Samo otwarcie projektu mogło połączyć z dowolnym serwerem, co może przekazać mu Twoje dane logowania do systemu Windows. Poprawka sprawia też, że skrypt SQL nie może bez Twojej wiedzy wysłać na serwer tego, co przeczytał, w ścieżce obrazka. Zob. [Projekt od innej osoby](/pl/docs/sharing/#projekt-od-innej-osoby).
+- **Ostrzeżenie, że plik SVG zawiera skrypt,** wykrywa teraz także łącze zapisane w postaci zakodowanej.
+
+**Zmienione**
+
+- **Wybrany katalog publikowania nie przechodzi do następnego projektu.** Po otwarciu lub utworzeniu innego projektu pliki trafiają znów do jego własnego katalogu, więc jego skrypt nie może nadpisać plików w katalogu wybranym dla innego. Zob. [Gdzie trafiają pliki](/pl/docs/left-pane/#gdzie-trafiaja-pliki).
+
 ## Wersja 1.10.0 (21 grudnia 2026 r.)
 
 **Nowe**

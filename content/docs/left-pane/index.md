@@ -192,7 +192,7 @@ The file name can carry the view's name, which is how a set of files from differ
 | **Add to the name** | Keeps a publish from overwriting the last one. **Nothing** replaces the files, **Date and time** adds the time of the publish, and **Counter** adds 001, 002 and so on, carrying on from the highest number that is in the folder. |
 
 - The folder is shown on one line, shortened in the middle; point at it to read the whole path. The folder button chooses another.
-- The folder you choose is kept until you close the app, and it is not saved in the project.
+- The folder you choose is kept until you close the app or open or start another project, and it is not saved in the project.
 - The rest of the name, such as where the view and the number go, comes from the **File name template** under [Settings](/docs/settings/). [Publishing](/docs/publishing/) explains the template, the placeholders and the styles.
 
 ### What is written

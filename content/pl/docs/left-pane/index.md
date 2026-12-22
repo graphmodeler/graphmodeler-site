@@ -192,7 +192,7 @@ Nazwa pliku może zawierać nazwę widoku i w ten sposób odróżnia się zestaw
 | **Dodaj do nazwy** | Chroni przed nadpisaniem poprzedniego publikowania. **Nic** zastępuje pliki, **Data i godzina** dodaje czas publikowania, a **Licznik** dodaje 001, 002 i tak dalej, kontynuując od najwyższego numeru w katalogu. |
 
 - Katalog jest pokazywany w jednym wierszu, skrócony w środku; wskaż go, aby przeczytać całą ścieżkę. Przycisk katalogu wybiera inny.
-- Wybrany katalog jest zachowywany do zamknięcia aplikacji i nie jest zapisywany w projekcie.
+- Wybrany katalog jest zachowywany do zamknięcia aplikacji albo do otwarcia lub utworzenia innego projektu i nie jest zapisywany w projekcie.
 - Reszta nazwy, na przykład miejsce widoku i numeru, pochodzi z **Szablonu nazwy pliku** na karcie [Ustawienia](/pl/docs/settings/). [Publikowanie](/pl/docs/publishing/) objaśnia szablon, symbole zastępcze i style.
 
 ### Co jest zapisywane

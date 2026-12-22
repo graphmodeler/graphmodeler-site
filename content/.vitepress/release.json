@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "date": "2026-12-21",
+  "version": "1.10.1",
+  "date": "2026-12-22",
   "repository": "https://github.com/graphmodeler/graphmodeler-releases",
   "files": {
-    "windows": { "name": "Graph-Modeler-Setup-1.10.0.exe", "size": "122 MB" },
-    "mac": { "name": "Graph-Modeler-1.10.0-universal.dmg", "size": "237 MB" },
-    "deb": { "name": "graph-modeler_1.10.0_amd64.deb", "size": "102 MB" },
-    "appimage": { "name": "Graph-Modeler-1.10.0.AppImage", "size": "130 MB" }
+    "windows": { "name": "Graph-Modeler-Setup-1.10.1.exe", "size": "122 MB" },
+    "mac": { "name": "Graph-Modeler-1.10.1-universal.dmg", "size": "237 MB" },
+    "deb": { "name": "graph-modeler_1.10.1_amd64.deb", "size": "102 MB" },
+    "appimage": { "name": "Graph-Modeler-1.10.1.AppImage", "size": "130 MB" }
   }
 }

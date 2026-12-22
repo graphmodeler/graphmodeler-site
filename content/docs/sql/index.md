@@ -77,6 +77,9 @@ The first of these that applies:
 Naming the file on each line is how one script puts several files together. Run the same query against `Jan.xlsx` and then `Feb.xlsx`, or
 take some columns from one file and some from another.
 
+A file or folder on a network server (`\\server\share`) that the project names is [asked about](/docs/sharing/#a-project-from-someone-else)
+before the app connects to it.
+
 ## Writing a query
 
 Name the columns of the result after the columns of the Data tab, in any case and with or without spaces. A column with any other name is

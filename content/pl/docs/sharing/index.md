@@ -119,3 +119,23 @@ Kopia, która nie prosi o tryb prosty, otwiera się w trybie pełnym, jak każdy
 ::: tip Dla osoby bez programu Graph Modeler
 Aby udostępnić obraz komuś, kto nie ma programu Graph Modeler, użyj funkcji [Publikuj](/pl/docs/publishing/).
 :::
+
+## Projekt od innej osoby
+
+Projekt może wskazywać pliki na serwerze sieciowym, zapisane jako `\\serwer\udział\...`: jako katalog z danymi, plik z danymi albo obrazek,
+który pokazuje styl. W systemie Windows połączenie z serwerem może przekazać mu Twoje dane logowania, więc zanim Graph Modeler się połączy,
+pyta **Ten projekt odczytuje dane z serwera**, podając nazwę serwera. Zezwól tylko wtedy, gdy znasz ten serwer.
+
+| Przycisk | Co się dzieje |
+| --- | --- |
+| **Zezwól** | Aplikacja łączy się i na tym komputerze nie pyta więcej o ten serwer. |
+| **Anuluj** | Aplikacja się nie łączy. Dane i obrazki z serwera nie są czytane, diagram, który ich potrzebuje, nie jest rysowany, a komunikat mówi **Nie zezwolono na odczyt z serwera**. Aplikacja zapyta ponownie po następnym otwarciu projektu. |
+
+Pytania nie ma dla:
+
+- serwera, na którym leży plik projektu,
+- pliku lub katalogu wybranego samodzielnie jednym z przycisków aplikacji,
+- zmapowanego dysku, na przykład `Z:`.
+
+Aby aplikacja znów zapytała o serwer, na który zezwolono, zamknij ją i usuń plik `network-servers.json` z katalogu danych aplikacji. Jego
+położenie pokazuje wiersz **Data folder** w informacjach dla pomocy technicznej na stronie [O programie](/pl/docs/about/).
