@@ -7,8 +7,7 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
-<!-- Unreleased: take out of this comment on release day, and set the date.
-## Wersja 1.10.2 (DATE)
+## Wersja 1.10.2 (22 grudnia 2026)
 
 Poprawki dotyczące utraty pracy. Wynikają z przeglądu Graph Modeler przeprowadzonego z użyciem najnowszych modeli AI. **Zalecamy aktualizację.**
 
@@ -23,7 +22,6 @@ Poprawki dotyczące utraty pracy. Wynikają z przeglądu Graph Modeler przeprowa
 **Zmienione**
 
 - **Tryb prosty może zapisywać.** Ma **Zapisz**, **Zapisz jako** i **Zapisz kopię do udostępnienia**, a uruchomienie lub kliknięcie węzła, które zmienia wiersze, oznacza projekt jako zmieniony. Zob. [Tryb prosty](/pl/docs/simple-mode/).
--->
 
 ## Wersja 1.10.1 (22 grudnia 2026 r.)
 

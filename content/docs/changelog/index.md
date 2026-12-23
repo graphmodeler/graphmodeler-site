@@ -7,8 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!-- Unreleased: take out of this comment on release day, and set the date.
-## Version 1.10.2 (DATE)
+## Version 1.10.2 (December 22, 2026)
 
 Fixes for work that could be lost. They come from a review of Graph Modeler using the latest AI models. **Please update.**
 
@@ -23,7 +22,6 @@ Fixes for work that could be lost. They come from a review of Graph Modeler usin
 **Changed**
 
 - **Simple mode can save.** It has **Save**, **Save as** and **Save a copy for sharing**, and a run or a click on a node that changes the rows marks the project as changed. See [Simple mode](/docs/simple-mode/).
--->
 
 ## Version 1.10.1 (December 22, 2026)
 
