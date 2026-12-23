@@ -6,7 +6,7 @@ description: "Simple mode is a smaller window for running a finished model: choo
 
 Someone builds a model. Someone else only needs to use it: choose this month's file, type the department they care about, and look at the graph.
 
-**Simple mode** is a window for that second person. It shows what is needed to run a model and nothing that could change it, so there is little to get wrong.
+**Simple mode** is a window for that second person. It shows what is needed to run a model and none of the tools that edit it, so there is little to get wrong.
 
 ::: info Where the switch is
 The switch is in the [title bar](/docs/title-bar/). The window is in Full mode every time the program starts, and a project can ask to open in
@@ -21,20 +21,20 @@ Simple mode (see [Save a copy for sharing](/docs/sharing/)).
 | Part | What it holds |
 | --- | --- |
 | **Three tabs** | [Diagram](/docs/diagram/), [Knowledge Graph](/docs/knowledge-graph/) and [DOT](/docs/dot/), in a pill of their own. The tabs that make a model, such as Data, Styles and SQL, are not there. |
-| **A left pane** | **New** and **Open**, the name of the project (which cannot be changed here), the **Data file** or **Data folder**, the **Parameters**, the **Run** button, and the **Publish** section, which works as it does in Full mode: see [the left pane](/docs/left-pane/#publish). |
+| **A left pane** | **New**, **Open**, **Save**, **Save as** and **Save a copy for sharing**, the name of the project (which cannot be changed here), the **Data file** or **Data folder**, the **Parameters**, the **Run** button, and the **Publish** section, which works as it does in Full mode: see [the left pane](/docs/left-pane/#publish). |
 | **The About button** | In the [title bar](/docs/title-bar/), as in Full mode, so a license key can be entered here too. |
 
 Under the buttons the pane keeps the choice of **Style view** when the project has several, and the messages about the graph.
 
-::: info No Save, no Save as, no Undo and no Redo
-A session in Simple mode never changes the project, so it has nothing to save. The keys do nothing either.
+::: info No Undo and no Redo
+Simple mode does not edit the model, so there is nothing to undo, and the keys do nothing. **Save** and its keys work as they do in [Full mode](/docs/left-pane/#the-project).
 :::
 
 ### On a small screen
 
 Narrow the pane once the model has been run, so that the diagram has the room: the button at the top of the pane, or **Ctrl+B**.
 
-The narrow strip keeps **New**, **Open**, **Run** and **Publish**, so a model can be run again, for example when its workbook was revised,
+The narrow strip keeps **New**, **Open**, **Save**, **Save as**, **Save a copy for sharing**, **Run** and **Publish**, so a model can be run again, for example when its workbook was revised,
 without opening the pane. See [Narrowing the pane](/docs/left-pane/#narrowing-the-pane).
 
 ## Running a model
@@ -47,11 +47,11 @@ without opening the pane. See [Narrowing the pane](/docs/left-pane/#narrowing-th
 - Press **Enter** in a parameter box to run it from the keyboard.
 - If the author made it possible, click a node of the diagram to see the model from that node, and use **Back** and **Forward** above the diagram to return. See [Clicking a node](/docs/diagram/#clicking-a-node).
 
-::: info A run does not change the project
-A run replaces the rows of the graph, and the project does not count as changed: nothing is saved or marked as unsaved, so closing the program asks nothing.
+::: info A run can leave something to save
+A run replaces the rows of the graph. If the new rows differ from the ones in the file, the project is marked as changed: **Save** keeps them, and closing the program asks first. A run that gives the file's rows again marks nothing.
 :::
 
-The rows stay in memory, and **Publish** writes them. The next run replaces them, and if you open the file again, you see what the author saved.
+Until you save, the new rows are held in memory, and **Publish** writes them. The next run replaces them. If you close without saving, the file keeps what it held.
 
 ## Parameters
 
@@ -87,9 +87,9 @@ in Full mode. The rows that the other lines made are still drawn.
 
 ## Back to Full mode
 
-Press the switch in the title bar again. Nothing was changed, so nothing is lost.
+Press the switch in the title bar again. Nothing is lost.
 
-If you ran the model, the rows it made are on the Data tab, and the project is not marked as changed.
+If you ran the model, the rows it made are on the Data tab, and the project is marked as changed when they differ from the ones in the file.
 
 ## Making a model that runs well in Simple mode
 

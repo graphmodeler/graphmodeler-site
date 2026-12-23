@@ -7,6 +7,24 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+<!-- Unreleased: take out of this comment on release day, and set the date.
+## Wersja 1.10.2 (DATE)
+
+Poprawki dotyczące utraty pracy. Wynikają z przeglądu Graph Modeler przeprowadzonego z użyciem najnowszych modeli AI. **Zalecamy aktualizację.**
+
+**Poprawione**
+
+- **Odświeżenie mogło opróżnić plik projektu.** **Odśwież** w menu widoku rozpoczynało bez pytania pusty projekt, a następne **Zapisz** nadpisywało nim otwarty wcześniej plik. **Odśwież** i **Wymuś odświeżenie** nie są już w menu. Na komputerze Mac to samo mogło się stać po zamknięciu okna i otwarciu go ponownie z Docka.
+- **Tekst wpisany w komórce zostaje, gdy klikniesz gdzie indziej.** Kliknięcie **Zapisz** lub innej karty bez naciśnięcia Enter lub Tab go odrzucało. Escape nadal go odrzuca.
+- **Zamykanie pyta o niezapisane szkice.** Edytowane mapowanie, symbol zastępczy, lista lub projektowany styl przepadały bez pytania. Liczy się też nazwa, która jest jeszcze wpisywana.
+- **Przerwany zapis zostawia stary plik w całości,** na przykład gdy na dysku brakuje miejsca.
+- **Zmiany wprowadzone, gdy zapis jeszcze trwa,** nie są już uznawane za zapisane.
+
+**Zmienione**
+
+- **Tryb prosty może zapisywać.** Ma **Zapisz**, **Zapisz jako** i **Zapisz kopię do udostępnienia**, a uruchomienie lub kliknięcie węzła, które zmienia wiersze, oznacza projekt jako zmieniony. Zob. [Tryb prosty](/pl/docs/simple-mode/).
+-->
+
 ## Wersja 1.10.1 (22 grudnia 2026 r.)
 
 Wydanie poprawiające bezpieczeństwo. Te zmiany wynikają z przeglądu bezpieczeństwa Graph Modeler przeprowadzonego z użyciem najnowszych modeli AI,

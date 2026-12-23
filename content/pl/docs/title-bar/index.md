@@ -31,7 +31,7 @@ Motyw nie jest zapisywany w projekcie, więc projekt wysłany komuś innemu nie 
 Przełącznik włącza [tryb prosty](/pl/docs/simple-mode/): mniejsze okno dla osoby, która dostaje gotowy model, wybiera plik z danymi, wpisuje jedną
 czy dwie wartości i naciska **Uruchom**. Naciśnij przełącznik ponownie, aby przywrócić wszystko.
 
-Tryb prosty ma trzy karty: **Diagram**, **Graf wiedzy** i **DOT**, i nie ma żadnych elementów, które zmieniają projekt.
+Tryb prosty ma trzy karty: **Diagram**, **Graf wiedzy** i **DOT**, i nie ma żadnych narzędzi do edycji modelu.
 Przełącznik zawsze robi to, co mówi, więc najszybciej sprawdzisz jego działanie, naciskając go, tak jak w przypadku trybu ciemnego.
 
 - **Okno zaczyna w trybie pełnym** przy każdym uruchomieniu programu. Tryb prosty nie jest zapamiętywany między uruchomieniami, a naciśnięcie przełącznika nigdy nie zmienia pliku projektu.

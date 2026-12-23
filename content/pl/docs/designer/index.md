@@ -23,6 +23,8 @@ przechowuje też **Opis** i **Właściwości** stylu, które nie zmieniają rysu
    [Opis i właściwości](#opis-i-własciwosci).
 4. Naciśnij **Zapisz w stylach**. Styl zostanie dodany na karcie Style albo zaktualizowany, jeśli styl o tej nazwie już tam jest. Wiersz z tym przyciskiem zostaje u dołu kolumny, więc jest widoczny, dokądkolwiek przewiniesz.
 
+Zamknięcie programu, gdy projekt stylu nie jest zapisany w stylach, najpierw pyta.
+
 Aby zmienić istniejący styl, kliknij jego komórkę **Format** na karcie Style i naciśnij ołówek, który pojawi się w komórce.
 Projektant stylów otworzy się z wczytanym stylem, a **Zacznij od nowa** czyści wszystko.
 

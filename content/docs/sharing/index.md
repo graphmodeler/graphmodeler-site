@@ -13,9 +13,8 @@ It makes a separate file, and it never changes the project you have open or the 
 
 | Where | The command |
 | --- | --- |
-| The [left pane](/docs/left-pane/) | The button beside **Save as**. |
+| The [left pane](/docs/left-pane/) | The button beside **Save as**, in Full mode and in [Simple mode](/docs/simple-mode/). |
 | The **File** menu | **Save a copy for sharing**. |
-| [Simple mode](/docs/simple-mode/) | Not there: it has nothing of its own to share. |
 
 <img class="shot shot-light" src="/shots/sharing-light.png" alt="The window that saves a copy for sharing, with its three choices and a list of what the copy holds">
 <img class="shot shot-dark" src="/shots/sharing-dark.png" alt="The window that saves a copy for sharing, in the dark theme">

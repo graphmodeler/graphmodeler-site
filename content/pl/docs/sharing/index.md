@@ -13,9 +13,8 @@ Polecenie tworzy osobny plik i nigdy nie zmienia otwartego projektu ani pliku, w
 
 | Gdzie | Polecenie |
 | --- | --- |
-| [Lewy panel](/pl/docs/left-pane/) | Przycisk obok **Zapisz jako**. |
+| [Lewy panel](/pl/docs/left-pane/) | Przycisk obok **Zapisz jako**, w trybie pełnym i w [trybie prostym](/pl/docs/simple-mode/). |
 | Menu **Plik** | **Zapisz kopię do udostępnienia**. |
-| [Tryb prosty](/pl/docs/simple-mode/) | Niedostępne: tryb prosty nie ma nic własnego do udostępnienia. |
 
 <img class="shot shot-light" src="/shots/sharing-light.png" alt="Okno zapisywania kopii do udostępnienia z trzema opcjami i listą tego, co zawiera kopia">
 <img class="shot shot-dark" src="/shots/sharing-dark.png" alt="Okno zapisywania kopii do udostępnienia w ciemnym motywie">

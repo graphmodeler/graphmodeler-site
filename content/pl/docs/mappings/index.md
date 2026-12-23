@@ -424,6 +424,8 @@ To, co edytujesz, jest zachowywane, gdy przejdziesz na inną kartę i wrócisz.
 
 Jeśli klikniesz inne mapowanie na liście, gdy edytor zawiera niezapisane zmiany, program zapyta **Odrzucić swoje zmiany?** i nic nie zrobi, dopóki nie odpowiesz.
 
+Zamknięcie programu, gdy edytor zawiera niezapisane zmiany, też najpierw pyta: nie są one częścią projektu, dopóki nie zapiszesz mapowania.
+
 ## Ręczna zmiana SQL
 
 Mapowanie to dane w jego wierszu skryptu. SQL jest z nich tworzony i **nigdy nie jest odczytywany z powrotem**.

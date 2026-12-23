@@ -28,7 +28,7 @@ The app remembers which way you left the pane, for the next time you start it. T
 
 | On the strip | What it means |
 | --- | --- |
-| New, Open, Save, Save as, Save a copy for sharing, Undo, Redo, Publish and Publish all views | The same buttons as in the pane. |
+| New, Open, Save, Save as, Save a copy for sharing, Undo, Redo, Publish and Publish all views | The same buttons as in the pane. [Simple mode](/docs/simple-mode/) has no Undo or Redo. |
 | A red dot on **Save** | The project has changes that are not saved. |
 | A red number under the buttons | How many problems the data has, or files that could not be opened. Press it to open the whole pane and list them. |
 | A number in a gray badge, with the reset icon above it | How many [parameter values](#parameters) differ from the ones in the script, so that a run never depends on a value you cannot see. Press it to open the pane. |

@@ -6,7 +6,7 @@ description: "Tryb prosty to mniejsze okno do uruchamiania gotowego modelu: wybi
 
 Ktoś buduje model. Ktoś inny musi go tylko używać: wybrać plik z tego miesiąca, wpisać interesujący go dział i obejrzeć graf.
 
-**Tryb prosty** to okno dla tej drugiej osoby. Pokazuje to, co jest potrzebne do uruchomienia modelu, i nic, co mogłoby go zmienić, więc niewiele może pójść źle.
+**Tryb prosty** to okno dla tej drugiej osoby. Pokazuje to, co jest potrzebne do uruchomienia modelu, i żadnych narzędzi do jego edycji, więc niewiele może pójść źle.
 
 ::: info Gdzie jest przełącznik
 Przełącznik jest na [pasku tytułu](/pl/docs/title-bar/). Okno jest w trybie pełnym przy każdym uruchomieniu programu, a projekt może prosić o otwarcie
@@ -21,20 +21,20 @@ w trybie prostym (zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/)).
 | Część | Co zawiera |
 | --- | --- |
 | **Trzy karty** | [Diagram](/pl/docs/diagram/), [Graf wiedzy](/pl/docs/knowledge-graph/) i [DOT](/pl/docs/dot/), w osobnej tabletce. Kart, na których powstaje model, takich jak Dane, Style i SQL, tu nie ma. |
-| **Lewy panel** | **Nowy** i **Otwórz**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
+| **Lewy panel** | **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako** i **Zapisz kopię do udostępnienia**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
 | **Przycisk O programie** | Na [pasku tytułu](/pl/docs/title-bar/), tak jak w trybie pełnym, więc tutaj także można wpisać klucz licencyjny. |
 
 Pod przyciskami panel pokazuje wybór **Widoku stylów**, gdy projekt ma ich kilka, oraz komunikaty o grafie.
 
-::: info Bez Zapisz, Zapisz jako, Cofnij i Ponów
-Sesja w trybie prostym nigdy nie zmienia projektu, więc nie ma czego zapisywać. Skróty klawiszowe też nic nie robią.
+::: info Bez Cofnij i Ponów
+Tryb prosty nie edytuje modelu, więc nie ma czego cofać, a skróty klawiszowe nic nie robią. **Zapisz** i jego skróty działają tak jak w [trybie pełnym](/pl/docs/left-pane/#projekt).
 :::
 
 ### Na małym ekranie
 
 Gdy model zostanie uruchomiony, zwęź panel, aby zrobić miejsce dla diagramu: przyciskiem u góry panelu lub skrótem **Ctrl+B**.
 
-Wąski pasek zachowuje przyciski **Nowy**, **Otwórz**, **Uruchom** i **Publikuj**, więc model można uruchomić ponownie, na przykład po zmianie
+Wąski pasek zachowuje przyciski **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako**, **Zapisz kopię do udostępnienia**, **Uruchom** i **Publikuj**, więc model można uruchomić ponownie, na przykład po zmianie
 skoroszytu, bez rozwijania panelu. Zob. [Zwężanie panelu](/pl/docs/left-pane/#zwezanie-panelu).
 
 ## Uruchamianie modelu
@@ -47,11 +47,11 @@ skoroszytu, bez rozwijania panelu. Zob. [Zwężanie panelu](/pl/docs/left-pane/#
 - Naciśnij **Enter** w polu parametru, aby uruchomić model z klawiatury.
 - Jeśli autor to umożliwił, kliknij węzeł diagramu, aby zobaczyć model od tego węzła, a przyciskami **Wstecz** i **Naprzód** nad diagramem wróć. Zob. [Klikanie węzłów](/pl/docs/diagram/#klikanie-wezłow).
 
-::: info Uruchomienie nie zmienia projektu
-Uruchomienie zastępuje wiersze grafu, ale projekt nie jest uznawany za zmieniony: nic nie jest zapisywane ani oznaczane jako niezapisane, więc zamknięcie programu o nic nie pyta.
+::: info Po uruchomieniu może być co zapisać
+Uruchomienie zastępuje wiersze grafu. Jeśli nowe wiersze różnią się od tych w pliku, projekt jest oznaczany jako zmieniony: **Zapisz** je zachowuje, a zamknięcie programu najpierw pyta. Uruchomienie, które daje znów te same wiersze co w pliku, niczego nie oznacza.
 :::
 
-Wiersze zostają w pamięci, a **Publikuj** je zapisuje. Kolejne uruchomienie je zastępuje, a jeśli otworzysz plik ponownie, zobaczysz to, co zapisał autor.
+Dopóki nie zapiszesz, nowe wiersze są tylko w pamięci, a **Publikuj** je zapisuje do plików. Kolejne uruchomienie je zastępuje. Jeśli zamkniesz bez zapisywania, w pliku zostaje to, co w nim było.
 
 ## Parametry
 
@@ -87,9 +87,9 @@ w trybie pełnym. Wiersze utworzone przez pozostałe wiersze skryptu są nadal r
 
 ## Powrót do trybu pełnego
 
-Naciśnij ponownie przełącznik na pasku tytułu. Nic nie zostało zmienione, więc nic nie ginie.
+Naciśnij ponownie przełącznik na pasku tytułu. Nic nie ginie.
 
-Jeśli model został uruchomiony, utworzone przez niego wiersze są na karcie Dane, a projekt nie jest oznaczony jako zmieniony.
+Jeśli model został uruchomiony, utworzone przez niego wiersze są na karcie Dane, a projekt jest oznaczony jako zmieniony, gdy różnią się od tych w pliku.
 
 ## Jak przygotować model, który dobrze działa w trybie prostym
 

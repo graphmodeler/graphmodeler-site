@@ -142,7 +142,7 @@ Po modelu można się poruszać, klikając. Gdy jego skrypt ma symbol zastępczy
 <img class="shot shot-dark" src="/shots/diagram-explore-dark.png" alt="Karta Diagram po kliknięciu pracownika schematu organizacyjnego, w ciemnym motywie">
 
 - Węzeł, który można kliknąć, pokazuje wskaźnik, a gdy wskaźnik myszy jest na nim, delikatną poświatę. Jeśli model wybrał tylko niektóre style, węzły pozostałych stylów tego nie mają.
-- Skrypt jest uruchamiany tak samo jak przez **Uruchom SQL**. Jeśli część wierszy wpisałeś sam, program najpierw pyta, tak jak przy **Uruchom SQL**, a **Cofnij** je przywraca. W [trybie prostym](/pl/docs/simple-mode/) nic w projekcie się nie zmienia.
+- Skrypt jest uruchamiany tak samo jak przez **Uruchom SQL**. Jeśli część wierszy wpisałeś sam, program najpierw pyta, tak jak przy **Uruchom SQL**, a **Cofnij** je przywraca. [Tryb prosty](/pl/docs/simple-mode/) nie pyta i oznacza projekt jako zmieniony, gdy wiersze różnią się od tych w pliku.
 - **Wstecz** i **Naprzód**, w grupie **Przeglądaj** za powiększeniem, przechodzą do węzła klikniętego wcześniej i do następnego. Pokazują się tylko wtedy, gdy model ma symbol zastępczy wybierany kliknięciem.
 - Wartość wpisana w lewym panelu albo inny projekt zaczyna ścieżkę od nowa.
 - Kliknięcie, które nie znajduje wierszy, mówi o tym pod diagramem: **Brak wierszy dla** nazwy węzła.

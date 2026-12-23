@@ -145,7 +145,7 @@ A model can be walked by clicking. When its script has a placeholder that a clic
 <img class="shot shot-dark" src="/shots/diagram-explore-dark.png" alt="The Diagram tab after a click on an employee of an organization chart, in the dark theme">
 
 - A node that can be clicked shows a pointer, and a faint glow when the mouse pointer is on it. If the model chose only some styles, the nodes of the other styles do not.
-- The script runs just as **Run SQL** does. If you typed some of the rows yourself, the program asks first, as it does for **Run SQL**, and **Undo** brings them back. In [Simple mode](/docs/simple-mode/) nothing in the project changes.
+- The script runs just as **Run SQL** does. If you typed some of the rows yourself, the program asks first, as it does for **Run SQL**, and **Undo** brings them back. [Simple mode](/docs/simple-mode/) does not ask, and marks the project as changed when the rows differ from the ones in the file.
 - **Back** and **Forward**, in the group **Explore** after the zoom, go to the node you clicked before and to the next one. They show only when the model has a placeholder that a click chooses.
 - A value typed in the left pane, or another project, starts the trail again.
 - A click that finds no rows says so under the diagram: **No rows were produced for** the name of the node.

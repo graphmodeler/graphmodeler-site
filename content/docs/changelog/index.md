@@ -7,6 +7,24 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
+<!-- Unreleased: take out of this comment on release day, and set the date.
+## Version 1.10.2 (DATE)
+
+Fixes for work that could be lost. They come from a review of Graph Modeler using the latest AI models. **Please update.**
+
+**Fixed**
+
+- **Reload could empty your project file.** **View**, **Reload** started an empty project without asking, and the next **Save** wrote it over the file that had been open. **Reload** and **Force Reload** are no longer in the menu. On a Mac, closing the window and opening it again from the Dock could do the same.
+- **Text typed in a cell is kept when you click elsewhere.** Clicking **Save** or another tab without pressing Enter or Tab dropped it. Escape still drops it.
+- **Closing asks about drafts.** A mapping, placeholder or list being edited, or a style being designed, was lost without a question. A name still being typed counts too.
+- **A save that is cut off leaves the old file whole**, for example when the disk is full.
+- **Changes made while a save is still being written** are no longer counted as saved.
+
+**Changed**
+
+- **Simple mode can save.** It has **Save**, **Save as** and **Save a copy for sharing**, and a run or a click on a node that changes the rows marks the project as changed. See [Simple mode](/docs/simple-mode/).
+-->
+
 ## Version 1.10.1 (December 22, 2026)
 
 A security release. These changes come from a security review of Graph Modeler using the latest AI models, not from any incident in the wild.

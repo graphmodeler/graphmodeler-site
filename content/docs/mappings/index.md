@@ -423,6 +423,8 @@ What you are editing is kept when you go to another tab and come back.
 
 If you click another mapping in the list while the editor holds changes that were not saved, the program asks **Discard your changes?** and does nothing until you answer.
 
+Closing the program while the editor holds changes that were not saved asks first, too: they are not part of the project until you save the mapping.
+
 ## Changing the SQL by hand
 
 A mapping is data on its line of the script. The SQL is made from it, and **it is never read back**.

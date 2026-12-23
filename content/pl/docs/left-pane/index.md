@@ -28,7 +28,7 @@ Aplikacja zapamiętuje, w jakim stanie zostawiłeś panel, na następne uruchomi
 
 | Na pasku | Co oznacza |
 | --- | --- |
-| Nowy, Otwórz, Zapisz, Zapisz jako, Zapisz kopię do udostępnienia, Cofnij, Ponów, Publikuj i Publikuj wszystkie widoki | Te same przyciski co w panelu. |
+| Nowy, Otwórz, Zapisz, Zapisz jako, Zapisz kopię do udostępnienia, Cofnij, Ponów, Publikuj i Publikuj wszystkie widoki | Te same przyciski co w panelu. [Tryb prosty](/pl/docs/simple-mode/) nie ma Cofnij ani Ponów. |
 | Czerwona kropka na **Zapisz** | Projekt ma niezapisane zmiany. |
 | Czerwona liczba pod przyciskami | Ile problemów mają dane albo ilu plików nie udało się otworzyć. Naciśnij ją, aby otworzyć cały panel i zobaczyć ich listę. |
 | Liczba na szarym znaczku, nad nią ikona przywracania | Ile [wartości parametrów](#parametry) różni się od tych w skrypcie, aby uruchomienie nigdy nie zależało od wartości, której nie widać. Naciśnij ją, aby otworzyć panel. |
