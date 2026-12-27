@@ -489,3 +489,29 @@ a.gm-card:hover {
     0 16px 32px -8px rgba(0, 0, 0, 0.65),
     0 0 0 1px color-mix(in srgb, var(--vp-c-brand-1) 30%, transparent);
 }
+
+/* The top menu. The theme shows it in full from 768 px, where it does not fit: beside the sidebar of a documentation page, the English and
+   Polish menus need about 1050 px. The app opens these pages for people in all its languages, and a browser may translate them: long German
+   words need about 1170. Until there is room for those, the menu button of the phone layout stays. */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .VPNavBar .content-body .VPNavBarMenu,
+  .VPNavBar .content-body .VPNavBarExtra {
+    display: none;
+  }
+
+  .VPNavBar .content-body .VPNavBarHamburger {
+    display: flex;
+    margin-right: -16px;
+  }
+
+  .VPNav > .VPNavScreen {
+    display: block;
+  }
+}
+
+/* From 1280 px the language and the light and dark switch join the bar, so the words stand a little closer until there is room for them too. */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .VPNavBar .content-body .VPNavBarMenuLink {
+    padding: 0 8px;
+  }
+}
