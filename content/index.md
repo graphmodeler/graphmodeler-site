@@ -67,8 +67,8 @@ features:
 
 <Explainer
   name="excel-to-diagram"
-  heading="From a spreadsheet to a finished diagram"
-  intro="Watch a plain workbook become the London Tube map, step by step. Choose columns, run SQL, and pick shapes and colors. Three and a half minutes, no sound."
+  heading="From a spreadsheet to a finished graph"
+  intro="Watch a plain spreadsheet become the London Tube map, step by step. Choose columns, run SQL, pick shapes and colors, and add the facts that go into a Knowledge Graph. Three and a half minutes, no sound."
   title="Animated explainer: how the London Tube map is modeled in Graph Modeler"
 >
 
