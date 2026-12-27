@@ -9,6 +9,7 @@ import ExampleDiagram from './components/ExampleDiagram.vue';
 import ExampleFacts from './components/ExampleFacts.vue';
 import ExampleGallery from './components/ExampleGallery.vue';
 import ExampleKnowledgeViewer from './components/ExampleKnowledgeViewer.vue';
+import Explainer from './components/Explainer.vue';
 import ExtensionCards from './components/ExtensionCards.vue';
 import mediumZoom from 'medium-zoom';
 import './custom.css';
@@ -24,6 +25,7 @@ const theme: Theme = {
     app.component('ExampleFacts', ExampleFacts);
     app.component('ExampleGallery', ExampleGallery);
     app.component('ExampleKnowledgeViewer', ExampleKnowledgeViewer);
+    app.component('Explainer', Explainer);
     app.component('ExtensionCards', ExtensionCards);
   },
   setup() {

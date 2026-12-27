@@ -90,4 +90,4 @@ See [Placeholders](/docs/placeholders/).
 ## Where to see it
 
 The [kanban board](/examples/kanban-board/) puts a column of tasks in a cluster for each status. The [bands by decade](/examples/rock-bands-by-decade/) example nests a box for each genre inside a box for each decade, and the
-[London Underground](/examples/london-underground-views/) example groups stations by district and postcode area. Each download holds the whole script.
+[London Underground](/examples/london-underground-views/) example groups stations by postcode area, local authority and ward. Each download holds the whole script.

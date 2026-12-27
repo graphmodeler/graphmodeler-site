@@ -83,6 +83,18 @@ The **Examples** page (`content/examples/`, the menu item "Examples") is a galle
 - **Zips** are made with `node tools/make-zip.mjs <folder> <output.zip>` in the app's repository, because Windows PowerShell's `Compress-Archive` writes backslashes, which Mac and Linux unpack into one flat folder. An exchange file from the Excel tool is turned into a project with `node tools/convert-exchange.mjs`.
 - **Wording:** descriptive and plain ("This is a ..."), with a few numbers that were checked in the file. The stories behind an example belong on the blog of the Excel tool, which the page can link to.
 
+## The explainers
+
+An explainer is an animation that plays like a short silent video. Each is one HTML file, `content/public/explainers/<name>/index.html`, with its
+fonts beside it in `content/public/explainers/fonts/` (Inter and IBM Plex Sans, both under the SIL Open Font License), so nothing is loaded from another site.
+
+- **On a page:** `<Explainer name heading intro title />`, with the steps in words between its tags. In a frame, the file shows its player only and follows the
+  light and dark switch of the site. The home page has `excel-to-diagram`.
+- **By itself:** the file is also a whole page, at `/explainers/<name>/index.html`. It is `noindex`, so that a search leads to the page around it.
+- `how-it-draws` and `spreadsheet-to-answers` are not on any page yet, but anyone with the address can open them once the site is published.
+- The app's screens in an explainer are drawn, not screenshots. The file's own page says so; its player in a frame does not. When the app changes, look at
+  whether they still match.
+
 ## Search engines
 
 The site can be found by search engines: `LAUNCHED` in `content/.vitepress/config.mts` is `true`. Only the thank-you page is `noindex`.

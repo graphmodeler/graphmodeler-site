@@ -3,12 +3,13 @@
 draft: false
 title: "London Underground: a diagram for every line"
 tagline: "One dataset, a diagram for each subway line."
-description: "A model of the London Underground drawn as a diagram for each line, or for several lines together, from one set of stations and connections, with its Knowledge Graph."
+description: "A model of the London Underground drawn as a diagram for each line, or for several lines together, from one workbook, with its Knowledge Graph."
 thumbnail: /examples/london-underground-views/thumbnail.webp
 order: 2
 facts:
   - "17 views"
   - "377 stations"
+  - "503 connections"
   - "dot layout, left to right"
 ---
 
@@ -16,26 +17,63 @@ facts:
 
 <ExampleFacts />
 
-This is a model of the **London Underground** subway network: its stations, the connections between them on each line, and the districts and postcode areas the stations sit in. Every line has its own color. One project draws a single line, several lines together, or the whole map, depending on the view chosen.
+This is a model of the **London Underground**, with the DLR, the Elizabeth line and London Trams: 377 stations and 503 connections on 14 lines. The stations are grouped by postcode area, local authority and ward. Every line has its own color, and every station has a shape for its role. The same workbook draws a single line, several lines together, or the whole map.
 
-<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" interactive="/examples/london-underground-views/jubilee-interactive.svg" alt="The Jubilee line from Stanmore to Stratford: stations in hexagons, interchange stations as heavy circles, grouped by district and postcode area" caption="The Jubilee view. It opens in a new tab, where it can be zoomed and hovered." />
+<ExampleDiagram image="/examples/london-underground-views/jubilee.svg" interactive="/examples/london-underground-views/jubilee-interactive.svg" alt="The Jubilee line from Stanmore to Stratford: circles for interchanges, rounded boxes for the other stations, inside boxes for the postcode area, the local authority and the ward" caption="The Jubilee view. It opens in a new tab, where it can be zoomed and hovered." />
 
-<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" interactive="/examples/london-underground-views/central-and-dlr-interactive.svg" alt="The Central line and the Docklands Light Railway drawn together, with the interchanges between them" caption="The Central line and the DLR together, in a view of their own." />
+<ExampleDiagram image="/examples/london-underground-views/central-and-dlr.svg" interactive="/examples/london-underground-views/central-and-dlr-interactive.svg" alt="The Central line in red and the Docklands Light Railway in teal, drawn together, with the interchanges between them" caption="The Central line and the DLR together, in a view of their own." />
 
-<ExampleDiagram image="/examples/london-underground-views/london-underground-all.svg" interactive="/examples/london-underground-views/london-underground-all-interactive.svg" alt="The entire London Underground with all tube lines depicted: stations in hexagons, interchange stations as heavy circles, grouped by district and postcode area." caption="The whole map of the London Underground, with all stations, interchanges, and tube lines depicted."/>
+<ExampleDiagram image="/examples/london-underground-views/london-underground-all.svg" interactive="/examples/london-underground-views/london-underground-all-interactive.svg" alt="All 14 lines drawn together, with every station inside boxes for its postcode area, local authority and ward" caption="The whole map, with every station and line." />
 
-**Data sources.** The data in this example was compiled by hand from publicly available information and entered into a spreadsheet. It is not an export or a mirror of any site's data, and the sites are not affiliated with this example. Data was last checked on 25-Nov-2024 and may no longer be current. Check the sources below for the most up-to-date information.
+## What the shapes mean
 
-| Source                     | Topic                                                                                                     | 
-| -------------------------- | --------------------------------------------------------------------------------------------------------- | 
-| Transport for London (TfL) | [Tube map](https://content.tfl.gov.uk/standard-tube-map.pdf)                                              |
-| Transport for London (TfL) | [Stations, stops &amp; piers](https://tfl.gov.uk/travel-information/stations-stops-and-piers/)            |
-| Mapping London             | [The Tube Map](https://mappinglondon.co.uk/2015/the-tube-map/)                                            |
-| dannycox.me.uk             | [Stations by line](https://tubephotos.dannycox.me.uk/stationsbyline.html)                                 |
-| dannycox.me.uk             | [Station List](https://tubephotos.dannycox.me.uk/alphabeticalStationList.html)                            |
-| Wikipedia                  | [List of London Underground stations](https://en.wikipedia.org/wiki/List_of_London_Underground_stations/) |
-| doogal.co.uk               | [London Stations](https://www.doogal.co.uk/london_stations/)                                              |
-| doogal.co.uk               | [UK Postcodes](https://www.doogal.co.uk/UKPostcodes/ )                                                    |
+| Shape | Station role |
+| --- | --- |
+| Double circle | **Major Interchange**: connects four or more rail services |
+| Circle | **Interchange**: connects different lines or rail services |
+| Orange diamond | **Junction**: one line splits into branches |
+| Dark box | **Terminus**: the end of a line or branch |
+| Blue box | **Shared Line Station**: several lines on the same route |
+| White box | **Intermediate Station**: an ordinary stop on one line |
+
+Each station has one role, the first that applies in this order. An arrow on a connection means that trains run one way only.
+
+## Three ways to build it
+
+The download holds three projects that read the same workbook and make the same stations, connections, tooltips and properties, so the approaches can be compared.
+
+| Project | How a line is chosen | How it is built | Needs |
+| --- | --- | --- | --- |
+| `london-underground-using-views.json` | From the views in the left pane | SQL written by hand | 1.1.0 or later |
+| `london-underground-using-query-parameters.json` | From a list in the left pane: one line, several lines or (All) | [Mappings](/docs/mappings/) | 1.10.0 or later |
+| `london-underground-using-clicks.json` | By clicking a line in a legend on the diagram | [Mappings](/docs/mappings/) | 1.10.0 or later |
+
+## Where the data comes from
+
+The original lists were compiled by hand from publicly available information on 25 November 2024. On 24 December 2026 they were checked and extended with data from Transport for London, the Office for National Statistics and the other sources below. The data may no longer be current, so check the sources for the most up-to-date information. The sites are not affiliated with this example and do not endorse it.
+
+| Source | Topic |
+| --- | --- |
+| Transport for London (TfL) | [Stations, stops &amp; piers](https://tfl.gov.uk/travel-information/stations-stops-and-piers/) |
+| Transport for London (TfL) | [Tube map](https://content.tfl.gov.uk/standard-tube-map.pdf) |
+| Transport for London (TfL) | [Routes, station names, coordinates, fare zones and timetables](https://api.tfl.gov.uk/) |
+| Transport for London (TfL) | [Official line colors](https://content.tfl.gov.uk/tfl-colour-standard.pdf) |
+| Transport for London (TfL) | [Walking links between stations](https://foi.tfl.gov.uk/FOI-2034-2223/Appendices.pdf) |
+| Office for National Statistics | [Ward and local authority boundaries](https://geoportal.statistics.gov.uk/) |
+| postcodes.io | [Postcode checks](https://postcodes.io/) |
+| Mapping London | [The Tube Map](https://mappinglondon.co.uk/2015/the-tube-map/) |
+| dannycox.me.uk | [Stations by line](https://tubephotos.dannycox.me.uk/stationsbyline.html) |
+| dannycox.me.uk | [Station List](https://tubephotos.dannycox.me.uk/alphabeticalStationList.html) |
+| doogal.co.uk | [London Stations](https://www.doogal.co.uk/london_stations/) |
+| doogal.co.uk | [UK Postcodes](https://www.doogal.co.uk/UKPostcodes/) |
+| Wikipedia | [List of London Underground stations](https://en.wikipedia.org/wiki/List_of_London_Underground_stations) |
+| Wikipedia | [London Underground](https://en.wikipedia.org/wiki/London_Underground) |
+| Wikipedia | [Elizabeth line](https://en.wikipedia.org/wiki/Elizabeth_line) |
+| Wikipedia | [Docklands Light Railway](https://en.wikipedia.org/wiki/Docklands_Light_Railway) |
+| Wikipedia | [List of Docklands Light Railway stations](https://en.wikipedia.org/wiki/List_of_Docklands_Light_Railway_stations) |
+| Wikipedia | [Tramlink](https://en.wikipedia.org/wiki/Tramlink) |
+
+Powered by TfL Open Data. Source: Office for National Statistics licensed under the [Open Government Licence v.3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains OS data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Some facts are from Wikipedia, available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Key aspects
 
@@ -45,40 +83,48 @@ This is a model of the **London Underground** subway network: its stations, the 
   <img class="shot shot-dark" src="/shots/styles-views-dark.png" alt="The Styles tab in the dark theme: a row for each tube line, with a picture of its colored line, and a column for each view with a tick where the view uses that line">
 
   *The Styles tab: each style is a row and each view is a column. The ticks form a diagonal, because each line's view uses that line.*
-- **Choose the lines from a list.** The second project, `london-underground-using-query-parameters.json`, has no views. Its `{tubelines}` placeholder points to a list of the tube lines read from the spreadsheet, and the [left pane](/docs/left-pane/) shows it as a list where one line, several lines or (All) can be ticked. The choice is written as a comma list such as `DLR,Bakerloo`, which the edge mapping reads with "is one of". This project needs Graph Modeler 1.10.0 or later; the one with views opens in any version.
-- **A title for every view.** The `{view}` placeholder puts the name of the view being drawn on each diagram. See [Placeholders](/docs/placeholders/#the-view-and-the-project).
-- **Clusters.** The stations are grouped by district and by postcode area, in boxes inside boxes. See [Group rows into clusters](/docs/sql-extensions/clusters/).
-- **Short queries.** Three short SQL queries make the model from the spreadsheet: one for the connections, one for the stations and one for the title. See [The SQL tab](/docs/sql/).
-- **Tooltips.** Including informative tooltips makes graphs easier to explore. 
-  | ![](./tooltip.png) |
-  | :----------------- |
-  | *Example tooltip for the Hounslow Central station* |
-  
+- **Choose the lines from a list.** In the query parameters project, the `{tubelines}` placeholder points to a list of the tube lines read from the workbook, and the [left pane](/docs/left-pane/#a-box-that-has-a-list) shows it as a list where one line, several lines or (All) can be ticked. The choice is written as a comma list such as `DLR,Bakerloo`, which the edge mappings read with "is one of". See [Choose from a list](/docs/placeholders/#choose-from-a-list).
+- **Click a line in the legend.** In the clicks project, the diagram has a legend with a node for each line. Clicking one runs the script again and draws that line, and the chosen line gets a double border. See [Let a click choose the value](/docs/placeholders/#let-a-click-choose-the-value).
+- **A title for every view.** In the views project, the `{view}` placeholder puts the name of the view being drawn on each diagram. See [Placeholders](/docs/placeholders/#the-view-and-the-project).
+- **Clusters.** The stations are grouped by postcode area, local authority and ward, in boxes inside boxes. See [Group rows into clusters](/docs/sql-extensions/clusters/).
+- **Built up in steps.** Three SQL queries make the full model of the views project: one for the connections, one for the stations and one for the title. The script also holds simpler versions of them, tagged Filter 1 to Filter 7, which build the model up from bare connections to the finished diagram. See [The SQL tab](/docs/sql/).
+- **One-way track.** The mapping projects use one edge mapping for two-way track and one for one-way track, which adds the arrow.
+- **Tooltips.** Informative tooltips make a graph easier to explore. The tooltip of Hounslow Central reads:
 
-  In this example each tooltip surfaces key details directly in the SVG output:
+  ```text
+  Hounslow Central Intermediate Station
 
-  - **Stations** and **Interchanges** tooltips show name, neighborhood, postal area, postal code, latitude and longitude.  
-  - **Line** tooltips, in the second project (`london-underground-using-query-parameters.json`), name the tube line, such as `Central`. The first project gives its lines no tooltip, so a published SVG shows only the two stations a line joins, such as `Baker Street--Bond Street`, which Graphviz writes by itself.
-  - **Cluster** tooltips show the geographic region used for grouping.
+  Hounslow Central
+  Hounslow
+  Twickenham
+  TW3 1JG
 
-  Rest the pointer on a station, interchange or district on the **Diagram** tab to read its tooltip. They are in the published file too: choose `svg` as the **Format** under [Settings](/docs/settings/#publishing) before pressing **Publish** in the left pane, and open the file in a browser.
+  Latitude: 51.471295
+  Longitude: -0.366578
+  ```
+
+  - **Stations** show their name and role, then the ward, local authority, postcode area, postcode, latitude and longitude.
+  - **Connections** show the line, the two stations, the distance and the run time, such as `Jubilee: Canary Wharf to North Greenwich, 1.6 (km), 2 (min)`.
+  - **Clusters** show the name of the area.
+
+  Rest the pointer on a station, connection or area on the **Diagram** tab to read its tooltip. They are in the published file too: choose `svg` as the **Format** under [Settings](/docs/settings/#publishing) before pressing **Publish** in the left pane, and open the file in a browser.
 
   > [!NOTE] Why tooltips matter
-  > Large network diagrams can be visually dense, especially when many lines and stations overlap. Tooltips provide a lightweight way to surface key details without cluttering the map. They let you explore stations, interchanges, lines, and postal regions directly in the SVG, giving you context on demand while keeping the diagram clean and readable.
+  > Large network diagrams can be visually dense, especially when many lines and stations overlap. Tooltips provide a lightweight way to surface key details without cluttering the map. They let you explore stations, connections and areas directly in the SVG, giving you context on demand while keeping the diagram clean and readable.
 
 ## Knowledge Graph
 
-The Jubilee view as a Knowledge Graph: 27 stations, 17 clusters (the districts and postcode areas) and 26 connections, about 13,300 characters written compactly, or an estimated 3,600 tokens. The file lists every style with its meaning, and each station with its
-tooltip and its cluster, so a program can answer what the picture only shows, such as which stations on the line are interchanges (ten).
+The Jubilee view as a Knowledge Graph: 27 stations, 40 clusters (the postcode areas, local authorities and wards) and 26 connections, about 21,500 characters written compactly, or an estimated 5,800 tokens. The file lists every style with its meaning, each station with its
+facts, such as its lines, fare zone and yearly passengers, and each connection with its distance and run time. So a program can answer what the picture only shows, such as which stations on the line are interchanges (15, four of them major).
 
 <ExampleKnowledgeViewer light="/examples/london-underground-views/jubilee-knowledge-graph-viewer-light.html" dark="/examples/london-underground-views/jubilee-knowledge-graph-viewer-dark.html" title="The Knowledge Graph of the Jubilee view, in the viewer of Graph Modeler" :height="560" />
 
-See [The Knowledge Graph tab](/docs/knowledge-graph/).
+The download has a Knowledge Graph for every view, a guide with 15 prompts to try with an AI tool, and the full replies Claude gave when the prompts were tested. See [The Knowledge Graph tab](/docs/knowledge-graph/).
 
 ## Download
 
-<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="126 KB">
-Two projects (one with a view for each line, one where lines are chosen from a list), the spreadsheet and the Knowledge Graph of the Jubilee view.
+<ExampleDownload file="/examples/london-underground-views/london-underground-example.zip" size="420 KB">
+Three projects (a view for each line, lines chosen from a list, and lines chosen by a click), the workbook, a Knowledge Graph for each of the 17 views, and a guide to AI prompts with test answers.
 </ExampleDownload>
 
 If you use Graph Modeler for client work, a [commercial license](/pricing/) is needed; for learning and your own projects it is free.

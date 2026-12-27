@@ -90,4 +90,4 @@ Zob. [Symbole zastępcze](/pl/docs/placeholders/).
 ## Gdzie to zobaczyć
 
 [Tablica kanban](/pl/examples/kanban-board/) umieszcza kolumnę zadań w klastrze dla każdego statusu. Przykład [zespołów według dekad](/pl/examples/rock-bands-by-decade/) zagnieżdża ramkę dla każdego gatunku w ramce dla każdej dekady, a przykład
-[metra londyńskiego](/pl/examples/london-underground-views/) grupuje stacje według dzielnicy i obszaru kodu pocztowego. Każdy plik do pobrania zawiera cały skrypt.
+[metra londyńskiego](/pl/examples/london-underground-views/) grupuje stacje według obszaru kodu pocztowego, jednostki samorządu i okręgu wyborczego. Każdy plik do pobrania zawiera cały skrypt.
