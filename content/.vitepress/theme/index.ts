@@ -12,6 +12,7 @@ import ExampleKnowledgeViewer from './components/ExampleKnowledgeViewer.vue';
 import Explainer from './components/Explainer.vue';
 import ExtensionCards from './components/ExtensionCards.vue';
 import mediumZoom from 'medium-zoom';
+import HomeAsk from './components/home/HomeAsk.vue';
 import HomeDownload from './components/home/HomeDownload.vue';
 import HomeExamples from './components/home/HomeExamples.vue';
 import HomeFacts from './components/home/HomeFacts.vue';
@@ -34,6 +35,7 @@ const theme: Theme = {
     app.component('ExampleKnowledgeViewer', ExampleKnowledgeViewer);
     app.component('Explainer', Explainer);
     app.component('ExtensionCards', ExtensionCards);
+    app.component('HomeAsk', HomeAsk);
     app.component('HomeDownload', HomeDownload);
     app.component('HomeExamples', HomeExamples);
     app.component('HomeFacts', HomeFacts);

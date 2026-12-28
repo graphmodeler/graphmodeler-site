@@ -38,6 +38,9 @@ screenshots, and the English page has an explainer. The example at the top is th
 `order-process-by-hand`, and the three examples lower down are named in `home.examples.show`. The licensing words repeat
 the Pricing page, and change with it. The share picture, `content/public/og-image.png`, shows the same example.
 
+The questions and answers in `HomeAsk` are shortened from the test answers in the London Underground download. When that document
+or the data changes, check them again.
+
 ## A new release
 
 The version, date, file names and sizes on the Download pages are kept once, in `content/.vitepress/release.json`. The English

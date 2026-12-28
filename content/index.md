@@ -86,6 +86,32 @@ home:
           - title: "DOT"
             text: "The Graphviz source, to use anywhere."
             link: "/docs/dot/"
+  ask:
+    heading: "Ask your graph a question"
+    intro: "A diagram shows what connects to what. The Knowledge Graph also records what it means, so an AI tool you choose can answer from it."
+    cards:
+      - title: "What if?"
+        about: "London Underground, 377 stations"
+        question: "If Camden Town closed and no trains could pass through it, which stations would be cut off?"
+        answer: "20 stations would be cut off, not counting Camden Town itself. They are all on the Northern line, and they would split into two separate groups."
+        basis: "Used: source, target, style, direction"
+      - title: "Best route"
+        about: "London Underground, 377 stations"
+        question: "What is the best route from Brixton to Canary Wharf with only one change, and the fastest with any number?"
+        answer: "Best route with one change: 16.5 minutes. Change at Green Park. … Fastest route with any number of changes: 14.5 minutes, with two changes."
+        basis: "Running time only. Used: runTimeMin, direction, style"
+      - title: "What is missing"
+        about: "Jubilee line, 27 stations"
+        question: "Which stations have step-free access, and how much is a ticket from Stanmore to Waterloo?"
+        answer: "The file can’t answer either question. … No property covers step-free access, lifts or accessibility. … The file has no prices."
+        basis: "Not in the file: step-free access, ticket prices"
+    note: "Shortened replies from Claude, an AI tool, tested on December 26, 2026. Graph Modeler creates the Knowledge Graph file. You give it to an AI tool of your choice, along with your prompt."
+    example:
+      text: "The example, with all 15 prompts and replies"
+      link: "/examples/london-underground-views/"
+    about:
+      text: "About the Knowledge Graph"
+      link: "/docs/knowledge-graph/"
   examples:
     heading: "Built with it"
     intro: "Each example is a downloadable project you can open and modify."
@@ -139,6 +165,8 @@ Explore the project, workbook, and diagrams in the [London Underground example](
 </Explainer>
 
 </div>
+
+<HomeAsk />
 
 <AppShowcase
   heading="The application"

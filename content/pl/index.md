@@ -86,6 +86,32 @@ home:
           - title: "DOT"
             text: "Kod źródłowy Graphviz, do użycia gdziekolwiek."
             link: "/pl/docs/dot/"
+  ask:
+    heading: "Zadaj pytanie swojemu grafowi"
+    intro: "Diagram pokazuje, co z czym się łączy. Graf wiedzy zapisuje też, co to znaczy, więc wybrane przez Ciebie narzędzie AI może na tej podstawie odpowiadać."
+    cards:
+      - title: "A gdyby?"
+        about: "Metro londyńskie, 377 stacji"
+        question: "Gdyby zamknięto stację Camden Town i żaden pociąg nie mógł przez nią przejechać, które stacje zostałyby odcięte?"
+        answer: "Odciętych zostałoby 20 stacji, nie licząc samej Camden Town. Wszystkie leżą na linii Northern i podzieliłyby się na dwie osobne grupy."
+        basis: "Użyte: source, target, style, direction"
+      - title: "Najlepsza trasa"
+        about: "Metro londyńskie, 377 stacji"
+        question: "Jaka jest najlepsza trasa z Brixton do Canary Wharf z jedną przesiadką, a jaka najszybsza z dowolną ich liczbą?"
+        answer: "Najlepsza trasa z jedną przesiadką: 16,5 minuty. Przesiadka na Green Park. … Najszybsza trasa z dowolną liczbą przesiadek: 14,5 minuty, z dwiema przesiadkami."
+        basis: "Tylko czas jazdy. Użyte: runTimeMin, direction, style"
+      - title: "Czego brakuje"
+        about: "Linia Jubilee, 27 stacji"
+        question: "Na których stacjach jest dostęp bez schodów i ile kosztuje bilet ze Stanmore do Waterloo?"
+        answer: "Plik nie pozwala odpowiedzieć na żadne z tych pytań. … Żadna właściwość nie opisuje dostępu bez schodów, wind ani dostępności. … W pliku nie ma cen."
+        basis: "Brak w pliku: dostęp bez schodów, ceny biletów"
+    note: "Skrócone i przetłumaczone odpowiedzi Claude, narzędzia AI, z testu z 26 grudnia 2026 r. Graph Modeler tworzy plik grafu wiedzy. Ty przekazujesz go wybranemu narzędziu AI razem ze swoim poleceniem."
+    example:
+      text: "Przykład ze wszystkimi 15 pytaniami i odpowiedziami"
+      link: "/pl/examples/london-underground-views/"
+    about:
+      text: "O grafie wiedzy"
+      link: "/pl/docs/knowledge-graph/"
   examples:
     heading: "Zbudowane w programie"
     intro: "Każdy przykład można pobrać jako projekt, otworzyć i zmienić."
@@ -124,6 +150,10 @@ home:
 <HomeFacts />
 
 <HomeSteps />
+
+<div class="gm-tint">
+<HomeAsk />
+</div>
 
 <AppShowcase
   heading="Program"
