@@ -1,0 +1,590 @@
+/* The home page (both languages say `pageClass: gm-home`). Nothing here applies to another page. */
+
+/* IBM Plex Sans, which the site already has for the explainers, for the headlines. */
+@font-face {
+  font-family: 'GM Plex';
+  src: url('/explainers/fonts/IBMPlexSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+.gm-home {
+  --gm-paper: #f6f4ef;
+  --gm-tint: #eef3f4;
+  --gm-card: #ffffff;
+  --gm-line: #dcd8ce;
+  --gm-grid: rgba(14, 116, 144, 0.09);
+  --gm-deep: #10222b;
+  --gm-deep-ink: #e8f1f4;
+  --gm-deep-muted: #9fb6c0;
+  --gm-end: #0e7490;
+  --gm-on-brand: #ffffff;
+  --gm-shadow: 0 24px 48px -20px rgba(16, 34, 43, 0.35);
+}
+
+.dark .gm-home {
+  --gm-paper: #151b20;
+  --gm-tint: #20282f;
+  --gm-card: #232b32;
+  --gm-line: #343f47;
+  --gm-grid: rgba(44, 181, 209, 0.08);
+  --gm-deep: #0d1317;
+  --gm-deep-muted: #8fa6b0;
+  --gm-end: #10586b;
+  --gm-on-brand: #06232b;
+  --gm-shadow: 0 28px 56px -20px rgba(0, 0, 0, 0.75);
+}
+
+/* The bands reach the footer. */
+.gm-home .VPHome {
+  margin-bottom: 0;
+}
+
+.gm-home h1,
+.gm-home h2,
+.gm-home h3 {
+  font-family: 'GM Plex', var(--vp-font-family-base);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.gm-home h2 {
+  font-size: 34px;
+  /* Where a heading does need two lines, they are about equal, so that no word is left alone. */
+  text-wrap: balance;
+}
+
+.gm-home h3 {
+  font-size: 19px;
+}
+
+.gm-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.gm-section {
+  padding: 80px 0;
+}
+
+.gm-head {
+  margin-bottom: 38px;
+}
+
+/* The line under a heading is kept narrow; the heading itself has the whole width. */
+.gm-head p {
+  max-width: 680px;
+  margin-top: 12px;
+  color: var(--vp-c-text-2);
+}
+
+.gm-tint {
+  background: var(--gm-tint);
+  border-top: 1px solid var(--gm-line);
+  border-bottom: 1px solid var(--gm-line);
+}
+
+.gm-home .gm-button {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1.5px solid var(--vp-c-brand-1);
+  border-radius: 6px;
+  background: var(--vp-c-brand-1);
+  color: var(--gm-on-brand);
+  font-weight: 700;
+}
+
+.gm-home .gm-button.gm-quiet {
+  border-color: var(--gm-line);
+  background: var(--gm-card);
+  color: var(--vp-c-text-1);
+}
+
+.gm-home .gm-button:hover {
+  filter: brightness(1.08);
+}
+
+/* The top: grid paper, words beside the example. */
+.gm-hero {
+  background-color: var(--gm-paper);
+  background-image:
+    linear-gradient(var(--gm-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--gm-grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  border-top: 1px solid var(--gm-line);
+  border-bottom: 1px solid var(--gm-line);
+}
+
+.gm-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: 48px;
+  align-items: center;
+  padding-top: 52px;
+  padding-bottom: 56px;
+}
+
+.gm-eyebrow {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--vp-c-brand-1);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.gm-home .gm-hero h1 {
+  font-size: clamp(40px, 5.2vw, 68px);
+  line-height: 1.08;
+}
+
+.gm-line {
+  display: block;
+}
+
+.gm-accent {
+  color: var(--vp-c-brand-1);
+}
+
+.gm-lead {
+  max-width: 500px;
+  margin: 20px 0 26px;
+  color: var(--vp-c-text-2);
+  font-size: 18px;
+}
+
+.gm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gm-terms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 500px;
+  margin-top: 18px;
+  border: 1px solid var(--gm-line);
+  border-radius: 6px;
+  background: var(--gm-card);
+}
+
+.gm-terms > div {
+  padding: 10px 14px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.gm-terms > div + div {
+  border-left: 1px solid var(--gm-line);
+}
+
+.gm-terms strong {
+  font-weight: 700;
+  display: block;
+  color: var(--vp-c-text-1);
+  font-size: 15px;
+}
+
+.gm-terms a,
+.gm-released a,
+.gm-more a {
+  color: var(--vp-c-brand-1);
+}
+
+.gm-terms a:hover,
+.gm-released a:hover,
+.gm-more a:hover {
+  text-decoration: underline;
+}
+
+.gm-open {
+  max-width: 520px;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.gm-released {
+  margin-top: 12px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+}
+
+/* The example: rows, then the diagram Graphviz draws from them, then a line of the Knowledge Graph. */
+.gm-sheet,
+.gm-drawn,
+.gm-json {
+  border: 1px solid var(--gm-line);
+  border-radius: 8px;
+  background: var(--gm-card);
+  box-shadow: var(--gm-shadow);
+}
+
+.gm-sheet {
+  overflow: hidden;
+}
+
+.gm-sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.gm-sheet th,
+.gm-sheet td {
+  padding: 4px 9px;
+  border: 1px solid var(--gm-line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.gm-sheet thead th {
+  background: var(--gm-tint);
+}
+
+.gm-sheet tbody th {
+  width: 32px;
+  background: var(--gm-tint);
+  color: var(--vp-c-text-2);
+  font-weight: 400;
+  text-align: center;
+}
+
+.gm-sheet td i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+}
+
+.gm-sheet i.gm-node {
+  background: #2b72d0;
+}
+
+.gm-sheet i.gm-edge {
+  background: #e07b1a;
+}
+
+.gm-sheet td span {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: var(--gm-tint);
+}
+
+.gm-arrow {
+  padding: 10px 0;
+  color: var(--vp-c-brand-1);
+  font-family: 'GM Plex', var(--vp-font-family-base);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* White in both themes: the diagram is made for a light page. */
+.gm-drawn {
+  padding: 10px;
+  background: #ffffff;
+}
+
+.gm-drawn img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gm-home .gm-json {
+  width: 78%;
+  margin-left: auto;
+  padding: 10px 14px;
+  border-color: transparent;
+  background: var(--gm-deep);
+  color: var(--gm-deep-ink);
+  font: 12px/1.55 var(--vp-font-family-mono);
+}
+
+.gm-json small {
+  display: block;
+  color: var(--gm-deep-muted);
+  font-size: 11px;
+}
+
+.gm-json u {
+  color: #7fd3e6;
+  text-decoration: none;
+}
+
+/* Four facts */
+.gm-facts-band {
+  background: var(--gm-deep);
+  color: var(--gm-deep-ink);
+}
+
+.gm-facts-band ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.gm-facts-band strong {
+  display: block;
+  font-family: 'GM Plex', var(--vp-font-family-base);
+}
+
+.gm-facts-band span {
+  display: block;
+  color: var(--gm-deep-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* Three steps, in the colors of the app's tab groups: Data, Look, Output. */
+.gm-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--gm-line);
+}
+
+.gm-step {
+  padding: 24px 26px 0 0;
+}
+
+.gm-step + .gm-step {
+  padding-left: 26px;
+  border-left: 1px solid var(--gm-line);
+}
+
+.gm-step::before {
+  display: block;
+  width: 44px;
+  height: 5px;
+  margin-bottom: 16px;
+  background: #1d9e75;
+  content: '';
+}
+
+.gm-step:nth-child(2)::before {
+  background: #7f77dd;
+}
+
+.gm-step:nth-child(3)::before {
+  background: #d85a30;
+}
+
+.gm-step ul {
+  margin-top: 14px;
+}
+
+.gm-step li {
+  padding: 9px 0;
+  border-top: 1px dashed var(--gm-line);
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+}
+
+.gm-step li a {
+  display: block;
+  color: var(--vp-c-brand-1);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.gm-step li a:hover {
+  text-decoration: underline;
+}
+
+/* The explainer, on a tinted band with its words set to the left like the other sections. */
+.gm-home .gm-tint .gm-explainer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.gm-home .gm-tint .gm-explainer h2,
+.gm-home .gm-tint .gm-explainer-intro {
+  margin-left: 0;
+  text-align: left;
+}
+
+.gm-home .gm-tint .gm-explainer-intro {
+  max-width: 680px;
+}
+
+.gm-home .gm-tint .gm-explainer h2 {
+  font-size: 34px;
+}
+
+.gm-home .gm-explainer-words {
+  text-align: center;
+}
+
+.gm-home .gm-explainer-words a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
+/* Examples */
+.gm-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gm-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 12px;
+  border: 1px solid var(--gm-line);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.gm-examples a:hover img {
+  border-color: var(--vp-c-brand-1);
+}
+
+.gm-examples span {
+  display: block;
+  margin-top: 4px;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+}
+
+.gm-more {
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+/* Free beside commercial */
+.gm-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gm-plan {
+  padding: 26px;
+  border: 1px solid var(--gm-line);
+  border-radius: 8px;
+  background: var(--gm-card);
+}
+
+.gm-plan-paid {
+  border-top: 4px solid var(--vp-c-brand-1);
+}
+
+.gm-plan p {
+  margin-bottom: 18px;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+}
+
+.gm-plan .gm-price {
+  margin: 10px 0 2px;
+  color: var(--vp-c-text-1);
+  font-family: 'GM Plex', var(--vp-font-family-base);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.gm-price small {
+  color: var(--vp-c-text-2);
+  font-family: var(--vp-font-family-base);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* The last band */
+.gm-end {
+  background: var(--gm-end);
+  color: #ffffff;
+  text-align: center;
+}
+
+.gm-end p {
+  margin: 12px 0 26px;
+}
+
+.gm-home .gm-end .gm-button.gm-quiet {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #10222b;
+}
+
+@media (max-width: 900px) {
+  .gm-hero-grid,
+  .gm-flow,
+  .gm-examples,
+  .gm-plans {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gm-facts-band ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gm-step + .gm-step {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .gm-section {
+    padding: 52px 0;
+  }
+
+  .gm-home .gm-json {
+    width: 100%;
+  }
+
+  .gm-home h2,
+  .gm-home .gm-tint .gm-explainer h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .gm-home .gm-tint .gm-explainer {
+    padding: 52px 0;
+  }
+
+  .gm-home .gm-tint .gm-explainer h2,
+  .gm-home .gm-tint .gm-explainer-intro,
+  .gm-home .gm-explainer-words {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .gm-terms,
+  .gm-facts-band ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gm-terms > div + div {
+    border-top: 1px solid var(--gm-line);
+    border-left: 0;
+  }
+
+  .gm-sheet .gm-label-column {
+    display: none;
+  }
+
+  .gm-sheet th,
+  .gm-sheet td {
+    padding: 3px 5px;
+    white-space: normal;
+  }
+}

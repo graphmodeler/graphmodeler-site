@@ -18,7 +18,7 @@ The owner is not a git expert. Explain what a git step does, in plain words, bef
 
 - Pages that describe an unreleased version stay on a branch until release day, so that `main` can always be published.
 - In What's new (`content/docs/changelog/`), an entry for an unreleased version stays inside an HTML comment until then.
-- On release day: the version, date, file names and sizes in `content/.vitepress/release.json`, which fills in both Download pages (English and Polish), and the What's new entry with its date in both languages. Do not write release values on a Download page; use its `%%release.…%%` markers (see `README.md`). Check the live pages afterwards.
+- On release day: the version, date, file names and sizes in `content/.vitepress/release.json`, which fills in both Download pages (English and Polish) and the version line of both home pages, and the What's new entry with its date in both languages. Do not write release values on a Download page; use its `%%release.…%%` markers (see `README.md`). Check the live pages afterwards.
 - Verify what a page says in the app. Do not describe a feature from memory.
 
 ## Pages

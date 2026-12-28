@@ -138,6 +138,41 @@ function fillRelease(src: string, relativePath: string): string {
 
 const SITE = 'https://graphmodeler.com';
 
+/**
+ * The product, its systems and its two prices in a form a search engine or an AI can read without guessing. The home and Pricing pages
+ * carry it. It repeats what those pages say, and must change with them.
+ */
+function softwareApplication(polish: boolean) {
+  const pricing = `${SITE}${polish ? '/pl' : ''}/pricing/`;
+  return {
+    '@type': 'SoftwareApplication',
+    '@id': `${SITE}/#software`,
+    name: 'Graph Modeler',
+    url: `${SITE}/`,
+    description: polish
+      ? 'Oprogramowanie do tworzenia diagramów grafów i grafów wiedzy ze skoroszytu, pliku CSV lub bazy danych, rysowanych przez Graphviz.'
+      : 'Graph diagramming software that turns a spreadsheet, CSV file or database into Graphviz diagrams and Knowledge Graphs.',
+    applicationCategory: 'DeveloperApplication',
+    operatingSystem: 'Windows, macOS, Linux',
+    offers: [
+      {
+        '@type': 'Offer',
+        name: polish ? 'Użytek osobisty i niekomercyjny' : 'Personal and non-commercial use',
+        price: '0',
+        priceCurrency: 'USD',
+        url: pricing,
+      },
+      {
+        '@type': 'Offer',
+        name: polish ? 'Licencja komercyjna, jednorazowo, bez subskrypcji' : 'Commercial license, one-time, no subscription',
+        price: '99',
+        priceCurrency: 'USD',
+        url: pricing,
+      },
+    ],
+  };
+}
+
 /** False until the launch: while it is, every page tells search engines to stay away. */
 const LAUNCHED = true;
 
@@ -264,8 +299,10 @@ export default defineConfig({
         ['link', { rel: 'alternate', hreflang: 'x-default', href: englishUrl }]
       );
     }
-    // Only the home page says who the site is: the name and logo that a search engine may show beside the address.
+    // Only the home page says who the site is: the name and logo that a search engine may show beside the address. It also describes the
+    // product, with the released version from release.json.
     if (pageData.relativePath === 'index.md' || pageData.relativePath === 'pl/index.md') {
+      const release: Release = JSON.parse(readFileSync(RELEASE_FILE, 'utf8'));
       head.push([
         'script',
         { type: 'application/ld+json' },
@@ -287,44 +324,19 @@ export default defineConfig({
               logo: `${SITE}/apple-touch-icon.png`,
               contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'support@graphmodeler.com' },
             },
+            {
+              ...softwareApplication(isPolish),
+              softwareVersion: release.version,
+              dateModified: release.date,
+              downloadUrl: `${SITE}${isPolish ? '/pl' : ''}/download/`,
+              screenshot: `${SITE}/shots/full-app-light.png`,
+            },
           ],
         }),
       ]);
     }
-    // The pricing page states the product, its systems and its two prices in a form a search engine or an AI can read without guessing.
-    // It repeats what the page says, and must change with it.
     if (pageData.relativePath === 'pricing/index.md' || pageData.relativePath === 'pl/pricing/index.md') {
-      head.push([
-        'script',
-        { type: 'application/ld+json' },
-        JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'SoftwareApplication',
-          name: 'Graph Modeler',
-          url: `${SITE}/`,
-          description: isPolish
-            ? 'Oprogramowanie do tworzenia diagramów grafów i grafów wiedzy ze skoroszytu, pliku CSV lub bazy danych, rysowanych przez Graphviz.'
-            : 'Graph diagramming software that turns a spreadsheet, CSV file or database into Graphviz diagrams and Knowledge Graphs.',
-          applicationCategory: 'DeveloperApplication',
-          operatingSystem: 'Windows, macOS, Linux',
-          offers: [
-            {
-              '@type': 'Offer',
-              name: isPolish ? 'Użytek osobisty i niekomercyjny' : 'Personal and non-commercial use',
-              price: '0',
-              priceCurrency: 'USD',
-              url: `${SITE}${isPolish ? '/pl' : ''}/pricing/`,
-            },
-            {
-              '@type': 'Offer',
-              name: isPolish ? 'Licencja komercyjna, jednorazowo, bez subskrypcji' : 'Commercial license, one-time, no subscription',
-              price: '99',
-              priceCurrency: 'USD',
-              url: `${SITE}${isPolish ? '/pl' : ''}/pricing/`,
-            },
-          ],
-        }),
-      ]);
+      head.push(['script', { type: 'application/ld+json' }, JSON.stringify({ '@context': 'https://schema.org', ...softwareApplication(isPolish) })]);
     }
     return head;
   },

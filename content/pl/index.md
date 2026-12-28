@@ -1,72 +1,133 @@
 ---
 layout: home
+pageClass: gm-home
+markdownStyles: false
 title: Graph Modeler™ – modeluj grafy w siatce, rysuj je za pomocą Graphviz
 titleTemplate: false
-description: Graph Modeler zamienia arkusz kalkulacyjny, plik CSV lub bazę danych w diagramy Graphviz i grafy wiedzy. Aplikacja na komputery z systemem Windows, macOS i Linux, bezpłatna do użytku osobistego.
+description: "Program na komputery z systemem Windows, macOS i Linux, który zamienia arkusz kalkulacyjny, plik CSV lub bazę danych w diagramy Graphviz i grafy wiedzy w formacie JSON. Bezpłatny do użytku osobistego; do celów komercyjnych 99 USD jednorazowo."
 
-hero:
-  name: Graph Modeler™
-  text: Wiersze na wejściu. Grafy na wyjściu.
-  tagline: Zamień arkusz kalkulacyjny, plik CSV lub bazę danych w diagram Graphviz i otwarty graf wiedzy. Wybierz kolumny, nadaj styl temu, co widzisz, opublikuj.
-  image:
-    light: /hero-light.svg
-    dark: /hero-dark.svg
-    alt: Wiersze danych w siatce stają się grafem węzłów i krawędzi oraz grafem wiedzy w formacie JSON
-  actions:
-    - theme: brand
-      text: Pierwsze kroki
-      link: /pl/docs/getting-started/
-    - theme: alt
-      text: Pobierz
-      link: /pl/download/
-
-features:
-  - icon:
-      dark: /data-table-dark.svg
-      light: /data-table-light.svg
-    title: Wiersze, nie ramki
-    details: Zapomnij o ręcznym rysowaniu ramek i łączeniu ich liniami.<br/><br/>Buduj graf w siatce podobnej do arkusza kalkulacyjnego, z wklejaniem z programu Excel, wypełnianiem w dół, cofaniem i wyraźnymi oznaczeniami węzłów, krawędzi i klastrów.
-    link: /pl/docs/data/
-    linkText: Dane
-  - icon:
-      dark: /palette-dark.svg
-      light: /palette-light.svg
-    title: Style, które widać
-    details: Oglądaj na żywo podgląd stylów węzłów, krawędzi i klastrów w Projektancie stylów. Przypisuj style do wierszy i od razu zmieniaj całe diagramy.<br/><br/>Dodawaj opisy i właściwości, które trafiają razem z grafem do grafu wiedzy.
-    link: /pl/docs/designer/
-    linkText: Projektant stylów
-  - icon:
-      dark: /share-dark.svg
-      light: /share-light.svg
-    title: Rysowane przez Graphviz
-    details: Oglądaj model w każdym silniku układu Graphviz jednym naciśnięciem przycisku.<br/><br/>Eksportuj diagramy do SVG, PNG, PDF i innych formatów. Twórz jeden widok lub wiele z tego samego modelu.
-    link: /pl/docs/diagram/
-    linkText: Diagram
-  - icon:
-      dark: /knowledge-graph-dark.svg
-      light: /knowledge-graph-light.svg
-    title: Graf wiedzy na wyjściu
-    details: Publikuj graf wiedzy w formacie JSON z tego samego modelu, ze stylami, opisami i właściwościami.<br/><br/>Oglądaj go na swoim komputerze, kopiuj albo zapisuj dla AI i analiz.
-    link: /pl/docs/knowledge-graph/
-    linkText: Graf wiedzy
-  - icon:
-      dark: /database-search-dark.svg
-      light: /database-search-light.svg
-    title: Z Twoich własnych danych
-    details: Wybierz kolumny ze skoroszytu Excel lub LibreOffice, pliku CSV albo bazy danych Access lub SQLite, a Graph Modeler napisze za Ciebie SQL.<br/><br/>Wolisz pisać sam? Połącz zapytania w ciąg, który tworzy i publikuje każdy widok w jednym uruchomieniu.
-    link: /pl/docs/mappings/
-    linkText: Mapowania
-  - icon:
-      dark: /file-dark.svg
-      light: /file-light.svg
-    title: Zwykłe pliki. Każdy komputer.
-    details: Projekty są zapisywane jako czytelny JSON, który można wersjonować, porównywać i generować.<br/><br/>Działa w systemach <b>Windows</b>, <b>macOS</b> i <b>Linux</b>, z jasnym i ciemnym motywem.<br/><br/>Zacznij od obejrzenia przykładów.
-    link: /pl/examples/
-    linkText: Przykłady
+# The words of the home page. The sections are the Home… components of the theme.
+home:
+  hero:
+    eyebrow: "Graph Modeler™ · program na komputer"
+    first: "Wiersze na\u00a0wejściu."
+    second: "Grafy na wyjściu."
+    lead: "Zamień arkusz kalkulacyjny, plik CSV lub zapytanie SQL w diagram Graphviz i przenośny graf wiedzy w formacie JSON, na własnym komputerze."
+    download:
+      text: "Pobierz"
+      link: "/pl/download/"
+    start:
+      text: "Pierwsze kroki"
+      link: "/pl/docs/getting-started/"
+    free:
+      title: "Bezpłatnie"
+      text: "Użytek osobisty, nauka, badania i inne cele niekomercyjne"
+    paid:
+      title: "99 USD, jednorazowo"
+      text: "Użytek komercyjny, za osobę."
+      linkText: "Cennik"
+      link: "/pl/pricing/"
+    open: "Bez konta i subskrypcji. Wszystkie funkcje są dostępne."
+    version: "Wersja"
+    news:
+      text: "Historia zmian"
+      link: "/pl/docs/changelog/"
+    columns:
+      item: "Pozycja"
+      label: "Etykieta"
+      related: "Pozycja powiązana"
+      style: "Nazwa stylu"
+    drawn: "rysuje Graphviz"
+    published: "i publikuje jako dane"
+    alt: "Diagram z tych wierszy: zamówienie zostaje przyjęte, sprawdzone, skompletowane, spakowane i wysłane"
+  facts:
+    - title: "Działa u Ciebie"
+      text: "Bez telemetrii. Twoje projekty nie są nigdzie wysyłane."
+    - title: "Graphviz w zestawie"
+      text: "SVG od razu. Dla PNG i PDF dodaj zainstalowany program Graphviz."
+    - title: "Podpisane instalatory"
+      text: "Podpis dla Windows, notaryzacja dla Maca, sumy kontrolne podpisane GPG."
+    - title: "Zwykłe pliki"
+      text: "Czytelne projekty JSON, które można wersjonować i porównywać."
+  steps:
+    heading: "Od danych, które masz, do grafu, który przekażesz dalej"
+    intro: "Zbuduj swój model w trzech krokach."
+    columns:
+      - title: "Wprowadź dane"
+        items:
+          - title: "Wpisz lub wklej"
+            text: "Siatka z wklejaniem z programu Excel, wypełnianiem w dół i cofaniem."
+            link: "/pl/docs/data/"
+          - title: "Mapuj kolumny"
+            text: "Excel, LibreOffice, CSV, Access lub SQLite. Program napisze SQL za Ciebie."
+            link: "/pl/docs/mappings/"
+          - title: "Albo napisz SQL"
+            text: "Ciąg zapytań tworzy i publikuje każdy widok w jednym uruchomieniu."
+            link: "/pl/docs/sql/"
+      - title: "Ukształtuj swój graf"
+        items:
+          - title: "Projektant stylów"
+            text: "Style węzłów, krawędzi i klastrów z podglądem na żywo."
+            link: "/pl/docs/designer/"
+          - title: "Style niosą znaczenie"
+            text: "Opisy i właściwości trafiają do grafu wiedzy."
+            link: "/pl/docs/styles/"
+          - title: "Każdy silnik układu"
+            text: "Zmieniaj układ jednym naciśnięciem przycisku."
+            link: "/pl/docs/diagram/"
+      - title: "Udostępnij swoją pracę"
+        items:
+          - title: "Diagramy"
+            text: "SVG, PNG, PDF i inne; jeden widok lub wiele."
+            link: "/pl/docs/publishing/"
+          - title: "Grafy wiedzy"
+            text: "JSON dla skryptów, analiz i narzędzi AI."
+            link: "/pl/docs/knowledge-graph/"
+          - title: "DOT"
+            text: "Kod źródłowy Graphviz, do użycia gdziekolwiek."
+            link: "/pl/docs/dot/"
+  examples:
+    heading: "Zbudowane w programie"
+    intro: "Każdy przykład można pobrać jako projekt, otworzyć i zmienić."
+    all:
+      text: "Wszystkie przykłady"
+      link: "/pl/examples/"
+    show:
+      - "london-underground-views"
+      - "application-landscape-from-leanix"
+      - "org-chart-from-a-spreadsheet"
+  pricing:
+    heading: "Wypróbuj wszystko za darmo. Do pracy kup licencję."
+    intro: "W bezpłatnie pobranym programie są wszystkie funkcje i nic nie jest nigdy blokowane."
+    free:
+      title: "Użytek osobisty i badania"
+      price: "Bezpłatnie"
+      text: "Projekty osobiste, nauka, badania, open source, samokształcenie i inne cele niekomercyjne. Bez limitu czasu."
+      button: "Pobierz"
+      link: "/pl/download/"
+    paid:
+      title: "Użytek komercyjny"
+      price: "99 USD"
+      per: "jednorazowo, za osobę"
+      text: "Dla firmy lub organizacji, konsultanta lub wykonawcy, projektów dla klientów i wszystkiego, co przynosi dochód. Bez subskrypcji, na wszystkich własnych komputerach, ze zwrotem w 30 dni."
+      button: "Kup licencję komercyjną"
+      link: "https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0"
+  end:
+    heading: "Twój następny graf już jest w arkuszu."
+    text: "Pobierz Graph Modeler i zobacz, dokąd prowadzą powiązania."
+    button: "Pobierz dla Windows, macOS lub Linux"
+    link: "/pl/download/"
 ---
 
+<HomeHero />
+
+<HomeFacts />
+
+<HomeSteps />
+
 <AppShowcase
-  heading="Jak to wygląda"
+  heading="Program"
+  intro="Prawdziwe ekrany programu. Kliknij obraz, aby powiększyć."
   zoom-hint="Kliknij obraz, aby powiększyć"
   :tabs="[
     {
@@ -103,3 +164,9 @@ features:
     }
   ]"
 />
+
+<HomeExamples />
+
+<HomePricing />
+
+<HomeDownload />

@@ -30,6 +30,14 @@ Node 24 is used. The pages are in `content/`.
 - **Wording is original.** Nothing is copied from Graphviz's documentation; link to Graphviz's own page where an attribute
   needs explaining.
 
+## The home page
+
+`content/index.md` and `content/pl/index.md` hold its words, in the front matter under `home:`. The sections are the `Home…`
+components in `content/.vitepress/theme/components/home/`, with their styles in `theme/home.css`; `AppShowcase` shows the
+screenshots, and the English page has an explainer. The example at the top is the rows, diagram and Knowledge Graph of
+`order-process-by-hand`, and the three examples lower down are named in `home.examples.show`. The licensing words repeat
+the Pricing page, and change with it. The share picture, `content/public/og-image.png`, shows the same example.
+
 ## A new release
 
 The version, date, file names and sizes on the Download pages are kept once, in `content/.vitepress/release.json`. The English
