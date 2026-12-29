@@ -135,7 +135,7 @@ home:
       title: "Commercial use"
       price: "US$99"
       per: "one-time, per person"
-      text: "For businesses, organizations, consultants, contractors, client projects and other commercial use. No subscription. Use it on your own computers. 30-day refund."
+      text: "For businesses, organizations, consultants, contractors, client projects and other commercial use. No subscription. 30-day refund."
       button: "Buy a commercial license"
       link: "https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0"
   end:
