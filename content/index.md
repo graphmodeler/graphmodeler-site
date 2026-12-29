@@ -41,14 +41,14 @@ home:
     published: "and published as data"
     alt: "The diagram of those rows: an order is received, checked, picked, packed and shipped"
   facts:
-    - title: "Local first"
-      text: "No telemetry. Your projects are not uploaded."
+    - title: "Private by design"
+      text: "No telemetry. Your projects are never uploaded."
     - title: "Graphviz included"
-      text: "SVG out of the box. Add an installed Graphviz for PNG and PDF."
+      text: "SVG out of the box. Install full Graphviz for PNG, PDF, and other output formats."
     - title: "Signed installers"
       text: "Windows signed, Mac notarized, checksums signed with GPG."
     - title: "Plain files"
-      text: "Readable JSON projects you can version and compare."
+      text: "Models saved as readable JSON projects you can version and compare."
   steps:
     heading: "From the data you have to a graph you can share"
     intro: "Build your model in three steps."
@@ -56,10 +56,10 @@ home:
       - title: "Bring in data"
         items:
           - title: "Type or paste"
-            text: "A grid with Excel paste, fill down and undo."
+            text: "Enter data directly into the grid or paste it from a spreadsheet."
             link: "/docs/data/"
-          - title: "Map columns"
-            text: "Excel, LibreOffice, CSV, Access or SQLite. The SQL is written for you."
+          - title: "Or map columns"
+            text: "Excel, LibreOffice, CSV, Access or SQLite. Graph Modeler writes the SQL for you."
             link: "/docs/mappings/"
           - title: "Or write SQL"
             text: "Chain queries that build and publish every view in one run."
@@ -67,13 +67,13 @@ home:
       - title: "Shape your graph"
         items:
           - title: "Style Designer"
-            text: "Node, edge and cluster styles with a live preview."
+            text: "Design node, edge and cluster styles with a live preview."
             link: "/docs/designer/"
           - title: "Styles carry meaning"
             text: "Descriptions and properties travel into the knowledge graph."
             link: "/docs/styles/"
-          - title: "Every layout engine"
-            text: "Switch layouts at the push of a button."
+          - title: "Choose your layout"
+            text: "Switch Graphviz layouts at the push of a button."
             link: "/docs/diagram/"
       - title: "Share your work"
         items:
@@ -84,11 +84,11 @@ home:
             text: "JSON for scripts, analytics and AI tools."
             link: "/docs/knowledge-graph/"
           - title: "DOT"
-            text: "The Graphviz source, to use anywhere."
+            text: "Graphviz source you can use elsewhere."
             link: "/docs/dot/"
   ask:
     heading: "Ask your graph a question"
-    intro: "A diagram shows what connects to what. The Knowledge Graph also records what it means, so an AI tool you choose can answer from it."
+    intro: "A diagram shows what connects to what. The Knowledge Graph adds what those connections mean, giving an AI tool the facts it needs to answer questions."
     cards:
       - title: "What if?"
         about: "London Underground, 377 stations"
@@ -103,9 +103,9 @@ home:
       - title: "What is missing"
         about: "Jubilee line, 27 stations"
         question: "Which stations have step-free access, and how much is a ticket from Stanmore to Waterloo?"
-        answer: "The file can’t answer either question. … No property covers step-free access, lifts or accessibility. … The file has no prices."
+        answer: "The file can't answer either question. It has no information about step-free access, lifts, accessibility or ticket prices."
         basis: "Not in the file: step-free access, ticket prices"
-    note: "Shortened replies from Claude, an AI tool, tested on December 26, 2026. Graph Modeler creates the Knowledge Graph file. You give it to an AI tool of your choice, along with your prompt."
+    note: "Shortened replies from Claude. Graph Modeler creates the Knowledge Graph file; you give it to an AI tool of your choice, along with your prompt."
     example:
       text: "The example, with all 15 prompts and replies"
       link: "/examples/london-underground-views/"
@@ -124,18 +124,18 @@ home:
       - "org-chart-from-a-spreadsheet"
   pricing:
     heading: "Try everything for free. Buy a license for work."
-    intro: "Every feature is in the free download, and nothing is ever locked."
+    intro: "Every feature is included. No time-limited trial or locked features."
     free:
-      title: "Personal and research"
+      title: "Personal and non-commercial use"
       price: "Free"
-      text: "Personal projects, study, research, open source, learning and other non-commercial use. No time limit."
+      text: "Personal projects, education, research, and other non-commercial use. No time limit."
       button: "Download"
       link: "/download/"
     paid:
-      title: "Commercial"
+      title: "Commercial use"
       price: "US$99"
       per: "one-time, per person"
-      text: "For a business or organization, a consultant or contractor, customer projects, or anything that earns money. No subscription, all of your own computers, 30-day refund."
+      text: "For businesses, organizations, consultants, contractors, client projects and other commercial use. No subscription. Use it on your own computers. 30-day refund."
       button: "Buy a commercial license"
       link: "https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0"
   end:
@@ -156,7 +156,7 @@ home:
 <Explainer
   name="excel-to-diagram"
   heading="From a spreadsheet to the London Tube map"
-  intro="Choose columns, run SQL, pick shapes and colors, and add the facts that go into a Knowledge Graph. Three and a half minutes, no sound."
+  intro="Choose columns, run SQL, pick shapes and colors, and add the facts for the Knowledge Graph. Three and a half minutes, no sound."
   title="Animated explainer: how the London Tube map is modeled in Graph Modeler"
 >
 
