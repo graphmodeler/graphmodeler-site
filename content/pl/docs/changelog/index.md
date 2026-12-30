@@ -7,8 +7,7 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
-<!--
-## Wersja 1.11.0 (XX grudnia 2026 r.)
+## Wersja 1.11.0 (30 grudnia 2026 r.)
 
 **Nowe**
 
@@ -22,7 +21,6 @@ Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 był
 - **Ustawienia mają jedną tabelę Etykiety i podpowiedzi** zamiast pól Uwzględniaj i list dla pustych wartości.
 - **Nowy projekt publikuje zwarty Graf wiedzy.** Zapisane projekty zachowują swój układ.
 - **Zapisane projekty wyglądają jak dotąd.** Przełączniki Grafu wiedzy zaczynają tak, jak były ustawione przełączniki diagramu.
--->
 
 ## Wersja 1.10.2 (22 grudnia 2026)
 

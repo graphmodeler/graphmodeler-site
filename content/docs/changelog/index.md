@@ -7,8 +7,7 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
-<!--
-## Version 1.11.0 (December XX, 2026)
+## Version 1.11.0 (December 30, 2026)
 
 **New**
 
@@ -22,7 +21,6 @@ What each version of Graph Modeler changed, newest first. The versions before 1.
 - **Settings has one Labels and tooltips table** in place of the Include boxes and the blank lists of nodes, edges and clusters.
 - **A new project publishes a compact Knowledge Graph.** Saved projects keep their layout.
 - **Saved projects look the same as before.** The Knowledge Graph's switches start as the diagram's were set.
--->
 
 ## Version 1.10.2 (December 22, 2026)
 
