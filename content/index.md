@@ -4,7 +4,7 @@ pageClass: gm-home
 markdownStyles: false
 title: Graph Modeler™ – model graphs in a grid, draw them with Graphviz
 titleTemplate: false
-description: "Desktop software for Windows, macOS and Linux that turns a spreadsheet, CSV file or database into Graphviz diagrams and JSON knowledge graphs. Free for personal use; US$99 once for commercial use."
+description: "Graph Modeler turns spreadsheets, CSV files and databases into Graphviz diagrams and JSON Knowledge Graphs. For Windows, macOS and Linux."
 
 # The words of the home page. The sections are the Home… components of the theme.
 home:
@@ -12,7 +12,7 @@ home:
     eyebrow: "Graph Modeler™ · desktop software"
     first: "Rows in."
     second: "Graphs out."
-    lead: "Turn a spreadsheet, CSV file or SQL query into a Graphviz diagram and a portable JSON knowledge graph, on your own computer."
+    lead: "Turn spreadsheet data into Graphviz diagrams and portable JSON Knowledge Graphs, right on your computer."
     download:
       text: "Download"
       link: "/download/"
@@ -42,13 +42,13 @@ home:
     alt: "The diagram of those rows: an order is received, checked, picked, packed and shipped"
   facts:
     - title: "Private by design"
-      text: "No telemetry. Your projects are never uploaded."
+      text: "Your projects stay on your computer. No telemetry."
     - title: "Graphviz included"
-      text: "SVG out of the box. Install full Graphviz for PNG, PDF, and other output formats."
-    - title: "Signed installers"
-      text: "Windows signed, Mac notarized, checksums signed with GPG."
+      text: "Displays SVG diagrams out of the box. Install full Graphviz to gain PNG, PDF, and other output formats."
     - title: "Plain files"
-      text: "Models saved as readable JSON projects you can version and compare."
+      text: "Models are saved as readable JSON projects you can version and compare."
+    - title: "Trusted downloads"
+      text: "Windows installers are signed, Mac apps are notarized, and checksums are GPG-signed."
   steps:
     heading: "From the data you have to a graph you can share"
     intro: "Build your model in three steps."
@@ -105,12 +105,12 @@ home:
         question: "Which stations have step-free access, and how much is a ticket from Stanmore to Waterloo?"
         answer: "The file can't answer either question. It has no information about step-free access, lifts, accessibility or ticket prices."
         basis: "Not in the file: step-free access, ticket prices"
-    note: "Shortened replies from Claude. Graph Modeler creates the Knowledge Graph file; you give it to an AI tool of your choice, along with your prompt."
+    note: "Example replies from Claude, shortened for display. Graph Modeler exports the Knowledge Graph; AI tools answer the questions."
     example:
-      text: "The example, with all 15 prompts and replies"
+      text: "Explore all 15 prompts and replies."
       link: "/examples/london-underground-views/"
     about:
-      text: "About the Knowledge Graph"
+      text: "Inside the Knowledge Graph"
       link: "/docs/knowledge-graph/"
   examples:
     heading: "Built with it"
@@ -126,7 +126,7 @@ home:
     heading: "Try everything for free. Buy a license for work."
     intro: "Every feature is included. No time-limited trial or locked features."
     free:
-      title: "Personal and non-commercial use"
+      title: "Personal & non-commercial use"
       price: "Free"
       text: "Personal projects, education, research, and other non-commercial use. No time limit."
       button: "Download"
@@ -155,8 +155,8 @@ home:
 
 <Explainer
   name="excel-to-diagram"
-  heading="From a spreadsheet to the London Tube map"
-  intro="Choose columns, run SQL, pick shapes and colors, and add the facts for the Knowledge Graph. Three and a half minutes, no sound."
+  heading="Watch a spreadsheet turn into the London Tube map"
+  intro="Choose columns, pick shapes and colors, and add facts for the Knowledge Graph. Three and a half minutes, no sound."
   title="Animated explainer: how the London Tube map is modeled in Graph Modeler"
 >
 
@@ -170,12 +170,12 @@ Explore the project, workbook, and diagrams in the [London Underground example](
 
 <AppShowcase
   heading="The application"
-  intro="Real screens of the program. Click a picture to enlarge it."
+  intro="See Graph Modeler in action. Click any image to enlarge it."
   :tabs="[
     {
       id: 'workspace',
       label: 'Workspace',
-      caption: 'This is the complete application window, showing the title bar, left pane, graph data, and diagram workspace.',
+      caption: 'The complete application window, with its title bar, left pane, data grid, and diagram workspace.',
       lightSrc: '/shots/full-app-light.png',
       darkSrc: '/shots/full-app-dark.png',
       alt: 'The full application window: Title bar, left pane, and tabs'
@@ -183,7 +183,7 @@ Explore the project, workbook, and diagrams in the [London Underground example](
     {
       id: 'data',
       label: 'Data',
-      caption: 'The Data tab contains rows that define the graph and the styles applied to each item. Data is entered manually or imported via file mappings or SQL.',
+      caption: 'Define graph items and their styles. Enter data manually or import it through mappings or SQL.',
       lightSrc: '/shots/home-data-light.png',
       darkSrc: '/shots/home-data-dark.png',
       alt: 'The Data tab: rows of items and the style each uses'
@@ -191,7 +191,7 @@ Explore the project, workbook, and diagrams in the [London Underground example](
     {
       id: 'diagram',
       label: 'Diagram',
-      caption: 'The Diagram tab shows those same rows drawn as a graph, laid out with configurable Graphviz layout, edge routing, and direction options.',
+      caption: 'See your data as a graph. Adjust the Graphviz layout, edge routing, and direction.',
       lightSrc: '/shots/diagram-light.png',
       darkSrc: '/shots/diagram-dark.png',
       alt: 'The Diagram tab: the graph drawn, with buttons for layout, edge routing and direction'
@@ -199,7 +199,7 @@ Explore the project, workbook, and diagrams in the [London Underground example](
     {
       id: 'kg',
       label: 'Knowledge Graph',
-      caption: 'The Knowledge Graph tab shows the graph published as portable RV-KGF JSON with live character, token, line, node, and edge counts.',
+      caption: 'View the graph as portable RV-KGF JSON, with live character, token, line, node, and edge counts.',
       lightSrc: '/shots/knowledge-graph-home-light.png',
       darkSrc: '/shots/knowledge-graph-home-dark.png',
       alt: 'The Knowledge Graph tab: the graph as JSON'
