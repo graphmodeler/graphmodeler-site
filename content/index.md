@@ -105,7 +105,7 @@ home:
         question: "Which stations have step-free access, and how much is a ticket from Stanmore to Waterloo?"
         answer: "The file can't answer either question. It has no information about step-free access, lifts, accessibility or ticket prices."
         basis: "Not in the file: step-free access, ticket prices"
-    note: "Example replies from Claude, shortened for display. Graph Modeler exports the Knowledge Graph, and AI tools answer the questions."
+    note: "Example replies from Claude, edited for length and clarity. Graph Modeler exports the Knowledge Graph, and AI tools answer the questions."
     example:
       text: "Explore all 15 prompts and replies."
       link: "/examples/london-underground-views/"

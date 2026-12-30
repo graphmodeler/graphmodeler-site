@@ -4,7 +4,7 @@ pageClass: gm-home
 markdownStyles: false
 title: Graph Modeler™ – modeluj grafy w siatce, rysuj je za pomocą Graphviz
 titleTemplate: false
-description: "Program na komputery z systemem Windows, macOS i Linux, który zamienia arkusz kalkulacyjny, plik CSV lub bazę danych w diagramy Graphviz i grafy wiedzy w formacie JSON. Bezpłatny do użytku osobistego; do celów komercyjnych 99 USD jednorazowo."
+description: "Graph Modeler zamienia arkusze kalkulacyjne, pliki CSV i bazy danych w diagramy Graphviz i grafy wiedzy w formacie JSON. Dla systemów Windows, macOS i Linux."
 
 # The words of the home page. The sections are the Home… components of the theme.
 home:
@@ -12,7 +12,7 @@ home:
     eyebrow: "Graph Modeler™ · program na komputer"
     first: "Wiersze na\u00a0wejściu."
     second: "Grafy na wyjściu."
-    lead: "Zamień arkusz kalkulacyjny, plik CSV lub zapytanie SQL w diagram Graphviz i przenośny graf wiedzy w formacie JSON, na własnym komputerze."
+    lead: "Zamień dane z arkusza w diagramy Graphviz i przenośne grafy wiedzy w formacie JSON, bezpośrednio na swoim komputerze."
     download:
       text: "Pobierz"
       link: "/pl/download/"
@@ -41,14 +41,14 @@ home:
     published: "i publikuje jako dane"
     alt: "Diagram z tych wierszy: zamówienie zostaje przyjęte, sprawdzone, skompletowane, spakowane i wysłane"
   facts:
-    - title: "Działa u Ciebie"
-      text: "Bez telemetrii. Twoje projekty nie są nigdzie wysyłane."
+    - title: "Prywatny z założenia"
+      text: "Twoje projekty zostają na Twoim komputerze. Bez telemetrii."
     - title: "Graphviz w zestawie"
-      text: "SVG od razu. Dla PNG i PDF dodaj zainstalowany program Graphviz."
-    - title: "Podpisane instalatory"
-      text: "Podpis dla Windows, notaryzacja dla Maca, sumy kontrolne podpisane GPG."
+      text: "Od razu wyświetla SVG. Dla innych formatów zainstaluj pełny Graphviz."
     - title: "Zwykłe pliki"
-      text: "Czytelne projekty JSON, które można wersjonować i porównywać."
+      text: "Modele zapisują się jako czytelne projekty JSON, które można wersjonować i porównywać."
+    - title: "Zaufane instalatory"
+      text: "Podpisane instalatory dla Windows, notaryzowane aplikacje dla Maca i sumy kontrolne podpisane GPG."
   steps:
     heading: "Od danych, które masz, do grafu, który przekażesz dalej"
     intro: "Zbuduj swój model w trzech krokach."
@@ -56,39 +56,39 @@ home:
       - title: "Wprowadź dane"
         items:
           - title: "Wpisz lub wklej"
-            text: "Siatka z wklejaniem z programu Excel, wypełnianiem w dół i cofaniem."
+            text: "Wprowadź dane bezpośrednio do siatki lub wklej je z arkusza kalkulacyjnego."
             link: "/pl/docs/data/"
-          - title: "Mapuj kolumny"
-            text: "Excel, LibreOffice, CSV, Access lub SQLite. Program napisze SQL za Ciebie."
+          - title: "Albo mapuj kolumny"
+            text: "Excel, LibreOffice, CSV, Access lub SQLite. Graph Modeler napisze SQL za Ciebie."
             link: "/pl/docs/mappings/"
           - title: "Albo napisz SQL"
-            text: "Ciąg zapytań tworzy i publikuje każdy widok w jednym uruchomieniu."
+            text: "Napisz zapytania SQL, które w jednym uruchomieniu zbudują i opublikują wszystkie widoki."
             link: "/pl/docs/sql/"
       - title: "Ukształtuj swój graf"
         items:
           - title: "Projektant stylów"
-            text: "Style węzłów, krawędzi i klastrów z podglądem na żywo."
+            text: "Projektuj style węzłów, krawędzi i klastrów z podglądem na żywo. Zapisuj je w galerii do ponownego użycia."
             link: "/pl/docs/designer/"
           - title: "Style niosą znaczenie"
-            text: "Opisy i właściwości trafiają do grafu wiedzy."
+            text: "Opisy i właściwości stylów stają się częścią grafu wiedzy."
             link: "/pl/docs/styles/"
-          - title: "Każdy silnik układu"
-            text: "Zmieniaj układ jednym naciśnięciem przycisku."
+          - title: "Wybierz układ"
+            text: "Zmieniaj układy Graphviz jednym naciśnięciem przycisku."
             link: "/pl/docs/diagram/"
       - title: "Udostępnij swoją pracę"
         items:
           - title: "Diagramy"
-            text: "SVG, PNG, PDF i inne; jeden widok lub wiele."
+            text: "Publikuj SVG, PNG, PDF i inne; jeden widok lub wiele."
             link: "/pl/docs/publishing/"
           - title: "Grafy wiedzy"
-            text: "JSON dla skryptów, analiz i narzędzi AI."
+            text: "Publikuj przenośny JSON dla skryptów, analiz i narzędzi AI."
             link: "/pl/docs/knowledge-graph/"
           - title: "DOT"
-            text: "Kod źródłowy Graphviz, do użycia gdziekolwiek."
+            text: "Publikuj kod źródłowy Graphviz do użycia w innych narzędziach."
             link: "/pl/docs/dot/"
   ask:
     heading: "Zadaj pytanie swojemu grafowi"
-    intro: "Diagram pokazuje, co z czym się łączy. Graf wiedzy zapisuje też, co to znaczy, więc wybrane przez Ciebie narzędzie AI może na tej podstawie odpowiadać."
+    intro: "Diagram pokazuje, co z czym się łączy. Graf wiedzy dodaje, co te połączenia oznaczają, dając narzędziu AI fakty potrzebne do odpowiadania na pytania."
     cards:
       - title: "A gdyby?"
         about: "Metro londyńskie, 377 stacji"
@@ -99,18 +99,18 @@ home:
         about: "Metro londyńskie, 377 stacji"
         question: "Jaka jest najlepsza trasa z Brixton do Canary Wharf z jedną przesiadką, a jaka najszybsza z dowolną ich liczbą?"
         answer: "Najlepsza trasa z jedną przesiadką: 16,5 minuty. Przesiadka na Green Park. … Najszybsza trasa z dowolną liczbą przesiadek: 14,5 minuty, z dwiema przesiadkami."
-        basis: "Tylko czas jazdy. Użyte: runTimeMin, direction, style"
+        basis: "Czas jazdy. Użyte: runTimeMin, direction, style"
       - title: "Czego brakuje"
         about: "Linia Jubilee, 27 stacji"
         question: "Na których stacjach jest dostęp bez schodów i ile kosztuje bilet ze Stanmore do Waterloo?"
-        answer: "Plik nie pozwala odpowiedzieć na żadne z tych pytań. … Żadna właściwość nie opisuje dostępu bez schodów, wind ani dostępności. … W pliku nie ma cen."
+        answer: "Plik nie pozwala odpowiedzieć na żadne z tych pytań. Nie zawiera informacji o dostępie bez schodów, windach, dostępności ani cenach biletów."
         basis: "Brak w pliku: dostęp bez schodów, ceny biletów"
-    note: "Skrócone i przetłumaczone odpowiedzi Claude, narzędzia AI, z testu z 26 grudnia 2026 r. Graph Modeler tworzy plik grafu wiedzy. Ty przekazujesz go wybranemu narzędziu AI razem ze swoim poleceniem."
+    note: "Przykładowe odpowiedzi Claude, zredagowane dla zwięzłości i jasności oraz przetłumaczone. Graph Modeler eksportuje graf wiedzy, a narzędzia AI odpowiadają na pytania."
     example:
-      text: "Przykład ze wszystkimi 15 pytaniami i odpowiedziami"
+      text: "Zobacz wszystkie 15 pytań i odpowiedzi."
       link: "/pl/examples/london-underground-views/"
     about:
-      text: "O grafie wiedzy"
+      text: "Co zawiera graf wiedzy"
       link: "/pl/docs/knowledge-graph/"
   examples:
     heading: "Zbudowane w programie"
@@ -124,18 +124,18 @@ home:
       - "org-chart-from-a-spreadsheet"
   pricing:
     heading: "Wypróbuj wszystko za darmo. Do pracy kup licencję."
-    intro: "W bezpłatnie pobranym programie są wszystkie funkcje i nic nie jest nigdy blokowane."
+    intro: "Wszystkie funkcje są dostępne. Bez czasowych wersji próbnych i zablokowanych funkcji."
     free:
-      title: "Użytek osobisty i badania"
+      title: "Użytek osobisty i niekomercyjny"
       price: "Bezpłatnie"
-      text: "Projekty osobiste, nauka, badania, open source, samokształcenie i inne cele niekomercyjne. Bez limitu czasu."
+      text: "Projekty osobiste, edukacja, badania i inne cele niekomercyjne. Bez limitu czasu."
       button: "Pobierz"
       link: "/pl/download/"
     paid:
       title: "Użytek komercyjny"
       price: "99 USD"
       per: "jednorazowo, za osobę"
-      text: "Dla firmy lub organizacji, konsultanta lub wykonawcy, projektów dla klientów i wszystkiego, co przynosi dochód. Bez subskrypcji, na wszystkich własnych komputerach, ze zwrotem w 30 dni."
+      text: "Dla firm, organizacji, konsultantów, wykonawców, projektów dla klientów i innych zastosowań komercyjnych. Bez subskrypcji. Zwrot w 30 dni."
       button: "Kup licencję komercyjną"
       link: "https://buy.polar.sh/polar_cl_0yQbtG7kreOjTmOFLZ2mTd666yliOO4XQ9mvX3wJsD0"
   end:
@@ -157,13 +157,12 @@ home:
 
 <AppShowcase
   heading="Program"
-  intro="Prawdziwe ekrany programu. Kliknij obraz, aby powiększyć."
-  zoom-hint="Kliknij obraz, aby powiększyć"
+  intro="Zobacz Graph Modeler w działaniu. Kliknij dowolny obraz, aby go powiększyć."
   :tabs="[
     {
       id: 'workspace',
       label: 'Pełny obszar roboczy',
-      caption: 'Kompletne okno aplikacji z paskiem tytułu, panelem bocznym, danymi grafu oraz obszarem roboczym diagramu.',
+      caption: 'Kompletne okno programu z paskiem tytułu, panelem bocznym, siatką danych i obszarem roboczym diagramu.',
       lightSrc: '/shots/full-app-light.png',
       darkSrc: '/shots/full-app-dark.png',
       alt: 'Pełne okno aplikacji: pasek tytułu, panel boczny i karty'
@@ -171,7 +170,7 @@ home:
     {
       id: 'data',
       label: 'Dane',
-      caption: 'Wiersze definiujące graf oraz style przypisane do każdego elementu — wprowadzane ręcznie lub importowane za pomocą mapowań plików i zapytań SQL.',
+      caption: 'Zdefiniuj elementy grafu i ich style. Wprowadzaj dane ręcznie lub importuj je za pomocą mapowań albo SQL.',
       lightSrc: '/shots/home-data-light.png',
       darkSrc: '/shots/home-data-dark.png',
       alt: 'Karta Dane: wiersze elementów i przypisane do nich style'
@@ -179,7 +178,7 @@ home:
     {
       id: 'diagram',
       label: 'Diagram',
-      caption: 'Wiersze narysowane w postaci grafu z konfigurowalnymi opcjami układu Graphviz, trasowania krawędzi oraz kierunku rysowania.',
+      caption: 'Zobacz swoje dane jako graf. Zmieniaj układ Graphviz, trasowanie krawędzi i kierunek.',
       lightSrc: '/shots/diagram-light.png',
       darkSrc: '/shots/diagram-dark.png',
       alt: 'Karta Diagram: narysowany graf z przyciskami układu, trasowania krawędzi i kierunku'
@@ -187,7 +186,7 @@ home:
     {
       id: 'kg',
       label: 'Graf wiedzy',
-      caption: 'Graf opublikowany jako przenośny plik JSON w otwartym formacie RV-KGF, ze statystykami liczby znaków, tokenów, wierszy, węzłów i krawędzi.',
+      caption: 'Przeglądaj graf jako przenośny JSON w formacie RV-KGF, z bieżącą liczbą znaków, tokenów, wierszy, węzłów i krawędzi.',
       lightSrc: '/shots/knowledge-graph-home-light.png',
       darkSrc: '/shots/knowledge-graph-home-dark.png',
       alt: 'Karta Graf wiedzy: graf w formacie JSON z przyciskami kopiowania i zapisu'
