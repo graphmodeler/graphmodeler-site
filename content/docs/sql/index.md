@@ -5,7 +5,7 @@ description: "Build the rows of your graph from SQL queries over Excel and Libre
 # The SQL tab
 
 The SQL tab builds the rows of the Data tab from queries, so a graph can come from data you already keep in a spreadsheet, a CSV file or
-a database file. **Run SQL** runs the lines in order and replaces the rows of the Data tab, as one step that **Undo** puts back.
+a database file. **Run SQL**, in [the left pane](/docs/left-pane/#run-sql), runs the lines in order and replaces the rows of the Data tab, as one step that **Undo** puts back. While this tab is open, **Ctrl+Enter** does the same.
 
 <img class="shot shot-light" src="/shots/sql-light.png" alt="The SQL tab after a run, with a mark beside each line">
 <img class="shot shot-dark" src="/shots/sql-dark.png" alt="The SQL tab in the dark theme">

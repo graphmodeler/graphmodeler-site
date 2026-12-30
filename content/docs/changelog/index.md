@@ -7,6 +7,23 @@ description: "What changed in each version of Graph Modeler, newest first: new f
 What each version of Graph Modeler changed, newest first. The versions before 1.0.0 were betas, so their numbers are small and their changes many. The installers are on the
 [Download](/download/) page. Where a change is explained on a page of its own, there is a link.
 
+<!--
+## Version 1.11.0 (December XX, 2026)
+
+**New**
+
+- **The Knowledge Graph has its own switches for labels and tooltips.** You can leave tooltips out of the file you give to an AI tool and keep them in the diagram, or the other way about. See [Labels and tooltips](/docs/settings/#labels-and-tooltips).
+- **Include, on the Knowledge Graph tab,** turns each kind on and off, shows what each costs in estimated tokens, and chooses the layout of published files. See [Leaving labels and tooltips out](/docs/knowledge-graph/#leaving-labels-and-tooltips-out).
+- **Ctrl+Enter runs the script** on the SQL tab.
+
+**Changed**
+
+- **One name and one place for running a script.** It is **Run SQL** in both modes, in the left pane, and at the top of the narrow strip. The SQL tab no longer has a button of its own.
+- **Settings has one Labels and tooltips table** in place of the Include boxes and the blank lists of nodes, edges and clusters.
+- **A new project publishes a compact Knowledge Graph.** Saved projects keep their layout.
+- **Saved projects look the same as before.** The Knowledge Graph's switches start as the diagram's were set.
+-->
+
 ## Version 1.10.2 (December 22, 2026)
 
 Fixes for work that could be lost. They come from a review of Graph Modeler using the latest AI models. **Please update.**

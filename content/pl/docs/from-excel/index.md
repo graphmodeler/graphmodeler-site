@@ -76,7 +76,7 @@ Tych rzeczy narzędzie Excel nie ma. Większość z nich jest na dni, gdy wolisz
 | --- | --- |
 | [Karta Mapowania](/pl/docs/mappings/) | Wybierz arkusz kalkulacyjny, plik CSV lub bazę danych, wskaż, które kolumny zawierają nazwy, etykiety i style, a Graph Modeler napisze za Ciebie wiersz SQL. Mapowanie to wiersz tego samego skryptu, który uruchamia karta SQL, więc znajduje się obok SQL pisanego ręcznie. |
 | Parametry | Wiersz `SET PLACEHOLDER`, który ma też narzędzie Excel, może teraz mieć pytanie w komentarzu nad nim, a lewy panel pokazuje pole dla każdego symbolu zastępczego skryptu. Wpisz wartość, naciśnij **Uruchom SQL** i obserwuj, jak zmienia się graf. Zob. [Symbole zastępcze](/pl/docs/placeholders/) i [lewy panel](/pl/docs/left-pane/#parametry). |
-| [Tryb prosty](/pl/docs/simple-mode/) | Przełącznik na pasku tytułu zamienia okno w mniejsze, dla osoby, która dostaje gotowy model: wybierz plik, wpisz wartości, o które prosi, i naciśnij **Uruchom**. |
+| [Tryb prosty](/pl/docs/simple-mode/) | Przełącznik na pasku tytułu zamienia okno w mniejsze, dla osoby, która dostaje gotowy model: wybierz plik, wpisz wartości, o które prosi, i naciśnij **Uruchom SQL**. |
 | [Zapisz kopię do udostępnienia](/pl/docs/sharing/) | Przekaż projekt komuś innemu z wynikami lub bez nich albo tylko sam graf, po sprawdzeniu, co nie zadziałałoby u odbiorcy. |
 | Cofnij i Ponów | Przechodzą przez Twoje zmiany, czego skoroszyt nie zapewni po uruchomieniu makra, bo Excel czyści wtedy historię cofania. Zob. [lewy panel](/pl/docs/left-pane/). |
 | [Znajdź i zamień](/pl/docs/find-and-replace/) | **Ctrl+F** przeszukuje karty Dane, Style, SQL, DOT i Graf wiedzy, a **Ctrl+H** zamienia. |

@@ -133,6 +133,7 @@ Oto plik dla tego skoroszytu, skrócony do stylów, jednego węzła i jednej kra
 
 Włącz drugi przycisk **Zapisz** w lewym panelu, ten z trzema połączonymi kropkami, i naciśnij **Publikuj**. Plik jest plikiem `.json` obok pozostałych.
 Możesz też użyć **Kopiuj** lub **Zapisz jako plik** na karcie Graf wiedzy. Ustawienie **Układ Grafu wiedzy** wybiera plik zwarty albo wcięty, a zwarty jest najmniejszy.
+Aby plik był jeszcze mniejszy, przycisk [Uwzględnij](/pl/docs/knowledge-graph/#pomijanie-etykiet-i-podpowiedzi) na tej karcie pomija etykiety lub podpowiedzi, których odbiorca nie potrzebuje, i pokazuje, ile tokenów kosztuje każda z nich.
 
 ## Przekazanie go narzędziu AI
 

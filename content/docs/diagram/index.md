@@ -165,7 +165,7 @@ rests on the item, so you can read it while you work. In a published file it app
 
 - Only the tooltips you set are shown here. The plain name that a browser shows for an item that has none, such as `Baker Street--Bond Street` for an edge, is in a published SVG and not on this tab.
 
-The **Include Tooltip** boxes in [Settings](/docs/settings/) decide whether tooltips are written at all.
+The **Diagram** column of the [Labels and tooltips](/docs/settings/#labels-and-tooltips) table in Settings decides whether tooltips are written to the drawing.
 
 ## Without Graphviz
 

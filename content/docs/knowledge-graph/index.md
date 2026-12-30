@@ -24,6 +24,7 @@ The tab shows the Knowledge Graph for the view chosen in the left pane, in the s
 | --- | --- |
 | **Raw (line numbers)** | Shows the JSON as text. |
 | **Tree (collapsible)** | Shows it as a tree you can open and close. |
+| **Include** | Chooses which labels and tooltips the Knowledge Graph has. See [Leaving labels and tooltips out](#leaving-labels-and-tooltips-out). |
 | **Copy** menu | **Copy Raw** and **Copy Pretty** put the text on the clipboard, compact or indented. |
 | **Save as a file** menu | **Save Raw As File** and **Save Pretty As File** write it to a file. |
 | **Ctrl+F** | Opens the search bar, the same one as on the other tabs. |
@@ -47,6 +48,19 @@ The token estimate is about four characters to a token, with eight percent on to
 
 Anything that was left out, such as a row whose style is not used in the chosen view, is listed in the left pane under **Knowledge Graph
 messages**, with its row number.
+
+## Leaving labels and tooltips out
+
+A Knowledge Graph for an AI tool often needs less than the picture does. **Include**, in the row of controls, lists the labels and tooltips of nodes, edges and clusters. Untick one to leave it out of the file. The diagram keeps it.
+
+<img class="shot shot-light" src="/shots/kg-include-light.png" alt="The Include list: each kind of label and tooltip with a box and its estimated tokens, the layout of the file, and the characters its spacing adds" style="max-width: 340px">
+<img class="shot shot-dark" src="/shots/kg-include-dark.png" alt="The Include list in the dark theme" style="max-width: 340px">
+
+- Beside each one is the estimated number of tokens it adds to this view, or **none in this data**.
+- At the foot is the **Knowledge Graph layout** of published files. For an indented layout, a line says how many characters its spacing adds. The counts at the bottom of the tab are of the compact form.
+- The choices are saved with the project, so **Publish**, **Copy** and **Save as a file** all use them, and **Undo** takes one back.
+- They are the **Knowledge Graph** column of the [Labels and tooltips](/docs/settings/#labels-and-tooltips) table in Settings.
+- **Include** is not in [Simple mode](/docs/simple-mode/), which does not edit the model.
 
 ## What is in the file
 
@@ -109,7 +123,7 @@ files that can be compared, and a file from either can be read by the same progr
 Turn on the second **Write** button in the left pane, the one with the three joined dots, and press **Publish**. The file is a `.json` file beside the others.
 
 - The **Knowledge Graph layout** setting chooses between a compact file and one indented by two or four spaces.
-- The compact one is smallest, which matters for what an AI tool is given.
+- The compact one is smallest, which matters for what an AI tool is given. A new project writes it.
 
 ::: info Publish refuses a clashing name
 Publish will not write over the open project file, or over a `.json` file that is not a Knowledge Graph, so a name that clashes is refused

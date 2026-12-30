@@ -5,7 +5,7 @@ description: "Buduj wiersze grafu z zapytań SQL do skoroszytów Excel i LibreOf
 # Karta SQL
 
 Karta SQL buduje wiersze karty Dane z zapytań, więc graf może powstać z danych, które już przechowujesz w arkuszu kalkulacyjnym, pliku CSV lub
-pliku bazy danych. **Uruchom SQL** wykonuje wiersze po kolei i zastępuje wiersze karty Dane jednym krokiem, który przywraca **Cofnij**.
+pliku bazy danych. **Uruchom SQL**, w [lewym panelu](/pl/docs/left-pane/#uruchom-sql) (a na tej karcie także **Ctrl+Enter**), wykonuje wiersze po kolei i zastępuje wiersze karty Dane jednym krokiem, który przywraca **Cofnij**.
 
 <img class="shot shot-light" src="/shots/sql-light.png" alt="Karta SQL po uruchomieniu, z oznaczeniem obok każdego wiersza">
 <img class="shot shot-dark" src="/shots/sql-dark.png" alt="Karta SQL w ciemnym motywie">

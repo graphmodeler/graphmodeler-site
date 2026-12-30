@@ -76,7 +76,7 @@ These are things the Excel tool does not have. Most of them are for the days whe
 | --- | --- |
 | [The Mappings tab](/docs/mappings/) | Choose a spreadsheet, a CSV file or a database, say which columns hold the names, the labels and the styles, and Graph Modeler writes the SQL line for you. A mapping is a line of the same script that the SQL tab runs, so it sits beside the SQL you write by hand. |
 | Parameters | A `SET PLACEHOLDER` line, which the Excel tool also has, can now carry a question in a comment above it, and the left pane shows a box for each placeholder of the script. Type a value, press **Run SQL**, and watch the graph change. See [Placeholders](/docs/placeholders/) and [the left pane](/docs/left-pane/#parameters). |
-| [Simple mode](/docs/simple-mode/) | A switch in the title bar turns the window into a smaller one for someone who is given a finished model: choose a file, type the values it asks for, and press Run. |
+| [Simple mode](/docs/simple-mode/) | A switch in the title bar turns the window into a smaller one for someone who is given a finished model: choose a file, type the values it asks for, and press Run SQL. |
 | [Save a copy for sharing](/docs/sharing/) | Give a project to someone else with or without its results, or only the graph, after a check of what would not work for them. |
 | Undo and redo | They step through your changes, which a workbook cannot offer once a macro has run, because Excel clears its undo history then. See [the left pane](/docs/left-pane/). |
 | [Find and replace](/docs/find-and-replace/) | **Ctrl+F** searches the Data, Styles, SQL, DOT and Knowledge Graph tabs, and **Ctrl+H** replaces. |

@@ -35,10 +35,9 @@ Aplikacja zapamiętuje, w jakim stanie zostawiłeś panel, na następne uruchomi
 
 Wszystko inne, co pokazuje panel, na przykład katalog, nazwa pliku i komunikaty, czeka, aż znów go otworzysz.
 
-### Przycisk Uruchom na pasku
+### Uruchom SQL na pasku
 
-Pasek ma przycisk uruchamiania wszędzie tam, gdzie ma go panel, czyli zawsze, gdy projekt ma SQL: **Uruchom SQL** po Cofnij i Ponów albo w
-[trybie prostym](/pl/docs/simple-mode/) **Uruchom** po Otwórz.
+Pasek ma przycisk **Uruchom SQL** wszędzie tam, gdzie ma go panel, czyli zawsze, gdy projekt ma SQL. Jest u góry, pod przyciskiem, który otwiera panel.
 
 - Robi to samo co przycisk w panelu, więc poprawiony skoroszyt można uruchomić ponownie przy zwężonym panelu, a diagram zachowuje miejsce.
 - Zatrzymaj na nim wskaźnik, a wymieni wartości, których użyje, na przykład `year = 2026`.
@@ -108,7 +107,7 @@ To ten sam przycisk, który ma [karta SQL](/pl/docs/sql/), więc właśnie zapis
 
 ### Gdy wiersze są nieaktualne
 
-Na przycisku pojawia się mała kropka: tutaj, na pasku i na karcie SQL. Wiersz nad kartą mówi dlaczego i ma przycisk **Uruchom SQL**. Ten wiersz
+Na przycisku pojawia się mała kropka: w panelu i na pasku. Wiersz nad kartą mówi dlaczego i ma przycisk **Uruchom SQL**. Ten wiersz
 jest na każdej karcie poza Ustawieniami i SVG, a nie ma go na stronie O programie, więc widać go po zapisaniu mapowania.
 
 Wiersze są nieaktualne, gdy:
@@ -130,14 +129,14 @@ Gdy skrypt projektu ma [symbole zastępcze](/pl/docs/placeholders/#własne-symbo
 Projekt bez symboli zastępczych nie ma takiej sekcji.
 
 - **Etykieta** pola to nazwa symbolu zastępczego w nawiasach klamrowych, na przykład `{tube line}`, czyli to, co należy pisać w instrukcjach, które go używają. Najedź na nią wskaźnikiem, aby przeczytać pytanie, które zadaje symbol zastępczy, czyli jego komentarz w skrypcie.
-- **Pole** zaczyna od wartości, którą podaje skrypt. Wpisz inną i naciśnij **Enter** albo naciśnij przycisk **Uruchom SQL** pod polami. To ten sam przycisk, który ma [karta SQL](/pl/docs/sql/), i robi to samo: uruchamia skrypt i zastępuje wiersze jako
+- **Pole** zaczyna od wartości, którą podaje skrypt. Wpisz inną i naciśnij **Enter** albo naciśnij przycisk **Uruchom SQL** pod polami. Ten przycisk uruchamia skrypt i zastępuje wiersze jako
   jedną zmianę, którą cofa **Cofnij**, a jeśli wiersze, które miałby zastąpić, zostały wpisane ręcznie, najpierw pyta.
 - **Karta się nie zmienia**, gdy skrypt jest uruchamiany, więc możesz obserwować kartę Dane, Diagram lub Graf wiedzy, próbując różnych wartości. Panel podaje, ile wierszy utworzyło uruchomienie, chyba że otwarta jest karta SQL, która podaje to sama.
 - **Wpisana wartość** nie jest zapisywana w skrypcie. Jest przechowywana na tym komputerze, dla tego pliku, a karta SQL używa jej przy uruchamianiu. Jest zabezpieczana przed cudzysłowami, więc `O'Connell` działa tam, gdzie skrypt umieszcza wartość w cudzysłowie.
   Pole z wartością inną niż w skrypcie ma obok mały przycisk, który przywraca wartość ze skryptu.
 - **Aby zmienić wartość podawaną przez skrypt**, zmień sam symbol zastępczy, na [karcie Mapowania](/pl/docs/mappings/#symbole-zastepcze) lub w jego wierszu `SET PLACEHOLDER`. Zapisanie go tam usuwa wpisaną dla niego wartość.
 
-W [trybie prostym](/pl/docs/simple-mode/) te same pola mają za etykiety swoje pytania, a sekcja ma przycisk **Uruchom** tego okna.
+W [trybie prostym](/pl/docs/simple-mode/) te same pola mają za etykiety swoje pytania, a sekcja ma przycisk **Uruchom SQL**.
 
 ### Pole z listą
 

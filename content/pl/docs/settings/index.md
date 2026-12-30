@@ -104,21 +104,30 @@ je łączy, `{name} {affix}`. Zob. [Style](/pl/docs/styles/#nazwy-stylow-klastro
 | **Obróć o 90 stopni** | Rysuje graf obrócony na bok. |
 | **Dodatkowe opcje grafu** | Surowy kod DOT dodawany do grafu, na przykład `bgcolor=lightgrey;`. |
 
-## Węzły, Krawędzie i Klastry
+## Etykiety i podpowiedzi
 
-Trzy grupy o tym samym kształcie. Każda mówi, które części węzła, krawędzi lub klastra są zapisywane i co zrobić, gdy któraś jest pusta.
+Jedna tabela mówi, które etykiety i podpowiedzi są zapisywane i gdzie. Ma wiersz dla każdego ich rodzaju w węźle, krawędzi i klastrze.
+
+| Kolumna | Co robi |
+| --- | --- |
+| **Diagram** | Zapisuje ją na rysunku, w kodzie [DOT](/pl/docs/dot/) i w publikowanych obrazach. |
+| **Graf wiedzy** | Zapisuje ją w [Grafie wiedzy](/pl/docs/knowledge-graph/). Przycisk [Uwzględnij](/pl/docs/knowledge-graph/#pomijanie-etykiet-i-podpowiedzi) na tej karcie zmienia te same pola. |
+| **Gdy puste na diagramie** | Co dostaje rysunek, gdy w wierszu nic nie wpisano. |
+
+- Pusta etykieta węzła lub krawędzi może **pokaż nazwę** albo **nie pokazuj nic**. Dla pustej etykiety klastra można wybrać **użyj domyślnej** albo **nie pokazuj nic**, a dla pustej podpowiedzi **pomiń** albo **użyj pustej podpowiedzi**.
+- Nowy projekt uwzględnia etykietę zewnętrzną węzłów; zapisany projekt zachowuje własny wybór.
+- Podpowiedź jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Pokazuje ją karta Diagram, a w opublikowanym pliku SVG przeglądarka, gdy wskaźnik zatrzyma się na elemencie. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi).
+
+## Węzły i Krawędzie
 
 | Ustawienie | Co robi |
 | --- | --- |
-| Pola **Uwzględniaj** | Zapisują etykietę, etykietę zewnętrzną i podpowiedź. Krawędzie mają też etykietę końca, etykietę początku i porty oraz mogą pomijać krawędzie, które wskazują pozycję bez własnego wiersza. |
-| **Gdy etykieta jest pusta**, **Gdy podpowiedź jest pusta** | Użyj wartości domyślnej (nazwy pozycji lub nazwy krawędzi) albo zostaw puste. |
 | **Uwzględniaj samodzielne węzły** | Zachowuje węzły, których nie dotyka żadna krawędź. |
+| **Uwzględniaj krawędzie, które wskazują niezdefiniowane węzły** | Po wyłączeniu pomija krawędź, która wskazuje pozycję bez własnego wiersza. |
+| **Uwzględniaj porty** | Zachowuje port zapisany po nazwie pozycji, który mówi, w którym miejscu węzła kończy się krawędź. |
 | **Stosuj zasady "strict"** | Usuwa zduplikowane krawędzie. |
 | **Skupiaj krawędzie** | Scala krawędzie, które mają wspólną trasę. |
 | **Wymuś umieszczenie xlabel** | Sprawia, że etykiety zewnętrzne są rysowane. |
-
-- Nowy projekt uwzględnia etykietę zewnętrzną węzłów; zapisany projekt zachowuje własny wybór.
-- Podpowiedź jest zapisywana w kodzie DOT i w każdym publikowanym pliku SVG. Pokazuje ją karta Diagram, a w opublikowanym pliku SVG przeglądarka, gdy wskaźnik zatrzyma się na elemencie. Zob. [Podpowiedzi](/pl/docs/diagram/#podpowiedzi).
 
 ## Publikowanie
 

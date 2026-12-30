@@ -35,10 +35,9 @@ The app remembers which way you left the pane, for the next time you start it. T
 
 Everything else the pane shows, such as the folder, the file name and the messages, waits for you to open it again.
 
-### The Run button on the strip
+### Run SQL on the strip
 
-The strip has the Run button wherever the pane has one, which is whenever the project has SQL: **Run SQL**, after Undo and Redo, or in
-[Simple mode](/docs/simple-mode/) **Run**, after Open.
+The strip has **Run SQL** wherever the pane does, which is whenever the project has SQL. It is at the top, under the button that opens the pane.
 
 - It does what the button in the pane does, so a workbook that was revised can be run again with the pane narrow, and the diagram keeps the room.
 - Rest the pointer on it and it lists the values it will use, such as `year = 2026`.
@@ -104,11 +103,11 @@ A project is a plain JSON file, and **SVG post-processing** starts off each time
 ## Run SQL
 
 Whenever the project has SQL, the pane has the **Run SQL** button, under the project buttons or under the parameters, and says how many rows the run made.
-It is the button the [SQL tab](/docs/sql/) has, so a mapping that was just saved can be run from here, without going to another tab.
+It is there on every tab, so a mapping that was just saved can be run without going to another one. On the [SQL tab](/docs/sql/), **Ctrl+Enter** does the same.
 
 ### When the rows are out of date
 
-A small dot appears on the button, here, on the strip and on the SQL tab. A line above the tab says why, with a **Run SQL** button. That line
+A small dot appears on the button, in the pane and on the strip. A line above the tab says why, with a **Run SQL** button. That line
 is on every tab but Settings and SVG, and not on the About page, so it is there when a mapping is saved.
 
 The rows are out of date when:
@@ -130,14 +129,14 @@ When the script of the project has [placeholders](/docs/placeholders/#your-own-p
 A project with no placeholders has no such section.
 
 - **The label** of a box is the placeholder's name in braces, such as `{tube line}`, which is what to write in the statements that use it. Hover over it to read the question the placeholder asks, which is its comment in the script.
-- **The box** starts with the value the script gives. Type another and press **Enter**, or press the **Run SQL** button under the boxes. It is the button the [SQL tab](/docs/sql/) has, and it does the same thing: it runs the script and replaces the rows as
+- **The box** starts with the value the script gives. Type another and press **Enter**, or press the **Run SQL** button under the boxes. It runs the script and replaces the rows as
   one change that **Undo** takes back, and it asks first if the rows it would replace were typed by hand.
 - **The tab does not change** when the script runs, so you can watch the Data, Diagram or Knowledge Graph tab while you try different values. The pane says how many rows the run made, unless the SQL tab is open, which says it itself.
 - **A typed value** is not written into the script. It is kept on this computer, for this file, and the SQL tab uses it when it runs. It is made safe for quotes, so `O'Connell` works where the script puts the value in quotes.
   A box that holds a value other than the script's has a small button beside it that puts the script's value back.
 - **To change the value the script gives**, change the placeholder itself, on the [Mappings tab](/docs/mappings/#placeholders) or in its `SET PLACEHOLDER` line. Saving it there clears the value typed for it.
 
-In [Simple mode](/docs/simple-mode/) the same boxes are labelled with their questions, and the section has the **Run** button of that window.
+In [Simple mode](/docs/simple-mode/) the same boxes are labelled with their questions, and the section has the **Run SQL** button.
 
 ### A box that has a list
 

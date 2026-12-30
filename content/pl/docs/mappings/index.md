@@ -22,7 +22,7 @@ więc graf pojawia się na karcie [Dane](/pl/docs/data/) dopiero po uruchomieniu
 1. Otwórz kartę **Mapowania** i naciśnij **+**. Wybierz plik oraz arkusz lub tabelę, jeśli jest ich kilka.
 2. Wybierz u góry karty, obok **+**, **Węzeł** lub **Krawędź**. Wskaż kolumnę, która nazywa każdą pozycję, a jeśli chcesz, także kolumny etykiety i stylu.
 3. Naciśnij **Zapisz**. Mapowanie zostanie zapisane w skrypcie.
-4. Przejdź na kartę **SQL** i naciśnij **Uruchom SQL**. Wiersze pojawią się na karcie Dane i można z nich narysować diagram.
+4. Naciśnij **Uruchom SQL** w lewym panelu. Wiersze pojawią się na karcie Dane i można z nich narysować diagram.
 
 ::: tip Większość grafów potrzebuje więcej niż jednego mapowania
 Zwykle jednego dla krawędzi oraz jednego lub dwóch dla łączonych przez nie węzłów. Zob. [Krawędzie i ich węzły](#krawedzie-i-ich-wezły).

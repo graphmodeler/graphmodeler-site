@@ -129,6 +129,7 @@ Here is the file for this workbook, shortened to the styles, one node and one ed
 
 Turn on the second **Write** button in the left pane, the one with the three joined dots, and press **Publish**. The file is a `.json` file beside the others.
 Or use **Copy** or **Save as a file** on the Knowledge Graph tab. The **Knowledge Graph layout** setting chooses a compact file or an indented one, and the compact one is the smallest.
+To make the file smaller still, the tab's [Include](/docs/knowledge-graph/#leaving-labels-and-tooltips-out) button leaves out labels or tooltips the reader does not need, and shows what each costs in tokens.
 
 ## Give it to an AI tool
 

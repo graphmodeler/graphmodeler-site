@@ -42,7 +42,7 @@ nazwa i ścieżka pliku z danymi.
 | Opcja | Co zawiera kopia | Co może zrobić odbiorca |
 | --- | --- | --- |
 | **Wszystko** | Model i wyniki ostatniego uruchomienia. | Obejrzeć graf i uruchomić model, jeśli ma plik z danymi. |
-| **Tylko model** | Model bez wyników. | Wybrać własny plik z danymi i nacisnąć **Uruchom**. |
+| **Tylko model** | Model bez wyników. | Wybrać własny plik z danymi i nacisnąć **Uruchom SQL**. |
 | **Tylko graf** | Graf bez SQL, filtrów i źródła danych. | Obejrzeć graf, ale nie zobaczyć, jak powstał. |
 
 - Pominięcie zarówno wyników, jak i SQL dałoby pusty plik, więc ta możliwość nie jest oferowana.
@@ -69,7 +69,7 @@ tylko uruchamiają model; tryb pełny jest o jedno kliknięcie stąd, na [pasku 
 ## Sprawdzenie przed udostępnieniem
 
 Gdy kopia zawiera SQL i prosi o tryb prosty, program przegląda skrypt, zanim zapyta, gdzie zapisać plik. W trybie prostym
-odbiorca wybiera własny plik z danymi i naciska **Uruchom**, więc niektóre wiersze nie zachowałyby się tak, jak oczekuje.
+odbiorca wybiera własny plik z danymi i naciska **Uruchom SQL**, więc niektóre wiersze nie zachowałyby się tak, jak oczekuje.
 
 Program wymienia je, każdy z jego wierszem na karcie SQL:
 
@@ -110,7 +110,7 @@ Po zapisaniu panel informuje o tym pod przyciskami. Twój projekt pozostaje bez 
 | Kopia | Otwiera się z |
 | --- | --- |
 | **Wszystko**, z prośbą o tryb prosty | Narysowanym grafem i gotową sekcją uruchamiania. |
-| **Tylko model** | Pustym diagramem. Odbiorca wybiera plik z danymi i naciska **Uruchom**. |
+| **Tylko model** | Pustym diagramem. Odbiorca wybiera plik z danymi i naciska **Uruchom SQL**. |
 | **Tylko graf** | Swoim grafem, bez sekcji uruchamiania, ponieważ nie ma czego uruchamiać. |
 
 Kopia, która nie prosi o tryb prosty, otwiera się w trybie pełnym, jak każdy projekt.

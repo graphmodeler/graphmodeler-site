@@ -162,7 +162,7 @@ zatrzyma się na elemencie, więc możesz ją czytać podczas pracy. W opublikow
 
 - Pokazywane są tu tylko podpowiedzi, które ustawiłeś. Zwykła nazwa, którą przeglądarka pokazuje dla elementu bez podpowiedzi, na przykład `Baker Street--Bond Street` dla krawędzi, jest w opublikowanym pliku SVG, a nie na tej karcie.
 
-Pola **Uwzględniaj podpowiedź** na karcie [Ustawienia](/pl/docs/settings/) decydują, czy podpowiedzi są w ogóle zapisywane.
+Kolumna **Diagram** w tabeli [Etykiety i podpowiedzi](/pl/docs/settings/#etykiety-i-podpowiedzi) na karcie Ustawienia decyduje, czy podpowiedzi są zapisywane na rysunku.
 
 ## Bez Graphviz
 

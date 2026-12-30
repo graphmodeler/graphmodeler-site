@@ -40,7 +40,7 @@ name and path of the data file.
 | Choice | What the copy holds | What the person can do |
 | --- | --- | --- |
 | **Everything** | The model and the results of the last run. | See the graph, and run the model if they have the data file. |
-| **The model only** | The model, without the results. | Choose their own data file and press Run. |
+| **The model only** | The model, without the results. | Choose their own data file and press Run SQL. |
 | **The graph only** | The graph, without the SQL, the filters or the data source. | See the graph, but not how it was made. |
 
 - Leaving out both the results and the SQL would make an empty file, so it is not offered.
@@ -67,7 +67,7 @@ Full mode is one click away in the [title bar](/docs/title-bar/).
 ## The check before sharing
 
 When the SQL travels in a copy that asks for Simple mode, the program looks through the script before it asks where to save. In Simple mode
-a person chooses their own data file and presses Run, so some lines would not behave as they expect.
+a person chooses their own data file and presses Run SQL, so some lines would not behave as they expect.
 
 It lists them, each with its row on the SQL tab:
 
@@ -108,7 +108,7 @@ When it is saved, the pane says so under the buttons. Your project is as it was.
 | The copy | Opens with |
 | --- | --- |
 | **Everything**, asking for Simple mode | Its graph drawn and the Run section ready. |
-| **The model only** | An empty diagram. They choose their data file and press Run. |
+| **The model only** | An empty diagram. They choose their data file and press Run SQL. |
 | **The graph only** | Its graph, with no Run section, because there is nothing to run. |
 
 A copy that does not ask for Simple mode opens in Full mode, as any project does.

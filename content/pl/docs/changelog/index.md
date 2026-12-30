@@ -7,6 +7,23 @@ description: "Co zmieniło się w każdej wersji Graph Modeler, od najnowszej: n
 Co zmieniła każda wersja Graph Modeler, od najnowszej. Wersje przed 1.0.0 były wersjami beta, więc ich numery są małe, a zmian jest wiele. Instalatory są na stronie
 [Pobieranie](/pl/download/). Gdy zmiana jest objaśniona na osobnej stronie, jest do niej łącze.
 
+<!--
+## Wersja 1.11.0 (XX grudnia 2026 r.)
+
+**Nowe**
+
+- **Graf wiedzy ma własne przełączniki etykiet i podpowiedzi.** Można pominąć podpowiedzi w pliku dla narzędzia AI, a zostawić je na diagramie, albo odwrotnie. Zob. [Etykiety i podpowiedzi](/pl/docs/settings/#etykiety-i-podpowiedzi).
+- **Uwzględnij na karcie Graf wiedzy** włącza i wyłącza każdy rodzaj, pokazuje, ile szacowanych tokenów kosztuje, i wybiera układ publikowanych plików. Zob. [Pomijanie etykiet i podpowiedzi](/pl/docs/knowledge-graph/#pomijanie-etykiet-i-podpowiedzi).
+- **Ctrl+Enter uruchamia skrypt** na karcie SQL.
+
+**Zmienione**
+
+- **Jedna nazwa i jedno miejsce do uruchamiania skryptu.** To **Uruchom SQL** w obu trybach, w lewym panelu i u góry wąskiego paska. Karta SQL nie ma już własnego przycisku.
+- **Ustawienia mają jedną tabelę Etykiety i podpowiedzi** zamiast pól Uwzględniaj i list dla pustych wartości.
+- **Nowy projekt publikuje zwarty Graf wiedzy.** Zapisane projekty zachowują swój układ.
+- **Zapisane projekty wyglądają jak dotąd.** Przełączniki Grafu wiedzy zaczynają tak, jak były ustawione przełączniki diagramu.
+-->
+
 ## Wersja 1.10.2 (22 grudnia 2026)
 
 Poprawki dotyczące utraty pracy. Wynikają z przeglądu Graph Modeler przeprowadzonego z użyciem najnowszych modeli AI. **Zalecamy aktualizację.**

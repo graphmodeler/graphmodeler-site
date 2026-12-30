@@ -24,6 +24,7 @@ Karta pokazuje graf wiedzy dla widoku wybranego w lewym panelu, w tym samym wygl
 | --- | --- |
 | **Surowy (numery wierszy)** | Pokazuje JSON jako tekst. |
 | **Drzewo (zwijane)** | Pokazuje go jako drzewo, które można rozwijać i zwijać. |
+| **Uwzględnij** | Wybiera, które etykiety i podpowiedzi ma Graf wiedzy. Zob. [Pomijanie etykiet i podpowiedzi](#pomijanie-etykiet-i-podpowiedzi). |
 | Menu **Kopiuj** | **Kopiuj surowy** i **Kopiuj sformatowany** umieszczają tekst w schowku, w postaci zwartej lub z wcięciami. |
 | Menu **Zapisz jako plik** | **Zapisz surowy do pliku** i **Zapisz sformatowany do pliku** zapisują go do pliku. |
 | **Ctrl+F** | Otwiera pasek wyszukiwania, ten sam co na innych kartach. |
@@ -47,6 +48,19 @@ Szacunek tokenów to mniej więcej cztery znaki na token, plus osiem procent. Po
 
 Wszystko, co zostało pominięte, na przykład wiersz, którego styl nie jest używany w wybranym widoku, jest wymienione w lewym panelu w sekcji **Komunikaty Grafu
 wiedzy**, z numerem wiersza.
+
+## Pomijanie etykiet i podpowiedzi
+
+Graf wiedzy dla narzędzia AI często potrzebuje mniej niż obraz. **Uwzględnij**, w wierszu przycisków, wyświetla etykiety i podpowiedzi węzłów, krawędzi i klastrów. Odznacz którąś, aby pominąć ją w pliku. Diagram ją zachowuje.
+
+<img class="shot shot-light" src="/shots/kg-include-light.png" alt="Lista przycisku Uwzględnij: każdy rodzaj etykiety i podpowiedzi z polem i szacowaną liczbą tokenów, układ pliku i liczba znaków, które dodają odstępy" style="max-width: 340px">
+<img class="shot shot-dark" src="/shots/kg-include-dark.png" alt="Lista przycisku Uwzględnij w ciemnym motywie" style="max-width: 340px">
+
+- Obok każdej pozycji jest szacowana liczba tokenów, które dodaje ona w tym widoku, albo informacja, że nie ma jej w tych danych.
+- U dołu jest **Układ Grafu wiedzy** dla publikowanych plików. Przy układzie z wcięciami osobny wiersz podaje, ile znaków dodają odstępy. Liczniki u dołu karty dotyczą postaci zwartej.
+- Wybór jest zapisywany w projekcie, więc korzystają z niego **Publikuj**, **Kopiuj** i **Zapisz jako plik**, a **Cofnij** przywraca poprzedni.
+- To kolumna **Graf wiedzy** w tabeli [Etykiety i podpowiedzi](/pl/docs/settings/#etykiety-i-podpowiedzi) na karcie Ustawienia.
+- W [trybie prostym](/pl/docs/simple-mode/), który nie zmienia modelu, przycisku **Uwzględnij** nie ma.
 
 ## Co jest w pliku
 
@@ -108,7 +122,7 @@ pliki, które można porównywać, a plik z każdego z nich może czytać ten sa
 
 Włącz w lewym panelu drugi przycisk **Zapisz**, ten z trzema połączonymi kropkami, i naciśnij **Publikuj**. Plik jest plikiem `.json` obok pozostałych.
 
-- Ustawienie **Układ Grafu wiedzy** pozwala wybrać między plikiem zwartym a plikiem z wcięciem o dwie lub cztery spacje.
+- Ustawienie **Układ Grafu wiedzy** pozwala wybrać między plikiem zwartym a plikiem z wcięciem o dwie lub cztery spacje. Nowy projekt zapisuje plik zwarty.
 - Zwarty jest najmniejszy, co ma znaczenie dla tego, co dostaje narzędzie AI.
 
 ::: info Publikuj odrzuca kolidującą nazwę

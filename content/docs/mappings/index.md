@@ -22,7 +22,7 @@ so a graph appears on the [Data](/docs/data/) tab only after a run there.
 1. Open the **Mappings** tab and press **+**. Choose the file, and the sheet or table if it has several.
 2. Choose **Node** or **Edge** at the top of the tab, beside **+**. Pick the column that names each item, and, if you want them, the columns for the label and the style.
 3. Press **Save**. The mapping is written to the script.
-4. Go to the **SQL** tab and press **Run SQL**. The rows appear on the Data tab, and the diagram can be drawn from them.
+4. Press **Run SQL** in the left pane. The rows appear on the Data tab, and the diagram can be drawn from them.
 
 ::: tip Most graphs need more than one mapping
 Usually one for the edges, and one or two for the nodes they join. See [Edges and the nodes they join](#edges-and-the-nodes-they-join).

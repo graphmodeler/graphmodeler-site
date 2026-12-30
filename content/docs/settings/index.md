@@ -104,28 +104,37 @@ joins them, `{name} {affix}`. See [Styles](/docs/styles/#naming-clusters).
 | **Rotate 90 degrees** | Draw the graph on its side. |
 | **Additional graph options** | Raw DOT added to the graph, such as `bgcolor=lightgrey;`. |
 
-## Nodes, Edges and Clusters
+## Labels and tooltips
 
-Three groups, with the same shape. Each says which of the parts of a node, an edge or a cluster are written, and what to do when one is blank.
+One table says which labels and tooltips are written, and where. It has a row for each kind on a node, an edge and a cluster.
+
+| Column | What it does |
+| --- | --- |
+| **Diagram** | Writes it to the drawing, the [DOT](/docs/dot/) and the published pictures. |
+| **Knowledge Graph** | Writes it to the [Knowledge Graph](/docs/knowledge-graph/). The tab's [Include](/docs/knowledge-graph/#leaving-labels-and-tooltips-out) button changes the same boxes. |
+| **When blank in the diagram** | What the drawing gets when a row has nothing typed. |
+
+- A blank node or edge label can **show the name** or **show nothing**. A blank cluster label can **use the default** or **show nothing**. A blank tooltip can **leave it out** or **use a blank tooltip**.
+- A new project includes the external label of nodes; a saved project keeps its own choice.
+- A tooltip is written to the DOT and to every published SVG. The Diagram tab shows it, and a browser shows it in a published SVG, when the pointer rests on the item. See [Tooltips](/docs/diagram/#tooltips).
+
+## Nodes and Edges
 
 | Setting | What it does |
 | --- | --- |
-| **Include** choices | Write the label, the external label and the tooltip. Edges also have the head label, the tail label and ports, and can leave out edges that name an item with no row of its own. |
-| **When Label is blank**, **When Tooltip is blank** | Use the default (the item's name or the edge's name), or leave it empty. |
 | **Include stand-alone nodes** | Keeps nodes that no edge touches. |
+| **Include edges that name undefined nodes** | Turn it off to leave out an edge that names an item with no row of its own. |
+| **Include ports** | Keeps the port written after an item's name, which says where on the node an edge ends. |
 | **Apply "strict" rules** | Removes duplicate edges. |
 | **Concentrate edges** | Merges edges that share a path. |
 | **Force xlabel placement** | Makes sure external labels are drawn. |
-
-- A new project includes the external label of nodes; a saved project keeps its own choice.
-- A tooltip is written to the DOT and to every published SVG. The Diagram tab shows it, and a browser shows it in a published SVG, when the pointer rests on the item. See [Tooltips](/docs/diagram/#tooltips).
 
 ## Publishing
 
 | Setting | What it does |
 | --- | --- |
 | **Format** | The picture format a publish writes. The list holds what your Graphviz can write. |
-| **Knowledge Graph layout** | Compact, or indented by two or four spaces. |
+| **Knowledge Graph layout** | Compact, or indented by two or four spaces. A new project is compact. |
 | **File name template** | How a file name is put together, from the file name and the view, date, time, a counter and other parts. |
 | **Leave the view name out when there is only one view** | With one view there is nothing to tell apart, so the file name goes without it. |
 | **File name style** | Spaces kept, or turned into underscores or hyphens, or the name written in camelCase, PascalCase or as a web address slug. |

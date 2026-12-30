@@ -1,5 +1,5 @@
 ---
-description: "Tryb prosty to mniejsze okno do uruchamiania gotowego modelu: wybierz plik z danymi, wpisz wartości, o które prosi, naciśnij Uruchom i obejrzyj graf."
+description: "Tryb prosty to mniejsze okno do uruchamiania gotowego modelu: wybierz plik z danymi, wpisz wartości, o które prosi, naciśnij Uruchom SQL i obejrzyj graf."
 ---
 
 # Tryb prosty
@@ -13,7 +13,7 @@ Przełącznik jest na [pasku tytułu](/pl/docs/title-bar/). Okno jest w trybie p
 w trybie prostym (zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/)).
 :::
 
-<img class="shot shot-light" src="/shots/simple-mode-light.png" alt="Okno w trybie prostym: lewy panel z plikiem z danymi, parametrem i przyciskiem Uruchom oraz diagram trzech osób">
+<img class="shot shot-light" src="/shots/simple-mode-light.png" alt="Okno w trybie prostym: lewy panel z plikiem z danymi, parametrem i przyciskiem Uruchom SQL oraz diagram trzech osób">
 <img class="shot shot-dark" src="/shots/simple-mode-dark.png" alt="Okno w trybie prostym w ciemnym motywie">
 
 ## Co jest w oknie
@@ -21,7 +21,7 @@ w trybie prostym (zob. [Zapisz kopię do udostępnienia](/pl/docs/sharing/)).
 | Część | Co zawiera |
 | --- | --- |
 | **Trzy karty** | [Diagram](/pl/docs/diagram/), [Graf wiedzy](/pl/docs/knowledge-graph/) i [DOT](/pl/docs/dot/), w osobnej tabletce. Kart, na których powstaje model, takich jak Dane, Style i SQL, tu nie ma. |
-| **Lewy panel** | **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako** i **Zapisz kopię do udostępnienia**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
+| **Lewy panel** | **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako** i **Zapisz kopię do udostępnienia**, nazwa projektu (której nie można tu zmienić), **Plik z danymi** lub **Katalog z danymi**, **Parametry**, przycisk **Uruchom SQL** i sekcja **Publikowanie**, która działa tak samo jak w trybie pełnym: zob. [lewy panel](/pl/docs/left-pane/#publikowanie). |
 | **Przycisk O programie** | Na [pasku tytułu](/pl/docs/title-bar/), tak jak w trybie pełnym, więc tutaj także można wpisać klucz licencyjny. |
 
 Pod przyciskami panel pokazuje wybór **Widoku stylów**, gdy projekt ma ich kilka, oraz komunikaty o grafie.
@@ -34,14 +34,14 @@ Tryb prosty nie edytuje modelu, więc nie ma czego cofać, a skróty klawiszowe 
 
 Gdy model zostanie uruchomiony, zwęź panel, aby zrobić miejsce dla diagramu: przyciskiem u góry panelu lub skrótem **Ctrl+B**.
 
-Wąski pasek zachowuje przyciski **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako**, **Zapisz kopię do udostępnienia**, **Uruchom** i **Publikuj**, więc model można uruchomić ponownie, na przykład po zmianie
+Wąski pasek zachowuje przyciski **Nowy**, **Otwórz**, **Zapisz**, **Zapisz jako**, **Zapisz kopię do udostępnienia**, **Uruchom SQL** i **Publikuj**, więc model można uruchomić ponownie, na przykład po zmianie
 skoroszytu, bez rozwijania panelu. Zob. [Zwężanie panelu](/pl/docs/left-pane/#zwezanie-panelu).
 
 ## Uruchamianie modelu
 
 1. Jeśli model czyta wybrany przez Ciebie plik, panel ma pole **Plik z danymi** z przyciskiem katalogu obok. Wybierz własną kopię pliku. Wybór jest zapamiętywany na tym komputerze.
 2. W sekcji **Parametry** każda wartość, o którą prosi model, ma pole z pytaniem. Wpisz wartość albo zostaw tę, którą podaje model.
-3. Naciśnij przycisk **Uruchom**, ten sam, który jest na karcie SQL. Panel poda, ile wierszy powstało, a graf pojawi się na karcie **Diagram**.
+3. Naciśnij **Uruchom SQL**. Panel poda, ile wierszy powstało, a graf pojawi się na karcie **Diagram**.
 
 - Model, którego skrypt kończy się wierszem `PREVIEW AS KNOWLEDGE GRAPH`, pokazuje zamiast tego kartę **Graf wiedzy**.
 - Naciśnij **Enter** w polu parametru, aby uruchomić model z klawiatury.
@@ -78,7 +78,7 @@ To, o co prosi panel, zależy od tego, jak autor napisał skrypt.
 
 Lista, która czyta plik z danymi, liczy się jak wiersz, który go czyta. Gdy nie podano pliku, czyta wybrany przez Ciebie **Plik z danymi**, a sama nazwa jest szukana w **Katalogu z danymi**, więc panel prosi o nie, zanim opcje będą mogły być pokazane.
 
-::: warning Uruchom czeka, aż wszystkie pliki zostaną znalezione
+::: warning Uruchom SQL czeka, aż wszystkie pliki zostaną znalezione
 Czerwona nazwa wskazuje brakujący plik. Program nie mówi nic więcej, ponieważ osobą, która może to naprawić, jest autor modelu.
 :::
 
