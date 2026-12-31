@@ -28,7 +28,7 @@ Graph Modeler needs a 64-bit computer: check the [system requirements](#system-r
 Then:
 
 1. [Install it](#install).
-2. Install [Graphviz](#install-graphviz) too, to see pictures.
+2. Optional: [install Graphviz](#install-graphviz) for PNG and PDF pictures. SVG pictures work without it.
 3. Once it is installed, **Check for updates** on its [About page](/docs/about/#updates) tells you when a newer version is out.
 
 The [release page](%%release.page%%) holds the same files and a list of
@@ -68,7 +68,7 @@ It has run well on all devices regardless of device age or Operating System.
 
 - On each of them the [SQL tab](/docs/sql/) was tried with Excel and LibreOffice workbooks, CSV files and Access databases.
 - The installers for Windows, Linux and the Mac (Intel and Apple silicon together) are each started and checked by an automated test on a computer of that kind.
-- The app needs no Node, browser or other program installed, apart from Graphviz for pictures.
+- The app needs no Node, browser or other program installed. Only PNG and PDF pictures need [Graphviz](#install-graphviz).
 
 ## Install
 
@@ -149,15 +149,10 @@ sudo apt install libfuse2t64
 
 ## Install Graphviz
 
-Graph Modeler draws its pictures with [Graphviz](https://graphviz.org/download/), a free program that is installed on its own.
+Installing Graphviz is optional. Graph Modeler draws its pictures with [Graphviz](https://graphviz.org/download/), a free program, and a copy that
+makes SVG pictures is included with the app (see [The included Graphviz](/docs/builtin-graphviz/)).
 
-::: info A copy is included
-A copy of Graphviz is included with the app (see [The included Graphviz](/docs/builtin-graphviz/)), and it makes SVG pictures. Install the full
-Graphviz if you want PNG or PDF pictures, or the Graphviz of your own system.
-:::
-
-The app works without any Graphviz for everything except pictures: the Data, Styles, SQL, Knowledge Graph and DOT tabs, the Designer's settings,
-and publishing the Knowledge Graph and the DOT file.
+Install the full Graphviz if you want PNG or PDF pictures, or want to use the Graphviz of your own system.
 
 | System | How to install it |
 | --- | --- |
@@ -171,11 +166,11 @@ Newer versions have more, so a newer one is better where you can choose.
 
 ### Checking it worked
 
-Press **About** in the title bar. The **Graphviz** line shows the version found, or `not found`.
+Press **About** in the title bar. The **Graphviz** line shows the version that draws your pictures. To use the one you installed, answer the
+question Graph Modeler asks, or choose it on the **Settings** tab, under **On this computer**.
 
 ::: tip Installed it while the app was open?
-Press the button to look again on the tab that says it was not found, or close the app and start it again, since a program is given its list
-of places to look only when it starts.
+Close the app and start it again, since a program is given its list of places to look only when it starts.
 :::
 
 ## Your data

@@ -2,7 +2,7 @@
 layout: home
 pageClass: gm-home
 markdownStyles: false
-title: Graph Modeler™ – modeluj grafy w siatce, rysuj je za pomocą Graphviz
+title: Graph Modeler™ – zamień arkusze w diagramy Graphviz i grafy wiedzy
 titleTemplate: false
 description: "Graph Modeler zamienia arkusze kalkulacyjne, pliki CSV i bazy danych w diagramy Graphviz i grafy wiedzy w formacie JSON. Dla systemów Windows, macOS i Linux."
 

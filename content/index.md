@@ -2,7 +2,7 @@
 layout: home
 pageClass: gm-home
 markdownStyles: false
-title: Graph Modeler™ – model graphs in a grid, draw them with Graphviz
+title: Graph Modeler™ – turn spreadsheets into Graphviz diagrams and Knowledge Graphs
 titleTemplate: false
 description: "Graph Modeler turns spreadsheets, CSV files and databases into Graphviz diagrams and JSON Knowledge Graphs. For Windows, macOS and Linux."
 

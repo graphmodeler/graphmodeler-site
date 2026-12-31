@@ -28,7 +28,7 @@ Graph Modeler wymaga komputera 64-bitowego: najpierw sprawdź [wymagania systemo
 Potem:
 
 1. [Zainstaluj go](#instalacja).
-2. Zainstaluj też [Graphviz](#zainstaluj-graphviz), aby widzieć obrazy.
+2. Opcjonalnie [zainstaluj Graphviz](#zainstaluj-graphviz), aby tworzyć obrazy PNG i PDF. Obrazy SVG działają bez niego.
 3. Po instalacji przycisk **Sprawdź aktualizacje** na jego [stronie O programie](/pl/docs/about/#aktualizacje) powie Ci, kiedy wyjdzie nowsza wersja.
 
 [Strona wydania](%%release.page%%) zawiera te same pliki i listę
@@ -68,7 +68,7 @@ Działał dobrze na wszystkich urządzeniach, bez względu na ich wiek i system 
 
 - Na każdym z nich wypróbowano [kartę SQL](/pl/docs/sql/) ze skoroszytami Excel i LibreOffice, plikami CSV i bazami danych Access.
 - Instalatory dla systemów Windows i Linux oraz dla Maca (Intel i Apple silicon razem) są uruchamiane i sprawdzane przez automatyczny test na komputerze danego rodzaju.
-- Aplikacja nie wymaga zainstalowanego Node, przeglądarki ani innego programu, poza Graphviz do obrazów.
+- Aplikacja nie wymaga zainstalowanego Node, przeglądarki ani innego programu. Tylko obrazy PNG i PDF wymagają [Graphviz](#zainstaluj-graphviz).
 
 ## Instalacja
 
@@ -149,15 +149,10 @@ sudo apt install libfuse2t64
 
 ## Zainstaluj Graphviz
 
-Graph Modeler rysuje obrazy za pomocą [Graphviz](https://graphviz.org/download/), bezpłatnego programu instalowanego osobno.
+Instalacja Graphviz jest opcjonalna. Graph Modeler rysuje obrazy za pomocą [Graphviz](https://graphviz.org/download/), bezpłatnego programu,
+którego kopia tworząca obrazy SVG jest dołączona do programu (zob. [Dołączony Graphviz](/pl/docs/builtin-graphviz/)).
 
-::: info Kopia jest dołączona
-Kopia Graphviz jest dołączona do programu (zob. [Dołączony Graphviz](/pl/docs/builtin-graphviz/)) i tworzy obrazy SVG. Zainstaluj pełny
-Graphviz, jeśli chcesz obrazów PNG lub PDF albo Graphviz swojego systemu.
-:::
-
-Program działa bez żadnego Graphviz we wszystkim poza obrazami: karty Dane, Style, SQL, Graf wiedzy i DOT, ustawienia Projektanta stylów
-oraz publikowanie grafu wiedzy i pliku DOT.
+Zainstaluj pełny Graphviz, jeśli chcesz obrazów PNG lub PDF albo chcesz używać Graphviz swojego systemu.
 
 | System | Jak go zainstalować |
 | --- | --- |
@@ -171,11 +166,11 @@ Nowsze wersje mają więcej, więc tam, gdzie masz wybór, nowsza jest lepsza.
 
 ### Sprawdzenie, czy zadziałało
 
-Naciśnij **O programie** na pasku tytułu. Wiersz **Graphviz** pokazuje znalezioną wersję albo `not found`.
+Naciśnij **O programie** na pasku tytułu. Wiersz **Graphviz** pokazuje wersję, która rysuje Twoje obrazy. Aby używać zainstalowanej, odpowiedz
+na pytanie, które zada Graph Modeler, albo wybierz ją na karcie **Ustawienia**, w grupie **Na tym komputerze**.
 
 ::: tip Zainstalowałeś go, gdy program był otwarty?
-Naciśnij przycisk ponownego sprawdzenia na karcie, która mówi, że go nie znaleziono, albo zamknij program i uruchom go ponownie, bo program dostaje listę
-miejsc do przeszukania tylko przy uruchomieniu.
+Zamknij program i uruchom go ponownie, bo program dostaje listę miejsc do przeszukania tylko przy uruchomieniu.
 :::
 
 ## Twoje dane
